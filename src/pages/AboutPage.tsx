@@ -51,7 +51,7 @@ export function AboutPage() {
         </section>
 
         <section className="mt-14">
-          <a href="https://mali.aisolutions22.cloud" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-accent font-semibold hover:opacity-80">
+          <a href="https://aisolutions-n8n.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-accent font-semibold hover:opacity-80">
             {d.about.founderCta}
             <ArrowLeft size={16} />
           </a>

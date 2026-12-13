@@ -82,29 +82,62 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
         title:
-          "AI Solutions — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n",
+          "AI Solutions Egypt — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n",
       },
       {
         name: "description",
         content:
-          "AI Solutions تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده.",
+          "AI Solutions Egypt تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده.",
       },
-      { name: "author", content: "AI Solutions" },
+      { name: "author", content: "AI Solutions Egypt" },
       {
         property: "og:title",
-        content: "AI Solutions — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n",
+        content: "AI Solutions Egypt — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n",
       },
       {
         property: "og:description",
         content:
-          "AI Solutions تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده.",
+          "AI Solutions Egypt تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "AI Solutions — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n" },
-      { name: "twitter:description", content: "AI Solutions تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده." },
+      { name: "twitter:title", content: "AI Solutions Egypt — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n" },
+      { name: "twitter:description", content: "AI Solutions Egypt تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده." },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/KtqGVkh2ZOQmeKb7IKlh7rKzoS92/social-images/social-1784851075497-28a93424-7f55-4fdb-a7a3-577d45c4ebec.webp" },
       { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/KtqGVkh2ZOQmeKb7IKlh7rKzoS92/social-images/social-1784851075497-28a93424-7f55-4fdb-a7a3-577d45c4ebec.webp" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://aisolutions22.cloud/#organization",
+              name: "AI Solutions Egypt",
+              alternateName: ["AI Solutions"],
+              url: "https://aisolutions22.cloud",
+              description:
+                "Business automation and AI agents built on n8n: WhatsApp AI sales agents, workflow automation and sales dashboards for companies in Egypt, Saudi Arabia and the GCC.",
+              founder: { "@id": "https://aisolutions22.cloud/#founder" },
+              areaServed: ["EG", "SA", "AE"],
+              knowsAbout: ["n8n", "Business process automation", "AI agents", "WhatsApp Business API", "Sales dashboards", "Pharmaceutical distribution"],
+            },
+            {
+              "@type": "Person",
+              "@id": "https://aisolutions22.cloud/#founder",
+              name: "Mohamed Ali Hafez",
+              alternateName: "محمد علي حافظ",
+              jobTitle: "Founder",
+              worksFor: { "@id": "https://aisolutions22.cloud/#organization" },
+              url: "https://aisolutions-n8n.com",
+              sameAs: ["https://aisolutions-n8n.com"],
+              knowsAbout: ["Pharmaceutical sales", "Pharmaceutical distribution", "n8n", "AI automation"],
+            },
+          ],
+        }),
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

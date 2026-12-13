@@ -12,7 +12,7 @@ export const Route = createFileRoute("/services/$slug")({
     if (!loaderData) {
       return {
         meta: [
-          { title: "الخدمة غير موجودة | AI Solutions" },
+          { title: "الخدمة غير موجودة | AI Solutions Egypt" },
           { name: "robots", content: "noindex" },
         ],
       };
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/services/$slug")({
     const url = SITE_ORIGIN + path;
     return {
       meta: [
-        { title: `${service.title} — ${service.heroTitle} | AI Solutions` },
+        { title: `${service.title} — ${service.heroTitle} | AI Solutions Egypt` },
         { name: "description", content: service.heroDesc },
         { property: "og:title", content: service.title },
         { property: "og:description", content: service.heroDesc },

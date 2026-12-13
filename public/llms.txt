@@ -1,8 +1,10 @@
-# AI Solutions
+# AI Solutions Egypt
 
-> AI Solutions builds custom business automation systems and AI agents on n8n — including dashboards and web apps — to turn manual operations into systems that run on their own.
+> AI Solutions Egypt builds custom business automation systems and AI agents on n8n, including WhatsApp AI sales agents, sales dashboards and web apps, for companies in Egypt, Saudi Arabia and the GCC.
 
-AI Solutions is a business-automation studio specializing in n8n workflows, AI agents, operational dashboards, and web/app development. We serve SMBs and operations teams across multiple sectors and countries, delivering tailored automations rather than off-the-shelf tools. The site is available in Arabic (default) and English.
+AI Solutions Egypt is a business-automation consultancy founded by Mohamed Ali Hafez, who spent 14 years in pharmaceutical sales and distribution before building AI automations. Focus sectors: pharmaceutical and medical distribution, construction and engineering, and training and education. Track record: 32+ projects delivered across 10+ sectors in 6+ countries. Typical reply time: within 2 hours. The site is available in Arabic (default) and English.
+
+Founder portfolio: https://aisolutions-n8n.com
 
 ## Core pages
 - [Home (Arabic)](/): Overview of services, proof, process, case studies, and contact.
@@ -25,9 +27,11 @@ AI Solutions is a business-automation studio specializing in n8n workflows, AI a
 ## Case studies
 - [Case studies index (Arabic)](/case-studies): All published case studies.
 - [Case studies index (English)](/en/case-studies): English version.
-- [Retail operations automation](/case-studies/retail-ops): WhatsApp + inventory + CRM automation with an AI agent for a multi-branch retailer.
-- [Clinic AI assistant](/case-studies/clinic-ai): AI-driven patient intake and scheduling assistant.
-- [B2B operations dashboard](/case-studies/b2b-dashboard): Unified operations dashboard for a B2B company.
-- [Retail case (EN)](/en/case-studies/retail-ops)
-- [Clinic case (EN)](/en/case-studies/clinic-ai)
-- [B2B dashboard case (EN)](/en/case-studies/b2b-dashboard)
+- [Lead generation engine](/case-studies/lead-generation-engine) · [EN](/en/case-studies/lead-generation-engine)
+- [AI sales agent — Instagram & Messenger](/case-studies/ai-sales-agent-instagram-messenger) · [EN](/en/case-studies/ai-sales-agent-instagram-messenger)
+- [WhatsApp Business API sales agent](/case-studies/whatsapp-business-sales-agent) · [EN](/en/case-studies/whatsapp-business-sales-agent)
+- [Telegram study assistant](/case-studies/telegram-study-assistant) · [EN](/en/case-studies/telegram-study-assistant)
+- [Dental clinic automation](/case-studies/dental-clinic-automation) · [EN](/en/case-studies/dental-clinic-automation)
+- [Meeting recording & transcription](/case-studies/meeting-transcription-automation) · [EN](/en/case-studies/meeting-transcription-automation)
+- [Contracts & contractual risk management](/case-studies/contracts-risk-management) · [EN](/en/case-studies/contracts-risk-management)
+- [Orders & inventory automation](/case-studies/orders-inventory-automation) · [EN](/en/case-studies/orders-inventory-automation)

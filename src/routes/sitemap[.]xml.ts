@@ -1,10 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
+import { getCases } from "@/lib/content";
 
 const BASE_URL = "https://aisolutions22.cloud";
 
 const serviceSlugs = ["n8n-automation", "ai-agents", "dashboards", "web-development"];
-const caseSlugs = ["retail-ops", "clinic-ai", "b2b-dashboard"];
+const caseSlugs = getCases("ar").map((c) => c.id);
 
 interface SitemapEntry {
   path: string;

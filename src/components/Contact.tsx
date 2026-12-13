@@ -75,7 +75,7 @@ export function Contact() {
         </div>
 
         <footer className="mt-24 pt-8 border-t border-border flex flex-wrap items-center justify-between gap-4 text-xs text-muted-foreground">
-          <span className="font-display font-bold text-foreground">AI Solutions</span>
+          <span className="font-display font-bold text-foreground">AI Solutions Egypt</span>
           <span>© {new Date().getFullYear()} — {d.contact.rights}</span>
         </footer>
       </div>

@@ -12,7 +12,7 @@ export const Route = createFileRoute("/en/case-studies/$slug")({
     if (!loaderData) {
       return {
         meta: [
-          { title: "Case study not found | AI Solutions" },
+          { title: "Case study not found | AI Solutions Egypt" },
           { name: "robots", content: "noindex" },
         ],
       };
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/en/case-studies/$slug")({
     const url = SITE_ORIGIN + "/en" + arPath;
     return {
       meta: [
-        { title: `${study.title} — Case study | AI Solutions` },
+        { title: `${study.title} — Case study | AI Solutions Egypt` },
         { name: "description", content: study.summary },
         { property: "og:title", content: study.title },
         { property: "og:description", content: study.summary },

@@ -105,7 +105,7 @@ export const dict: Dict = {
     cardDesc:
       "Half an hour to discuss your current operations and identify the highest-impact automation opportunities — no commitment.",
     cardCta: "Book a free consultation",
-    cardFoot1: "24h response",
+    cardFoot1: "Reply within 2 hours",
     cardFoot2: "Made with n8n + AI",
     rights: "All rights reserved",
     mailSubject: "Free consultation request",
@@ -129,7 +129,7 @@ export const dict: Dict = {
     sectorsSection: "/ Industries we've worked with",
     sectors: ["Manufacturing", "Marketing agencies", "Medical clinics", "Education"],
     sectorsCta: "See case studies",
-    founderCta: "Meet the founder",
+    founderCta: "Meet the founder, Mohamed Ali Hafez",
     nextSection: "/ Next step",
     nextH2: "Ready to start? Book a free consultation",
     nextDesc: "Half an hour to discuss your current operations and identify the highest-impact automation opportunities — no commitment.",
