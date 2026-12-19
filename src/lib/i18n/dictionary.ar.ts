@@ -144,6 +144,11 @@ export const dict = {
     followTitle: "/ تابعنا",
     whatsapp: "واتساب",
   },
+  notFound: {
+    h1: "الصفحة غير موجودة",
+    desc: "الرابط الذي فتحته غير موجود، أو تم نقله إلى مكان آخر.",
+    home: "العودة إلى الرئيسية",
+  },
   langSwitch: { toEn: "EN", toAr: "AR" },
 };
 

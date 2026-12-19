@@ -1,7 +1,6 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
-  Link,
   createRootRouteWithContext,
   useRouter,
   useRouterState,
@@ -12,28 +11,33 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { localeFromPath } from "../lib/i18n";
+import { localeFromPath, dicts, localizeHref } from "../lib/i18n";
+import { Navbar } from "../components/Navbar";
+import { Footer } from "../components/Footer";
 import { organizationJsonLd } from "../lib/schema";
 
 
+// 404 page in the visitor's language, with the site's navbar and footer
+// (step 8.6). It used to be English-only with the home page's title.
 function NotFoundComponent() {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const locale = localeFromPath(pathname);
+  const d = dicts[locale];
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background px-4">
-      <div className="max-w-md text-center">
-        <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
-        <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
-        </p>
-        <div className="mt-6">
-          <Link
-            to="/"
-            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            Go home
-          </Link>
-        </div>
-      </div>
+    <div className="min-h-screen bg-background text-foreground">
+      <Navbar />
+      <main className="mx-auto max-w-md px-5 py-24 text-center">
+        <p className="font-mono text-7xl font-bold text-foreground">404</p>
+        <h1 className="mt-4 text-xl font-semibold text-foreground">{d.notFound.h1}</h1>
+        <p className="mt-2 text-sm text-muted-foreground">{d.notFound.desc}</p>
+        <a
+          href={localizeHref("/", locale)}
+          className="mt-6 inline-flex items-center justify-center h-11 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition"
+        >
+          {d.notFound.home}
+        </a>
+      </main>
+      <Footer />
     </div>
   );
 }
@@ -81,10 +85,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      {
-        title:
-          "AI Solutions Egypt — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n",
-      },
+      // Default title for pages without their own, such as the 404 page.
+      // The home page sets its full title in routes/index.tsx (step 8.6).
+      { title: "AI Solutions Egypt" },
       {
         name: "description",
         content:

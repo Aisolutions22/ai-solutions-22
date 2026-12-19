@@ -146,5 +146,10 @@ export const dict: Dict = {
     followTitle: "/ Follow us",
     whatsapp: "WhatsApp",
   },
+  notFound: {
+    h1: "Page not found",
+    desc: "The page you're looking for doesn't exist or has been moved.",
+    home: "Back to home",
+  },
   langSwitch: { toEn: "EN", toAr: "AR" },
 };
