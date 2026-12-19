@@ -82,27 +82,27 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
         title:
-          "AI Solutions — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n",
+          "AI Solutions Egypt — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n",
       },
       {
         name: "description",
         content:
-          "AI Solutions تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده.",
+          "AI Solutions Egypt تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده.",
       },
-      { name: "author", content: "AI Solutions" },
+      { name: "author", content: "AI Solutions Egypt" },
       {
         property: "og:title",
-        content: "AI Solutions — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n",
+        content: "AI Solutions Egypt — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n",
       },
       {
         property: "og:description",
         content:
-          "AI Solutions تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده.",
+          "AI Solutions Egypt تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "AI Solutions — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n" },
-      { name: "twitter:description", content: "AI Solutions تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده." },
+      { name: "twitter:title", content: "AI Solutions Egypt — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n" },
+      { name: "twitter:description", content: "AI Solutions Egypt تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده." },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/KtqGVkh2ZOQmeKb7IKlh7rKzoS92/social-images/social-1784851075497-28a93424-7f55-4fdb-a7a3-577d45c4ebec.webp" },
       { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/KtqGVkh2ZOQmeKb7IKlh7rKzoS92/social-images/social-1784851075497-28a93424-7f55-4fdb-a7a3-577d45c4ebec.webp" },
     ],

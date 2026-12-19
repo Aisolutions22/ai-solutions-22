@@ -1,4 +1,4 @@
-# AI Solutions — robots.txt
+# AI Solutions Egypt — robots.txt
 # Allow all standard crawlers
 User-agent: *
 Allow: /

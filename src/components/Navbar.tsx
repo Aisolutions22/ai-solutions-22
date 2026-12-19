@@ -45,7 +45,7 @@ export function Navbar() {
           href={logoHref}
           className="font-display font-bold text-lg tracking-tight text-foreground shrink-0"
         >
-          AI Solutions
+          AI Solutions Egypt
         </a>
         <nav className="hidden md:flex items-center gap-8 text-sm text-foreground">
           {links.map((l) => (

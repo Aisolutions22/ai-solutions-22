@@ -25,7 +25,7 @@ export function Footer() {
     <footer className="border-t border-border bg-background">
       <div className="mx-auto max-w-6xl px-5 sm:px-8 py-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3 text-sm">
         <div>
-          <div className="font-display font-bold text-lg text-foreground">AI Solutions</div>
+          <div className="font-display font-bold text-lg text-foreground">AI Solutions Egypt</div>
           <p className="mt-3 text-muted-foreground leading-relaxed">{d.footer.tagline}</p>
           <a
             href={FOUNDER_URL}
@@ -94,7 +94,7 @@ export function Footer() {
 
       <div className="border-t border-border">
         <div className="mx-auto max-w-6xl px-5 sm:px-8 py-6 text-xs text-muted-foreground">
-          © {new Date().getFullYear()} AI Solutions — {d.contact.rights}
+          © {new Date().getFullYear()} AI Solutions Egypt — {d.contact.rights}
         </div>
       </div>
     </footer>

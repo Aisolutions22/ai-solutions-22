@@ -109,18 +109,18 @@ export const dict: Dict = {
     cardFoot2: "Made with n8n + AI",
     rights: "All rights reserved",
     mailSubject: "Free consultation request",
-    waBook: "Hello, I'd like to book a free consultation with AI Solutions.",
+    waBook: "Hello, I'd like to book a free consultation with AI Solutions Egypt.",
     waService: "Hello, I'd like to book a free consultation about: ",
   },
   about: {
     section: "/ About",
     h1: "We build the systems that let companies run themselves",
     intro:
-      "AI Solutions is a team specialized in business automation and AI agents. We started because we saw many companies — from factories to clinics to marketing agencies — wasting time on manual tasks that a single smart system could handle.",
+      "AI Solutions Egypt is a team specialized in business automation and AI agents. We started because we saw many companies — from factories to clinics to marketing agencies — wasting time on manual tasks that a single smart system could handle.",
     whySection: "/ Why we started",
     whyH2: "Same problem, different industries",
     whyDesc:
-      "Our founder saw the same problem repeat across wildly different clients (manufacturing, marketing, healthcare, education) — the same pattern: teams spending hours on daily repetitive tasks a single system could handle. That's why AI Solutions focuses on one customizable solution rather than a generic answer for every industry.",
+      "Our founder saw the same problem repeat across wildly different clients (manufacturing, marketing, healthcare, education) — the same pattern: teams spending hours on daily repetitive tasks a single system could handle. That's why AI Solutions Egypt focuses on one customizable solution rather than a generic answer for every industry.",
     diffSection: "/ What sets us apart",
     differentiators: [
       { title: "Not an off-the-shelf tool, a system built to fit you", desc: "Every client operates differently, and generic automation breaks the moment things get slightly complex." },
