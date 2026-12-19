@@ -96,7 +96,7 @@ export const dict: Dict = {
   contact: {
     section: "/ Contact",
     h2: "Let's talk",
-    desc: "Pick the channel that suits you and we'll respond within 24 hours.",
+    desc: "Pick the channel that suits you and we'll respond within 2 hours.",
     aboutLink: "Read our full story",
     whatsapp: "Business WhatsApp",
     linkedin: "LinkedIn — company page",
@@ -105,7 +105,7 @@ export const dict: Dict = {
     cardDesc:
       "Half an hour to discuss your current operations and identify the highest-impact automation opportunities — no commitment.",
     cardCta: "Book a free consultation",
-    cardFoot1: "24h response",
+    cardFoot1: "2h response",
     cardFoot2: "Made with n8n + AI",
     rights: "All rights reserved",
     mailSubject: "Free consultation request",

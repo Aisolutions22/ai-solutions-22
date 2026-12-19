@@ -1,5 +1,6 @@
 import { ArrowLeft, Mail, MessageCircle, Linkedin } from "lucide-react";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
+import { CONTACT_EMAIL, WHATSAPP_URL, LINKEDIN_URL } from "@/lib/contact";
 
 export function Contact() {
   const d = useDict();
@@ -27,19 +28,19 @@ export function Contact() {
             </a>
 
             <div className="mt-10 space-y-3">
-              <a href="mailto:hello@aisolutions22.cloud" className="flex items-center gap-3 group">
+              <a href={`mailto:${CONTACT_EMAIL}`} className="flex items-center gap-3 group">
                 <span className="h-10 w-10 rounded-full border border-border grid place-items-center group-hover:border-foreground/50 transition">
                   <Mail size={16} />
                 </span>
-                <span className="text-foreground font-mono text-sm">hello@aisolutions22.cloud</span>
+                <span className="text-foreground font-mono text-sm">{CONTACT_EMAIL}</span>
               </a>
-              <a href="https://wa.me/000000000000" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group">
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group">
                 <span className="h-10 w-10 rounded-full border border-border grid place-items-center group-hover:border-foreground/50 transition">
                   <MessageCircle size={16} />
                 </span>
                 <span className="text-foreground text-sm">{d.contact.whatsapp}</span>
               </a>
-              <a href="https://linkedin.com/company/ai-solutions" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group">
+              <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group">
                 <span className="h-10 w-10 rounded-full border border-border grid place-items-center group-hover:border-foreground/50 transition">
                   <Linkedin size={16} />
                 </span>
@@ -59,7 +60,7 @@ export function Contact() {
               </h3>
               <p className="mt-4 text-panel-foreground/70 leading-relaxed">{d.contact.cardDesc}</p>
               <a
-                href={`mailto:hello@aisolutions22.cloud?subject=${encodeURIComponent(d.contact.mailSubject)}`}
+                href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(d.contact.mailSubject)}`}
                 className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition"
               >
                 {d.contact.cardCta}
