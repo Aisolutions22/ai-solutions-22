@@ -24,12 +24,23 @@ export function CaseStudyPage({ slug }: { slug: string }) {
 
         <div className="mt-8 font-mono text-[11px] uppercase tracking-widest text-accent">{study.sector}</div>
 
-        {study.featured && (
-          <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-accent text-accent-foreground px-3 py-1 text-[11px] font-mono uppercase tracking-widest">
-            <Sparkles size={12} />
-            {study.featured.label}
-          </div>
-        )}
+        {study.featured &&
+          (study.featured.url ? (
+            <a
+              href={study.featured.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-accent text-accent-foreground px-3 py-1 text-[11px] font-mono uppercase tracking-widest hover:opacity-90"
+            >
+              <Sparkles size={12} />
+              {study.featured.label}
+            </a>
+          ) : (
+            <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-accent text-accent-foreground px-3 py-1 text-[11px] font-mono uppercase tracking-widest">
+              <Sparkles size={12} />
+              {study.featured.label}
+            </div>
+          ))}
         {study.isDemo && (
           <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-foreground/10 text-muted-foreground px-3 py-1 text-[11px] font-mono uppercase tracking-widest">
             <FlaskConical size={12} />

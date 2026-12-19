@@ -35,7 +35,7 @@ export type CaseStudy = {
   solutionSteps?: string[];
   videoUrl?: string;
   imageUrl?: string;
-  featured?: { label: string };
+  featured?: { label: string; url?: string };
   isDemo?: boolean;
 };
 
@@ -52,6 +52,7 @@ type CaseStudyRaw = {
   videoUrl?: string;
   imageUrl?: string;
   featured?: LS;
+  featuredUrl?: string;
   isDemo?: boolean;
 };
 
@@ -199,10 +200,12 @@ const casesRaw: CaseStudyRaw[] = [
       ar: "درس تفاعلي كامل + تقرير أداء لكل جلسة دراسة، تلقائياً.",
       en: "A full interactive lesson plus a per-session performance report — automatically.",
     },
+    // Past event with its date and the LinkedIn post (step 8.4, decision P30).
     featured: {
-      ar: "يُعرض Live هذا الأسبوع في n8n Meetup Cairo",
-      en: "Presented live this week at n8n Meetup Cairo",
+      ar: "عُرض Live في n8n Meetup Cairo يوم 3 أغسطس 2026",
+      en: "Presented live at n8n Meetup Cairo on 3 August 2026",
     },
+    featuredUrl: "https://lnkd.in/p/e2RMGsQN",
   },
   {
     id: "dental-clinic-automation",
@@ -363,7 +366,7 @@ export function getCases(locale: Locale): CaseStudy[] {
     solutionSteps: c.solutionSteps?.[locale],
     videoUrl: c.videoUrl,
     imageUrl: c.imageUrl,
-    featured: c.featured ? { label: c.featured[locale] } : undefined,
+    featured: c.featured ? { label: c.featured[locale], url: c.featuredUrl } : undefined,
     isDemo: c.isDemo,
   }));
 }
