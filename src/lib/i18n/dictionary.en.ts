@@ -132,6 +132,9 @@ export const dict: Dict = {
     sectors: ["Manufacturing", "Marketing agencies", "Medical clinics", "Education"],
     sectorsCta: "See case studies",
     founderCta: "Meet the founder",
+    founderSection: "/ Founder",
+    founderBio:
+      "Mohamed Ali Hafez founded AI Solutions Egypt and leads its team. He has 14 years in the pharmaceutical market and 3 years building AI automation systems.",
     nextSection: "/ Next step",
     nextH2: "Ready to start? Book a free consultation",
     nextDesc: "Half an hour to discuss your current operations and identify the highest-impact automation opportunities — no commitment.",

@@ -4,7 +4,7 @@ import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { SignatureDivider } from "@/components/SignatureDivider";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
-import { whatsappLink } from "@/lib/contact";
+import { whatsappLink, FOUNDER_URL, FOUNDER_NAME, FOUNDER_NAME_AR } from "@/lib/contact";
 
 export function AboutPage() {
   const d = useDict();
@@ -52,8 +52,16 @@ export function AboutPage() {
           </a>
         </section>
 
-        <section className="mt-14">
-          <a href="https://mali.aisolutions22.cloud" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-accent font-semibold hover:opacity-80">
+        <section className="mt-14" id="founder">
+          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.about.founderSection}</div>
+          <h2 className="mt-3 font-display font-semibold text-2xl sm:text-3xl text-foreground">
+            {locale === "ar" ? FOUNDER_NAME_AR : FOUNDER_NAME}
+          </h2>
+          <p className="mt-1 text-sm text-muted-foreground" dir={locale === "ar" ? "ltr" : "rtl"}>
+            {locale === "ar" ? FOUNDER_NAME : FOUNDER_NAME_AR}
+          </p>
+          <p className="mt-4 text-muted-foreground leading-relaxed">{d.about.founderBio}</p>
+          <a href={FOUNDER_URL} target="_blank" rel="noopener" className="mt-5 inline-flex items-center gap-2 text-accent font-semibold hover:opacity-80">
             {d.about.founderCta}
             <ArrowLeft size={16} />
           </a>

@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { localeFromPath } from "../lib/i18n";
+import { organizationJsonLd } from "../lib/schema";
 
 
 function NotFoundComponent() {
@@ -119,6 +120,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap",
       },
     ],
+    // Organization + founder structured data on every page (step 8).
+    scripts: [{ type: "application/ld+json", children: organizationJsonLd }],
 
   }),
   shellComponent: RootShell,

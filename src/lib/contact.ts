@@ -17,5 +17,8 @@ export const LINKEDIN_URL = "https://www.linkedin.com/company/ai-solutions-for-n
 export const FACEBOOK_URL = "https://www.facebook.com/aisolutionsegypt";
 export const YOUTUBE_URL = "https://www.youtube.com/@AIAutomationLab-n8n";
 
-// The founder's personal site (decision P25).
+// The founder (decisions P02, P25 and D03).
+export const FOUNDER_NAME = "Mohamed Ali Hafez";
+export const FOUNDER_NAME_AR = "محمد علي حافظ";
 export const FOUNDER_URL = "https://aisolutions-n8n.com";
+export const FOUNDER_LINKEDIN_URL = "https://www.linkedin.com/in/moh-ali-ai-solutions/";
