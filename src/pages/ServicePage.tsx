@@ -1,5 +1,6 @@
 import { ArrowLeft, Workflow, Bot, LayoutDashboard, Globe } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import {
   Accordion, AccordionContent, AccordionItem, AccordionTrigger,
@@ -97,6 +98,7 @@ export function ServicePage({ slug }: { slug: string }) {
           </a>
         </section>
       </main>
+      <Footer />
     </div>
   );
 }
@@ -114,6 +116,7 @@ export function ServiceNotFoundPage() {
           {d.servicePage.back}
         </a>
       </main>
+      <Footer />
     </div>
   );
 }

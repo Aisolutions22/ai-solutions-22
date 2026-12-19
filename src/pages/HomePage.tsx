@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Proof } from "@/components/Proof";
 import { Services } from "@/components/Services";
@@ -21,6 +22,7 @@ export function HomePage() {
         <Reveal><CaseStudies /></Reveal>
         <Reveal><Contact /></Reveal>
       </main>
+      <Footer />
     </div>
   );
 }

@@ -1,5 +1,6 @@
 import { ArrowLeft, Play, Image as ImageIcon, Sparkles, FlaskConical } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { WorkflowSvg } from "@/components/WorkflowSvg";
 import { ToolBadgeRow } from "@/components/ToolBadge";
@@ -126,6 +127,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
           </section>
         )}
       </main>
+      <Footer />
     </div>
   );
 }
@@ -143,6 +145,7 @@ export function CaseStudyNotFoundPage() {
           {d.caseStudyPage.back}
         </a>
       </main>
+      <Footer />
     </div>
   );
 }

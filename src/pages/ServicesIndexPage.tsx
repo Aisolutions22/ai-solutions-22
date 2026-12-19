@@ -1,5 +1,6 @@
 import { Workflow, Bot, LayoutDashboard, Globe, ArrowUpLeft } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { getServices, type ServiceIcon } from "@/lib/content";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
@@ -46,6 +47,7 @@ export function ServicesIndexPage() {
           })}
         </div>
       </main>
+      <Footer />
     </div>
   );
 }

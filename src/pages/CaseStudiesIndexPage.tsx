@@ -1,5 +1,6 @@
 import { ArrowUpLeft, Sparkles, FlaskConical } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { ToolBadgeRow } from "@/components/ToolBadge";
 import { getCases } from "@/lib/content";
@@ -55,6 +56,7 @@ export function CaseStudiesIndexPage() {
           ))}
         </div>
       </main>
+      <Footer />
     </div>
   );
 }

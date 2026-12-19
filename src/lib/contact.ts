@@ -1,9 +1,16 @@
 // Company contact details, kept in one place so every page shows the same
-// values (decisions P29 and P32 in the project log). Change them here only.
+// values (decisions P29, P32 and P33 in the project log). Change them here only.
 export const CONTACT_EMAIL = "sales@aisolutions-egypt.com";
 
 // WhatsApp in international format without "+" or spaces, as wa.me expects.
 export const WHATSAPP_NUMBER = "201038290203";
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
+// Shown to visitors; always render inside dir="ltr" so it reads correctly in Arabic.
+export const WHATSAPP_DISPLAY = "+20 103 829 0203";
 
 export const LINKEDIN_URL = "https://www.linkedin.com/company/ai-solutions-for-n8n-smart-agents/";
+export const FACEBOOK_URL = "https://www.facebook.com/aisolutionsegypt";
+export const YOUTUBE_URL = "https://www.youtube.com/@AIAutomationLab-n8n";
+
+// The founder's personal site (decision P25).
+export const FOUNDER_URL = "https://aisolutions-n8n.com";

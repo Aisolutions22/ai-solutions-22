@@ -1,5 +1,6 @@
 import { ArrowLeft } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { SignatureDivider } from "@/components/SignatureDivider";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
@@ -71,6 +72,7 @@ export function AboutPage() {
           </div>
         </section>
       </main>
+      <Footer />
     </div>
   );
 }

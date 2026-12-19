@@ -135,5 +135,11 @@ export const dict: Dict = {
     nextDesc: "Half an hour to discuss your current operations and identify the highest-impact automation opportunities — no commitment.",
     nextCta: "Book a free consultation",
   },
+  footer: {
+    tagline: "AI automation systems and AI agents for companies in Egypt and the GCC.",
+    contactTitle: "/ Direct contact",
+    followTitle: "/ Follow us",
+    whatsapp: "WhatsApp",
+  },
   langSwitch: { toEn: "EN", toAr: "AR" },
 };
