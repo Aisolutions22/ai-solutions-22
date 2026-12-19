@@ -1,8 +1,7 @@
-import { ArrowLeft, Play, Image as ImageIcon, Sparkles, FlaskConical } from "lucide-react";
+import { ArrowLeft, Sparkles, FlaskConical } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
-import { WorkflowSvg } from "@/components/WorkflowSvg";
 import { ToolBadgeRow } from "@/components/ToolBadge";
 import { getCaseBySlug, getCases } from "@/lib/content";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
@@ -45,19 +44,14 @@ export function CaseStudyPage({ slug }: { slug: string }) {
           <ToolBadgeRow tools={study.tools} />
         </div>
 
-        {/* Video */}
-        <div className="mt-10 aspect-video rounded-xl bg-panel grid place-items-center text-panel-foreground/70 overflow-hidden">
-          {study.videoUrl ? (
+        {/* Video, image and workflow diagram appear only when the project has
+            real ones (step 8.3). Empty "coming soon" boxes and a generic diagram
+            repeated on every project were removed. */}
+        {study.videoUrl && (
+          <div className="mt-10 aspect-video rounded-xl bg-panel overflow-hidden">
             <video src={study.videoUrl} controls className="w-full h-full object-cover" />
-          ) : (
-            <div className="flex flex-col items-center gap-2">
-              <div className="h-12 w-12 rounded-full bg-accent grid place-items-center">
-                <Play size={20} className="text-accent-foreground translate-x-[-2px]" />
-              </div>
-              <span className="text-xs font-mono uppercase tracking-widest">{d.caseStudyPage.videoPlaceholder}</span>
-            </div>
-          )}
-        </div>
+          </div>
+        )}
 
         {/* Challenge */}
         {study.challenge && (
@@ -84,25 +78,13 @@ export function CaseStudyPage({ slug }: { slug: string }) {
           </section>
         )}
 
-        {/* Image */}
-        <section className="mt-10">
-          <div className="aspect-video rounded-xl bg-panel grid place-items-center text-panel-foreground/70 overflow-hidden border border-border">
-            {study.imageUrl ? (
+        {study.imageUrl && (
+          <section className="mt-10">
+            <div className="aspect-video rounded-xl bg-panel overflow-hidden border border-border">
               <img src={study.imageUrl} alt={study.title} className="w-full h-full object-cover" />
-            ) : (
-              <div className="flex flex-col items-center gap-2">
-                <ImageIcon size={22} />
-                <span className="text-xs font-mono uppercase tracking-widest">{d.caseStudyPage.imagePlaceholder}</span>
-              </div>
-            )}
-          </div>
-        </section>
-
-        {/* Workflow */}
-        <section className="mt-12">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.caseStudyPage.workflowSection}</div>
-          <div className="mt-3 rounded-xl border border-border p-6 bg-card"><WorkflowSvg /></div>
-        </section>
+            </div>
+          </section>
+        )}
 
         {/* Impact */}
         <section className="mt-8 flex items-start gap-3 rounded-xl bg-foreground/[0.03] p-5">
