@@ -1,33 +1,43 @@
-# AI Solutions
+# AI Solutions Egypt
 
-> AI Solutions builds custom business automation systems and AI agents on n8n — including dashboards and web apps — to turn manual operations into systems that run on their own.
+> AI Solutions Egypt (also known as AI Solutions 22) builds AI automation systems for companies in Egypt and the GCC: n8n workflows, AI sales agents on WhatsApp, Instagram and Messenger, management dashboards, and websites connected to them.
 
-AI Solutions is a business-automation studio specializing in n8n workflows, AI agents, operational dashboards, and web/app development. We serve SMBs and operations teams across multiple sectors and countries, delivering tailored automations rather than off-the-shelf tools. The site is available in Arabic (default) and English.
+AI Solutions Egypt is a founder-led team. Founder: Mohamed Ali Hafez (محمد علي حافظ), with 14 years in the pharmaceutical market and 3 years building AI automation. Focus sectors: pharmaceutical and medical distribution, construction and engineering, and training and education.
+
+Track record: 32+ projects, 10+ industries, 6+ countries. Replies to inquiries within 2 hours. The site is in Arabic (default) and English.
+
+Contact: WhatsApp +201038290203, email sales@aisolutions-egypt.com.
 
 ## Core pages
-- [Home (Arabic)](/): Overview of services, proof, process, case studies, and contact.
-- [Home (English)](/en): English version of the homepage.
-- [About](/about): Founding story, differentiators, sectors served, and founder link (Arabic).
+- [Home (Arabic)](/): Services, track record, process, case studies and contact.
+- [Home (English)](/en): English version of the home page.
+- [About (Arabic)](/about): The team, how we work, and the founder.
 - [About (English)](/en/about): English version of the About page.
 
 ## Services
-- [Services index (Arabic)](/services): All four service lines.
-- [Services index (English)](/en/services): English version.
-- [n8n Automation](/services/n8n-automation): Custom n8n workflow automation for operations, sales, and back-office processes.
-- [AI Agents](/services/ai-agents): Custom AI agents for support, lead qualification, and internal ops.
-- [Dashboards](/services/dashboards): Operational dashboards that consolidate data from tools and workflows.
-- [Web Development](/services/web-development): Marketing sites and lightweight web apps tied to automations.
-- [n8n Automation (EN)](/en/services/n8n-automation)
-- [AI Agents (EN)](/en/services/ai-agents)
-- [Dashboards (EN)](/en/services/dashboards)
-- [Web Development (EN)](/en/services/web-development)
+- [Services (Arabic)](/services): All four services.
+- [Services (English)](/en/services): English version.
+- [Business automation with n8n](/en/services/n8n-automation): Connecting CRM, WhatsApp, inventory and invoicing into one workflow that runs on its own. Arabic: [/services/n8n-automation](/services/n8n-automation)
+- [AI agents](/en/services/ai-agents): Agents that answer inquiries, qualify leads and follow up on sales in the company's voice. Arabic: [/services/ai-agents](/services/ai-agents)
+- [Custom dashboards](/en/services/dashboards): Sales and operations data from scattered sources in one view. Arabic: [/services/dashboards](/services/dashboards)
+- [Web design & development](/en/services/web-development): Websites and web apps connected to the company's systems. Arabic: [/services/web-development](/services/web-development)
 
 ## Case studies
-- [Case studies index (Arabic)](/case-studies): All published case studies.
-- [Case studies index (English)](/en/case-studies): English version.
-- [Retail operations automation](/case-studies/retail-ops): WhatsApp + inventory + CRM automation with an AI agent for a multi-branch retailer.
-- [Clinic AI assistant](/case-studies/clinic-ai): AI-driven patient intake and scheduling assistant.
-- [B2B operations dashboard](/case-studies/b2b-dashboard): Unified operations dashboard for a B2B company.
-- [Retail case (EN)](/en/case-studies/retail-ops)
-- [Clinic case (EN)](/en/case-studies/clinic-ai)
-- [B2B dashboard case (EN)](/en/case-studies/b2b-dashboard)
+- [Case studies (Arabic)](/case-studies): All case studies.
+- [Case studies (English)](/en/case-studies): English version.
+- [Lead generation engine](/en/case-studies/lead-generation-engine) (B2B sales): A ready lead list delivered automatically every morning instead of hours of manual research.
+- [AI sales agent for Instagram & Messenger](/en/case-studies/ai-sales-agent-instagram-messenger) (Retail): Replies to text, voice and image messages around the clock.
+- [WhatsApp Business API sales agent](/en/case-studies/whatsapp-business-sales-agent) (Retail): One system that replaced a five-person sales team.
+- [Telegram study assistant](/en/case-studies/telegram-study-assistant) (Education): Turns a study PDF into an interactive lesson and sends a report to the parent.
+- [Dental clinic automation](/en/case-studies/dental-clinic-automation) (Healthcare): Booking, reminders and patient follow-up.
+- [Meeting recording & transcription](/en/case-studies/meeting-transcription-automation): Every meeting becomes a summary, decisions and assigned tasks.
+- [Contracts & contractual risk management](/en/case-studies/contracts-risk-management) (Legal): Flags high-risk contract clauses and renewal dates.
+- [Orders & inventory automation](/en/case-studies/orders-inventory-automation) (Retail): Orders and stock levels that update themselves.
+
+Each case study also has an Arabic page at the same path without /en, for example /case-studies/lead-generation-engine.
+
+## Company profiles
+- [Founder's site: Mohamed Ali Hafez](https://aisolutions-n8n.com)
+- [LinkedIn company page](https://www.linkedin.com/company/ai-solutions-for-n8n-smart-agents/)
+- [Facebook](https://www.facebook.com/aisolutionsegypt)
+- [YouTube](https://www.youtube.com/@AIAutomationLab-n8n)

@@ -1,10 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
+import { SITE_ORIGIN } from "@/lib/i18n";
+import { getCases, getServices } from "@/lib/content";
 
-const BASE_URL = "https://aisolutions22.cloud";
-
-const serviceSlugs = ["n8n-automation", "ai-agents", "dashboards", "web-development"];
-const caseSlugs = ["retail-ops", "clinic-ai", "b2b-dashboard"];
+// The domain and the page list both come from the code (decision P33), so the
+// sitemap always matches the real services and case studies, and moving to a
+// new domain only means changing SITE_ORIGIN.
+const serviceSlugs = getServices("en").map((s) => s.slug);
+const caseSlugs = getCases("en").map((c) => c.id);
 
 interface SitemapEntry {
   path: string;
@@ -34,7 +37,7 @@ export const Route = createFileRoute("/sitemap.xml")({
         const urls = paths.map((e) =>
           [
             `  <url>`,
-            `    <loc>${BASE_URL}${e.path}</loc>`,
+            `    <loc>${SITE_ORIGIN}${e.path}</loc>`,
             e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
             e.priority ? `    <priority>${e.priority}</priority>` : null,
             `  </url>`,
