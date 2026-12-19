@@ -1,10 +1,7 @@
-import { ArrowLeft, Workflow, Bot, LayoutDashboard, Globe } from "lucide-react";
+import { ArrowLeft, Workflow, Bot, LayoutDashboard, Globe, ChevronDown } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
-import {
-  Accordion, AccordionContent, AccordionItem, AccordionTrigger,
-} from "@/components/ui/accordion";
 import { getServiceBySlug, getCases, type ServiceIcon } from "@/lib/content";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import { whatsappLink } from "@/lib/contact";
@@ -67,14 +64,23 @@ export function ServicePage({ slug }: { slug: string }) {
 
         <section className="mt-14">
           <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.servicePage.faqSection}</div>
-          <Accordion type="single" collapsible className="mt-4">
-            {service.faq.map((f, i) => (
-              <AccordionItem key={f.q} value={`item-${i}`}>
-                <AccordionTrigger className="text-start text-foreground font-medium">{f.q}</AccordionTrigger>
-                <AccordionContent className="text-muted-foreground leading-relaxed">{f.a}</AccordionContent>
-              </AccordionItem>
+          {/* Native <details> keeps every answer in the server HTML, so search
+              engines and AI tools read the answers, not only the questions
+              (step 8.2). The Radix accordion only rendered an answer after a click. */}
+          <div className="mt-4">
+            {service.faq.map((f) => (
+              <details key={f.q} className="group border-b border-border">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 text-start text-sm font-medium text-foreground hover:underline [&::-webkit-details-marker]:hidden">
+                  <span>{f.q}</span>
+                  <ChevronDown
+                    className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180"
+                    aria-hidden="true"
+                  />
+                </summary>
+                <p className="pb-4 text-sm text-muted-foreground leading-relaxed">{f.a}</p>
+              </details>
             ))}
-          </Accordion>
+          </div>
         </section>
 
         {related.length > 0 && (
