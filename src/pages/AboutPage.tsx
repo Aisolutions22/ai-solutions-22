@@ -57,8 +57,8 @@ export function AboutPage() {
           <h2 className="mt-3 font-display font-semibold text-2xl sm:text-3xl text-foreground">
             {locale === "ar" ? FOUNDER_NAME_AR : FOUNDER_NAME}
           </h2>
-          <p className="mt-1 text-sm text-muted-foreground" dir={locale === "ar" ? "ltr" : "rtl"}>
-            {locale === "ar" ? FOUNDER_NAME : FOUNDER_NAME_AR}
+          <p className="mt-1 text-sm text-muted-foreground">
+            <span dir={locale === "ar" ? "ltr" : "rtl"}>{locale === "ar" ? FOUNDER_NAME : FOUNDER_NAME_AR}</span>
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">{d.about.founderBio}</p>
           <a href={FOUNDER_URL} target="_blank" rel="noopener" className="mt-5 inline-flex items-center gap-2 text-accent font-semibold hover:opacity-80">
