@@ -109,6 +109,8 @@ export const dict: Dict = {
     cardFoot2: "Made with n8n + AI",
     rights: "All rights reserved",
     mailSubject: "Free consultation request",
+    waBook: "Hello, I'd like to book a free consultation with AI Solutions.",
+    waService: "Hello, I'd like to book a free consultation about: ",
   },
   about: {
     section: "/ About",

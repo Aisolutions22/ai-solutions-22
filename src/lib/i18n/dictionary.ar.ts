@@ -107,6 +107,8 @@ export const dict = {
     cardFoot2: "Made with n8n + AI",
     rights: "جميع الحقوق محفوظة",
     mailSubject: "طلب استشارة مجانية",
+    waBook: "مرحباً، أرغب في حجز استشارة مجانية مع AI Solutions.",
+    waService: "مرحباً، أرغب في حجز استشارة مجانية بخصوص خدمة: ",
   },
   about: {
     section: "/ من نحن",

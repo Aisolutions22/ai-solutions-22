@@ -7,6 +7,7 @@ import {
 } from "@/components/ui/accordion";
 import { getServiceBySlug, getCases, type ServiceIcon } from "@/lib/content";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
+import { whatsappLink } from "@/lib/contact";
 
 const iconMap: Record<ServiceIcon, typeof Workflow> = {
   Workflow, Bot, LayoutDashboard, Globe,
@@ -93,7 +94,7 @@ export function ServicePage({ slug }: { slug: string }) {
         <section className="mt-16 rounded-2xl bg-panel text-panel-foreground p-8 sm:p-10 text-center">
           <h2 className="font-display font-bold text-2xl sm:text-3xl">{d.servicePage.readyH2}</h2>
           <p className="mt-3 text-panel-foreground/70 text-sm sm:text-base">{d.servicePage.readyDesc}</p>
-          <a href={localizeHref("/#contact", locale)} className="mt-6 inline-flex items-center h-11 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
+          <a href={whatsappLink(d.contact.waService + service.title)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center h-11 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
             {d.servicePage.readyCta}
           </a>
         </section>

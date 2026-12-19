@@ -1,6 +1,7 @@
 import { ArrowLeft } from "lucide-react";
 import { HeroNetwork } from "./SignatureDivider";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
+import { whatsappLink } from "@/lib/contact";
 
 export function Hero() {
   const d = useDict();
@@ -25,7 +26,8 @@ export function Hero() {
 
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <a
-            href={localizeHref("/#contact", locale)}
+            href={whatsappLink(d.contact.waBook)}
+            target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition"
           >
             {d.hero.ctaBook}

@@ -5,6 +5,11 @@ export const CONTACT_EMAIL = "sales@aisolutions-egypt.com";
 // WhatsApp in international format without "+" or spaces, as wa.me expects.
 export const WHATSAPP_NUMBER = "201038290203";
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
+// Opens a WhatsApp chat with a ready message (decision P32: booking goes to WhatsApp).
+export function whatsappLink(message: string): string {
+  return `${WHATSAPP_URL}?text=${encodeURIComponent(message)}`;
+}
+
 // Shown to visitors; always render inside dir="ltr" so it reads correctly in Arabic.
 export const WHATSAPP_DISPLAY = "+20 103 829 0203";
 

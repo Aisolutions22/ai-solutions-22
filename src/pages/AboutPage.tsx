@@ -4,7 +4,7 @@ import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { SignatureDivider } from "@/components/SignatureDivider";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
-import { CONTACT_EMAIL } from "@/lib/contact";
+import { whatsappLink } from "@/lib/contact";
 
 export function AboutPage() {
   const d = useDict();
@@ -65,7 +65,7 @@ export function AboutPage() {
             <div className="font-mono text-xs text-panel-foreground/60 uppercase tracking-widest">{d.about.nextSection}</div>
             <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl leading-tight">{d.about.nextH2}</h2>
             <p className="mt-4 text-panel-foreground/70 leading-relaxed">{d.about.nextDesc}</p>
-            <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(d.contact.mailSubject)}`} className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
+            <a href={whatsappLink(d.contact.waBook)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
               {d.about.nextCta}
               <ArrowLeft size={18} />
             </a>

@@ -3,6 +3,7 @@ import { Menu, X, Sun, Moon } from "lucide-react";
 
 import { useRouterState } from "@tanstack/react-router";
 import { useLocale, useDict, localizeHref, alternatePath } from "@/lib/i18n";
+import { whatsappLink } from "@/lib/contact";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -35,7 +36,7 @@ export function Navbar() {
   ];
 
   const logoHref = localizeHref("/#top", locale);
-  const ctaHref = localizeHref("/#contact", locale);
+  const ctaHref = whatsappLink(d.contact.waBook);
 
   return (
     <header className="sticky top-0 z-50 bg-background/85 backdrop-blur-md border-b border-border">
@@ -73,6 +74,7 @@ export function Navbar() {
 
           <a
             href={ctaHref}
+            target="_blank" rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center h-10 px-5 rounded-full bg-accent text-accent-foreground text-sm font-semibold hover:opacity-90 transition"
           >
             {d.nav.cta}
@@ -97,6 +99,7 @@ export function Navbar() {
             ))}
             <a
               href={ctaHref}
+              target="_blank" rel="noopener noreferrer"
               onClick={() => setOpen(false)}
               className="sm:hidden inline-flex items-center justify-center h-11 px-5 rounded-full bg-accent text-accent-foreground font-semibold"
             >

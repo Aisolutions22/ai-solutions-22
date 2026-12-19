@@ -1,6 +1,6 @@
 import { ArrowLeft, Mail, MessageCircle, Linkedin } from "lucide-react";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
-import { CONTACT_EMAIL, WHATSAPP_URL, LINKEDIN_URL } from "@/lib/contact";
+import { CONTACT_EMAIL, WHATSAPP_URL, LINKEDIN_URL, whatsappLink } from "@/lib/contact";
 
 export function Contact() {
   const d = useDict();
@@ -60,7 +60,8 @@ export function Contact() {
               </h3>
               <p className="mt-4 text-panel-foreground/70 leading-relaxed">{d.contact.cardDesc}</p>
               <a
-                href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(d.contact.mailSubject)}`}
+                href={whatsappLink(d.contact.waBook)}
+                target="_blank" rel="noopener noreferrer"
                 className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition"
               >
                 {d.contact.cardCta}
