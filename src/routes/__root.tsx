@@ -101,9 +101,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "AI Solutions Egypt تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده.",
       },
       { property: "og:type", content: "website" },
+      // No twitter:title / twitter:description here: X falls back to each
+      // page's og:title and og:description. A site-wide value made every page,
+      // English included, share with the Arabic home-page title (step 8.5).
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "AI Solutions Egypt — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n" },
-      { name: "twitter:description", content: "AI Solutions Egypt تبني أنظمة أتمتة أعمال ووكلاء ذكاء اصطناعي مخصصة على n8n، مع Dashboards ومواقع ويب لتحويل عملياتك اليدوية إلى نظام يشتغل لوحده." },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/KtqGVkh2ZOQmeKb7IKlh7rKzoS92/social-images/social-1784851075497-28a93424-7f55-4fdb-a7a3-577d45c4ebec.webp" },
       { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/KtqGVkh2ZOQmeKb7IKlh7rKzoS92/social-images/social-1784851075497-28a93424-7f55-4fdb-a7a3-577d45c4ebec.webp" },
     ],
