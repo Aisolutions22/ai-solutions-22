@@ -166,6 +166,48 @@ const casesRaw: CaseStudyRaw[] = [
     },
   },
   {
+    // Real client, named with the client's approval, live link given by Mohamed (step 8.7, decision P31).
+    id: "crunchy-restaurant-ordering",
+    sector: { ar: "مطاعم", en: "Restaurants" },
+    title: {
+      ar: "نظام طلبات وحسابات لمطعم Crunchy",
+      en: "Ordering & accounts system for Crunchy restaurant",
+    },
+    summary: {
+      ar: "منيو وطلبات أونلاين، وحسابات العملاء والمصروفات والتقارير في نظام واحد شغال Live.",
+      en: "Online menu and ordering, plus customer accounts, expenses and reports, in one live system.",
+    },
+    challenge: {
+      ar: "المطعم يحتاج قناة طلب أونلاين باسمه، تعرض منيو كبيراً بأقسام كثيرة، وتتابع في نفس الوقت حسابات العملاء الجارية والمصروفات والتقارير المالية.",
+      en: "The restaurant needed its own online ordering channel for a large, multi-section menu, while also tracking customers' running accounts, expenses and financial reports.",
+    },
+    solutionSteps: {
+      ar: [
+        "موقع طلبات بالعربي والإنجليزي، فيه المنيو بأقسامه، والبحث، والسلة، وتسجيل الدخول.",
+        "مسار طلب للعملاء أصحاب الحساب الجاري، ومسار للزوار يدفعون فوراً.",
+        "لوحة إدارة للمنيو وحسابات العملاء والمصروفات والتقارير المالية.",
+        "تخصيص الهوية والعملة، ودعم كامل للعربي من اليمين لليسار.",
+      ],
+      en: [
+        "A bilingual Arabic/English ordering site with the full menu by section, search, cart and sign-in.",
+        "One ordering flow for customers on running accounts and another for visitors who pay immediately.",
+        "An admin dashboard for the menu, customer accounts, expenses and financial reports.",
+        "Custom branding and currency, with full right-to-left Arabic support.",
+      ],
+    },
+    stack: ["Lovable", "Supabase"],
+    tools: t(["Lovable", "Supabase"]),
+    impact: {
+      ar: "المنيو والطلبات والحسابات والتقارير في نظام واحد، شغال Live للعملاء.",
+      en: "Menu, orders, accounts and reports in one system, live for customers.",
+    },
+    featured: {
+      ar: "شغال Live: crunchy-food.lovable.app",
+      en: "Live: crunchy-food.lovable.app",
+    },
+    featuredUrl: "https://crunchy-food.lovable.app/",
+  },
+  {
     id: "telegram-study-assistant",
     sector: { ar: "تعليم", en: "Education" },
     title: {
@@ -245,7 +287,7 @@ const casesRaw: CaseStudyRaw[] = [
   },
   {
     id: "meeting-transcription-automation",
-    sector: { ar: "إنتاجية", en: "Productivity" },
+    sector: { ar: "عقارات", en: "Real estate" },
     title: {
       ar: "تسجيل وتفريغ الاجتماعات",
       en: "Meeting recording & transcription",

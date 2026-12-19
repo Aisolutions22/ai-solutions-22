@@ -5,6 +5,7 @@ import { AmbientBackground } from "@/components/AmbientBackground";
 import { SignatureDivider } from "@/components/SignatureDivider";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import { whatsappLink, FOUNDER_URL, FOUNDER_NAME, FOUNDER_NAME_AR } from "@/lib/contact";
+import { getCaseBySlug } from "@/lib/content";
 
 export function AboutPage() {
   const d = useDict();
@@ -19,6 +20,19 @@ export function AboutPage() {
         <p className="mt-5 text-lg text-muted-foreground leading-relaxed">{d.about.intro}</p>
 
         <div className="mt-12"><SignatureDivider /></div>
+
+        <section className="mt-14">
+          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.about.specSection}</div>
+          <h2 className="mt-3 font-display font-semibold text-2xl sm:text-3xl text-foreground">{d.about.specH2}</h2>
+          <div className="mt-5 grid gap-4">
+            {d.about.specialties.map((it) => (
+              <article key={it.title} className="rounded-2xl border border-border bg-card p-5">
+                <h3 className="font-display font-semibold text-foreground">{it.title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{it.desc}</p>
+              </article>
+            ))}
+          </div>
+        </section>
 
         <section className="mt-14">
           <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.about.whySection}</div>
@@ -41,11 +55,27 @@ export function AboutPage() {
 
         <section className="mt-14">
           <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.about.sectorsSection}</div>
-          <div className="mt-4 flex flex-wrap gap-2">
+          <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{d.about.sectorsDesc}</p>
+          <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {d.about.sectors.map((s) => (
-              <span key={s} className="font-mono text-xs px-3 py-1.5 rounded-full bg-foreground/5 text-foreground">{s}</span>
+              <li key={s.name} className="rounded-2xl border border-border bg-card p-4">
+                <h3 className="font-display font-semibold text-foreground">{s.name}</h3>
+                <p className="mt-1 text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
+                {s.cases.length > 0 && (
+                  <div className="mt-2 flex flex-col gap-1">
+                    {s.cases.map((slug) => {
+                      const c = getCaseBySlug(slug, locale);
+                      return c ? (
+                        <a key={slug} href={localizeHref(`/case-studies/${slug}`, locale)} className="text-sm text-accent font-semibold hover:opacity-80">
+                          {c.title}
+                        </a>
+                      ) : null;
+                    })}
+                  </div>
+                )}
+              </li>
             ))}
-          </div>
+          </ul>
           <a href={localizeHref("/case-studies", locale)} className="mt-5 inline-flex items-center gap-2 text-sm text-accent font-semibold hover:opacity-80">
             {d.about.sectorsCta}
             <ArrowLeft size={14} />

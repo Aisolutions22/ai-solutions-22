@@ -4,7 +4,7 @@
 
 AI Solutions Egypt is a founder-led team. Founder: Mohamed Ali Hafez (محمد علي حافظ), with 14 years in the pharmaceutical market and 3 years building AI automation. Focus sectors: pharmaceutical and medical distribution, construction and engineering, and training and education.
 
-Track record: 32+ projects, 10+ industries, 6+ countries. Replies to inquiries within 2 hours. The site is in Arabic (default) and English.
+Track record: 32+ projects, 10+ industries, 6+ countries. Industries with delivered client projects: retail and e-commerce, restaurants, real estate, education, healthcare, legal services, B2B sales, manufacturing, religious tourism, recruitment, and consulting and digital transformation. Replies to inquiries within 2 hours. The site is in Arabic (default) and English.
 
 Contact: WhatsApp +201038290203, email sales@aisolutions-egypt.com.
 
@@ -28,9 +28,10 @@ Contact: WhatsApp +201038290203, email sales@aisolutions-egypt.com.
 - [Lead generation engine](/en/case-studies/lead-generation-engine) (B2B sales): A ready lead list delivered automatically every morning instead of hours of manual research.
 - [AI sales agent for Instagram & Messenger](/en/case-studies/ai-sales-agent-instagram-messenger) (Retail): Replies to text, voice and image messages around the clock.
 - [WhatsApp Business API sales agent](/en/case-studies/whatsapp-business-sales-agent) (Retail): One system that replaced a five-person sales team.
+- [Ordering & accounts system for Crunchy restaurant](/en/case-studies/crunchy-restaurant-ordering) (Restaurants): Online menu and ordering, customer accounts, expenses and reports in one system, live at https://crunchy-food.lovable.app/
 - [Telegram study assistant](/en/case-studies/telegram-study-assistant) (Education): Turns a study PDF into an interactive lesson and sends a report to the parent.
 - [Dental clinic automation](/en/case-studies/dental-clinic-automation) (Healthcare): Booking, reminders and patient follow-up.
-- [Meeting recording & transcription](/en/case-studies/meeting-transcription-automation): Every meeting becomes a summary, decisions and assigned tasks.
+- [Meeting recording & transcription](/en/case-studies/meeting-transcription-automation) (Real estate): Every meeting becomes a summary, decisions and assigned tasks.
 - [Contracts & contractual risk management](/en/case-studies/contracts-risk-management) (Legal): Flags high-risk contract clauses and renewal dates.
 - [Orders & inventory automation](/en/case-studies/orders-inventory-automation) (Retail): Orders and stock levels that update themselves.
 
