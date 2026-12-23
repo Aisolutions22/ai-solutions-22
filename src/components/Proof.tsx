@@ -7,7 +7,7 @@ import { useDict } from "@/lib/i18n";
 // JavaScript can capture a number mid-count. Each value is a single string so
 // the HTML has no split text nodes (e.g. "+" and "32" read as "+ 32").
 // The section still fades in through the <Reveal> wrapper on the home page.
-const stats = ["+32", "+10", "+6", "2h"];
+const stats = ["+32", "+10", "+7", "2h"];
 
 function Stat({ value, label }: { value: string; label: string }) {
   return (
