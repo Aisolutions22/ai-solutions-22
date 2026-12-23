@@ -46,4 +46,4 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
-Sitemap: https://aisolutions22.cloud/sitemap.xml
+Sitemap: https://aisolutions-egypt.com/sitemap.xml

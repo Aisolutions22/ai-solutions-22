@@ -52,7 +52,7 @@ export function alternatePath(pathname: string): { ar: string; en: string } {
   return { ar: pathname, en };
 }
 
-export const SITE_ORIGIN = "https://aisolutions22.cloud";
+export const SITE_ORIGIN = "https://aisolutions-egypt.com";
 
 /**
  * Emit hreflang link tags for a given canonical AR path.
