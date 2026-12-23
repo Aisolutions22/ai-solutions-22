@@ -16,6 +16,7 @@ import { localeFromPath, dicts, localizeHref } from "../lib/i18n";
 import { Navbar } from "../components/Navbar";
 import { Footer } from "../components/Footer";
 import { organizationJsonLd } from "../lib/schema";
+import { gaBootstrap, gaScriptSrc, trackPageView, trackContactClicks } from "../lib/analytics";
 
 
 // 404 page in the visitor's language, with the site's navbar and footer
@@ -126,7 +127,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
     ],
     // Organization + founder structured data on every page (step 8).
-    scripts: [{ type: "application/ld+json", children: organizationJsonLd }],
+    // Google Analytics 4 (step 10), then the structured data.
+    scripts: [
+      { src: gaScriptSrc, async: true },
+      { children: gaBootstrap },
+      { type: "application/ld+json", children: organizationJsonLd },
+    ],
 
   }),
   shellComponent: RootShell,
@@ -158,6 +164,19 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const href = useRouterState({ select: (s) => s.location.href });
+
+  // A page view per route, sent after the head (and its title) has updated.
+  useEffect(() => {
+    const id = window.setTimeout(trackPageView, 0);
+    return () => window.clearTimeout(id);
+  }, [href]);
+
+  // WhatsApp and email clicks anywhere on the site.
+  useEffect(() => {
+    document.addEventListener("click", trackContactClicks, true);
+    return () => document.removeEventListener("click", trackContactClicks, true);
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>
