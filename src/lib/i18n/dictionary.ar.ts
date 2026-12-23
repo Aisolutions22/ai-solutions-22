@@ -24,8 +24,8 @@ export const dict = {
     aria: "أرقامنا",
     items: [
       { label: "مشروع مُنجَز" },
-      { label: "قطاع صناعي" },
-      { label: "دولة" },
+      { label: "قطاعات" },
+      { label: "دول" },
       { label: "وقت الاستجابة" },
     ],
   },
