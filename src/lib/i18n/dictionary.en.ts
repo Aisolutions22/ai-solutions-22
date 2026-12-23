@@ -127,7 +127,7 @@ export const dict: Dict = {
     whySection: "/ Why we started",
     whyH2: "We started from real market demand",
     whyDesc:
-      "AI Solutions Egypt started in response to growing demand from companies for everyday business automation, app interfaces, data analysis, and internal tools that replace routine work. Since then we have delivered 32+ projects across 10+ industries in 6+ countries. The team is led by a founder with 14 years in pharmaceutical sales and distribution, so every project starts with a business question: where are time and money being lost? Then we pick the tool that solves it.",
+      "AI Solutions Egypt started in response to growing demand from companies for everyday business automation, app interfaces, data analysis, and internal tools that replace routine work. Since then we have delivered 32+ projects across 10+ industries in 6+ countries. The team is led by a founder with 13+ years in pharmaceutical sales and distribution, so every project starts with a business question: where are time and money being lost? Then we pick the tool that solves it.",
     diffSection: "/ What sets us apart",
     differentiators: [
       { title: "Not an off-the-shelf tool, a system built to fit you", desc: "Every client operates differently, and generic automation breaks the moment things get slightly complex." },
@@ -154,7 +154,7 @@ export const dict: Dict = {
     founderCta: "Meet the founder",
     founderSection: "/ Founder",
     founderBio:
-      "Mohamed Ali Hafez founded AI Solutions Egypt and leads its team. He has 14 years in the pharmaceutical market and 3 years building AI automation systems.",
+      "Mohamed Ali Hafez founded AI Solutions Egypt and leads its team. He has 13+ years in the pharmaceutical market and 3 years building AI automation systems.",
     nextSection: "/ Next step",
     nextH2: "Ready to start? Book a free consultation",
     nextDesc: "Half an hour to understand your operations and pick the highest-impact automation opportunity, then a free demo of one workflow on sample data before any commitment.",
