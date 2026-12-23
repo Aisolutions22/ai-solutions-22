@@ -171,5 +171,23 @@ export const dict: Dict = {
     desc: "The page you're looking for doesn't exist or has been moved.",
     home: "Back to home",
   },
+  privacy: {
+    footerLink: "Privacy policy",
+    h1: "Privacy policy",
+    updated: "Last updated: 23 December 2026",
+    sections: [
+      { h: "Who we are", p: ["AI Solutions Egypt operates aisolutions-egypt.com. For privacy questions, contact sales@aisolutions-egypt.com"] },
+      { h: "What we collect", p: [
+        "What you send us yourself: when you contact us on WhatsApp or by email, we receive your name, your number or email address, and the content of your message. The site has no sign-up forms.",
+        "Usage data: we use Google Analytics to see which pages are visited, the type of device, the approximate country or city, and where the visit came from. Google Analytics uses cookies, and we do not use it to identify you.",
+      ] },
+      { h: "Why we use it", p: ["To reply to your inquiries and provide our services, and to improve the site and learn which pages help our visitors."] },
+      { h: "Who we share it with", p: ["We do not sell your data. It passes through the service providers we use to run the site and communicate: Google (Analytics), Meta (WhatsApp), and our hosting and email providers."] },
+      { h: "How long we keep it", p: ["We keep correspondence for as long as we need it to serve you. Google keeps Analytics data according to its default setting."] },
+      { h: "Your rights", p: ["You can ask to see, correct or delete your data at any time at sales@aisolutions-egypt.com, and we will reply within a reasonable time."] },
+      { h: "Cookies", p: ["You can block or delete cookies in your browser settings without affecting your use of the site."] },
+      { h: "Changes", p: ["We may update this policy. The date of the last update appears at the top of the page."] },
+    ],
+  },
   langSwitch: { toEn: "EN", toAr: "AR" },
 };

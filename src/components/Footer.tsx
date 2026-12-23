@@ -1,5 +1,5 @@
 import { Mail, MessageCircle, Linkedin, Facebook, Youtube } from "lucide-react";
-import { useDict } from "@/lib/i18n";
+import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import {
   CONTACT_EMAIL,
   WHATSAPP_URL,
@@ -15,6 +15,7 @@ import {
 // existed only on the home page.
 export function Footer() {
   const d = useDict();
+  const locale = useLocale();
   const social = [
     { href: LINKEDIN_URL, label: "LinkedIn", Icon: Linkedin },
     { href: FACEBOOK_URL, label: "Facebook", Icon: Facebook },
@@ -93,8 +94,11 @@ export function Footer() {
       </div>
 
       <div className="border-t border-border">
-        <div className="mx-auto max-w-6xl px-5 sm:px-8 py-6 text-xs text-muted-foreground">
-          © {new Date().getFullYear()} AI Solutions Egypt — {d.contact.rights}
+        <div className="mx-auto max-w-6xl px-5 sm:px-8 py-6 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground">
+          <span>© {new Date().getFullYear()} AI Solutions Egypt — {d.contact.rights}</span>
+          <a href={localizeHref("/privacy", locale)} className="hover:text-accent transition-colors">
+            {d.privacy.footerLink}
+          </a>
         </div>
       </div>
     </footer>
