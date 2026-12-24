@@ -8,7 +8,7 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -167,9 +167,16 @@ function RootShell({ children }: { children: ReactNode }) {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const href = useRouterState({ select: (s) => s.location.href });
+  const firstPage = useRef(true);
 
-  // A page view per route, sent after the head (and its title) has updated.
+  // The Google tag sends the page view for every page load by itself (P48).
+  // A page view is sent from here only when the route changes inside the app
+  // without a reload, after the head (and its title) has updated.
   useEffect(() => {
+    if (firstPage.current) {
+      firstPage.current = false;
+      return;
+    }
     const id = window.setTimeout(trackPageView, 0);
     return () => window.clearTimeout(id);
   }, [href]);

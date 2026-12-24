@@ -1,8 +1,13 @@
 // Google Analytics 4 for aisolutions-egypt.com (step 10).
-// Page views are sent by hand after each route change, once the new page
-// title is in place, so reports show the right title for every page.
+// The Google tag of this property sends the page_view for every page load by
+// itself: it starts on gtm.init and ignores the config command from the page
+// (checked on the live site on 24 December, decision P48), so the code sends no
+// page_view on load. Every link on the site is a normal link, so every page is
+// a full load with its title already in the HTML. trackPageView is kept only
+// for a route change inside the app without a reload, which the site does not
+// use today.
 // In GA4 > Admin > Data streams > Enhanced measurement, "Page changes based on
-// browser history events" must stay OFF, or client-side page views count twice.
+// browser history events" must stay OFF, or such route changes count twice.
 export const GA_MEASUREMENT_ID = "G-7D3Z4V2ZD7";
 const PRODUCTION_HOST = "aisolutions-egypt.com";
 
@@ -16,7 +21,7 @@ declare global {
 
 // Inline bootstrap. Data is only collected on the production domain, so the
 // Lovable preview and local builds never add visits to the reports.
-export const gaBootstrap = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;if(location.hostname==='${PRODUCTION_HOST}'){gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}',{send_page_view:false});}`;
+export const gaBootstrap = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;if(location.hostname==='${PRODUCTION_HOST}'){gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');}`;
 
 export const gaScriptSrc = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
 
