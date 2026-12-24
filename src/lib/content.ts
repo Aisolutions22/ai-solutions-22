@@ -242,10 +242,12 @@ const casesRaw: CaseStudyRaw[] = [
       ar: "درس تفاعلي كامل + تقرير أداء لكل جلسة دراسة، تلقائياً.",
       en: "A full interactive lesson plus a per-session performance report — automatically.",
     },
-    // Past event with its date and the LinkedIn post (step 8.4, decision P30).
+    // Past event with its date and the LinkedIn post (step 8.4, decisions P30
+    // and P51). The meetup was on Friday 31 July 2026 (organisers' page:
+    // https://luma.com/n8n-qm4x); 3 August is the date of the LinkedIn post.
     featured: {
-      ar: "عُرض Live في n8n Meetup Cairo يوم 3 أغسطس 2026",
-      en: "Presented live at n8n Meetup Cairo on 3 August 2026",
+      ar: "عُرض Live في n8n Meetup Cairo يوم 31 يوليو 2026",
+      en: "Presented live at n8n Meetup Cairo on 31 July 2026",
     },
     featuredUrl: "https://lnkd.in/p/e2RMGsQN",
   },
