@@ -4,6 +4,8 @@ import { Menu, X, Sun, Moon } from "lucide-react";
 import { useRouterState } from "@tanstack/react-router";
 import { useLocale, useDict, localizeHref, alternatePath } from "@/lib/i18n";
 import { whatsappLink } from "@/lib/contact";
+import headerLogoLight from "@/assets/header-logo-light.png.asset.json";
+import headerLogoDark from "@/assets/header-logo-dark.png.asset.json";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -43,11 +45,28 @@ export function Navbar() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
         <a
           href={logoHref}
-          className="font-display font-bold text-lg tracking-tight text-foreground shrink-0"
+          dir="ltr"
+          aria-label="AI Solutions Egypt"
+          className="inline-flex shrink-0 items-center"
         >
-          AI Solutions Egypt
+          <img
+            src={headerLogoLight.url}
+            alt=""
+            aria-hidden="true"
+            width={983}
+            height={176}
+            className="block h-[26px] w-auto min-[380px]:h-[30px] lg:h-[38px] xl:h-[44px] dark:hidden"
+          />
+          <img
+            src={headerLogoDark.url}
+            alt=""
+            aria-hidden="true"
+            width={983}
+            height={176}
+            className="hidden h-[26px] w-auto min-[380px]:h-[30px] lg:h-[38px] xl:h-[44px] dark:block"
+          />
         </a>
-        <nav className="hidden md:flex items-center gap-8 text-sm text-foreground">
+        <nav className="hidden lg:flex items-center gap-8 text-sm text-foreground">
           {links.map((l) => (
             <a key={l.href} href={l.href} className="hover:text-accent transition-colors">
               {l.label}
@@ -81,7 +100,7 @@ export function Navbar() {
           </a>
           <button
             onClick={() => setOpen((v) => !v)}
-            className="md:hidden h-10 w-10 inline-flex items-center justify-center rounded-full hover:bg-foreground/5 transition-colors"
+            className="lg:hidden h-10 w-10 inline-flex items-center justify-center rounded-full hover:bg-foreground/5 transition-colors"
             aria-label={d.nav.menu}
             aria-expanded={open}
           >
@@ -90,7 +109,7 @@ export function Navbar() {
         </div>
       </div>
       {open && (
-        <div className="md:hidden border-t border-border bg-background">
+        <div className="lg:hidden border-t border-border bg-background">
           <nav className="flex flex-col px-5 py-4 gap-4 text-sm">
             {links.map((l) => (
               <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="py-3 px-2 -mx-2 rounded-lg hover:bg-foreground/5 active:bg-foreground/10 transition-colors">
