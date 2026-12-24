@@ -22,3 +22,6 @@ export const FOUNDER_NAME = "Mohamed Ali Hafez";
 export const FOUNDER_NAME_AR = "محمد علي حافظ";
 export const FOUNDER_URL = "https://aisolutions-n8n.com";
 export const FOUNDER_LINKEDIN_URL = "https://www.linkedin.com/in/moh-ali-ai-solutions/";
+// One GitHub account for the founder and the company. It is listed on the
+// founder (Person) only, with the same URL as on aisolutions-n8n.com.
+export const FOUNDER_GITHUB_URL = "https://github.com/Aisolutions22";

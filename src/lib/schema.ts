@@ -9,14 +9,19 @@ import {
   FOUNDER_NAME_AR,
   FOUNDER_URL,
   FOUNDER_LINKEDIN_URL,
+  FOUNDER_GITHUB_URL,
 } from "./contact";
 
 // Structured data that tells search engines and AI tools who the company is
 // and who founded it (decisions D01, P24, P29). Only facts that are decided in
 // the project log go here: no street address and no "registered company"
 // claim until registration is complete (decision P05).
+//
+// One entity across both sites (decision P45): the company is defined here
+// only, and the founder uses the same @id as on his own site
+// (aisolutions-n8n.com), so search engines and AI tools join the two.
 const ORG_ID = `${SITE_ORIGIN}/#organization`;
-const FOUNDER_ID = `${SITE_ORIGIN}/about#founder`;
+const FOUNDER_ID = `${FOUNDER_URL}/#person`;
 
 export const organizationJsonLd = JSON.stringify({
   "@context": "https://schema.org",
@@ -51,7 +56,8 @@ export const organizationJsonLd = JSON.stringify({
       jobTitle: "Founder",
       worksFor: { "@id": ORG_ID },
       url: FOUNDER_URL,
-      sameAs: [FOUNDER_URL, FOUNDER_LINKEDIN_URL],
+      // Personal profiles only; the company pages stay on the Organization.
+      sameAs: [FOUNDER_LINKEDIN_URL, FOUNDER_GITHUB_URL],
     },
   ],
 });
