@@ -1,4 +1,5 @@
 import { ArrowLeft, Mail, MessageCircle, Linkedin } from "lucide-react";
+import { InsetPanel } from "./InsetPanel";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import { CONTACT_EMAIL, WHATSAPP_URL, LINKEDIN_URL, whatsappLink } from "@/lib/contact";
 
@@ -49,9 +50,8 @@ export function Contact() {
             </div>
           </div>
 
-          <div className="relative rounded-3xl bg-panel text-panel-foreground p-8 sm:p-12 overflow-hidden">
-            <div className="absolute -top-24 -left-24 h-64 w-64 rounded-full opacity-30 blur-3xl" style={{ background: "var(--accent)" }} aria-hidden="true" />
-            <div className="relative">
+          <InsetPanel radius="rounded-3xl" contentClassName="p-8 sm:p-12">
+            <div>
               <div className="font-mono text-xs text-panel-foreground/60 uppercase tracking-widest">
                 {d.contact.cardSection}
               </div>
@@ -73,7 +73,7 @@ export function Contact() {
                 <span>{d.contact.cardFoot2}</span>
               </div>
             </div>
-          </div>
+          </InsetPanel>
         </div>
       </div>
     </section>

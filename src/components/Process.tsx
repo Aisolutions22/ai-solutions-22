@@ -1,11 +1,12 @@
 import { SignatureDivider } from "./SignatureDivider";
+import { InsetPanel } from "./InsetPanel";
 import { useDict } from "@/lib/i18n";
 
 export function Process() {
   const d = useDict();
   return (
-    <section id="process" className="bg-panel text-panel-foreground py-20 sm:py-28">
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+    <section id="process" className="px-3 sm:px-6 py-6 sm:py-10">
+      <InsetPanel className="mx-auto max-w-6xl" contentClassName="px-6 sm:px-12 py-16 sm:py-20">
         <div className="max-w-2xl">
           <div className="font-mono text-xs text-panel-foreground/60 uppercase tracking-widest">
             {d.process.section}
@@ -40,7 +41,7 @@ export function Process() {
         <div className="mt-20 opacity-90">
           <SignatureDivider />
         </div>
-      </div>
+      </InsetPanel>
     </section>
   );
 }

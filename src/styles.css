@@ -133,6 +133,19 @@
 .ambient-glow-a { background: var(--accent); opacity: var(--glow-accent-opacity); }
 .ambient-glow-b { background: var(--brand-blue); opacity: var(--glow-blue-opacity); animation-duration: 28s; animation-delay: -9s; }
 
+/* Dots inside dark panels, fading away from the lit corner (DESIGN.md, 4) */
+.panel-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.9) 1px, transparent 1px);
+  background-size: 34px 34px;
+  opacity: 0.09;
+  -webkit-mask-image: radial-gradient(120% 100% at 0% 0%, #000 25%, transparent 75%);
+  mask-image: radial-gradient(120% 100% at 0% 0%, #000 25%, transparent 75%);
+}
+[dir="ltr"] .panel-grid {
+  -webkit-mask-image: radial-gradient(120% 100% at 100% 0%, #000 25%, transparent 75%);
+  mask-image: radial-gradient(120% 100% at 100% 0%, #000 25%, transparent 75%);
+}
+
 @keyframes ambient-drift {
   from { background-position: 0 0; }
   to { background-position: 340px 340px; }

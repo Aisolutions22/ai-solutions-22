@@ -1,5 +1,6 @@
 import { ArrowLeft, Workflow, Bot, LayoutDashboard, Globe, ChevronDown } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { InsetPanel } from "@/components/InsetPanel";
 import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { getServiceBySlug, getCases, type ServiceIcon } from "@/lib/content";
@@ -102,13 +103,15 @@ export function ServicePage({ slug }: { slug: string }) {
           </section>
         )}
 
-        <section className="mt-16 rounded-2xl bg-panel text-panel-foreground p-8 sm:p-10 text-center">
+        <InsetPanel className="mt-16" radius="rounded-3xl" contentClassName="p-8 sm:p-10 text-center">
+        <section>
           <h2 className="font-display font-bold text-2xl sm:text-3xl">{d.servicePage.readyH2}</h2>
           <p className="mt-3 text-panel-foreground/70 text-sm sm:text-base">{d.servicePage.readyDesc}</p>
           <a href={whatsappLink(d.contact.waService + service.title)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center h-11 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
             {d.servicePage.readyCta}
           </a>
         </section>
+        </InsetPanel>
       </main>
       <Footer />
     </div>

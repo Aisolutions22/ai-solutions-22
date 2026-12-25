@@ -1,5 +1,6 @@
 import { ArrowLeft } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { InsetPanel } from "@/components/InsetPanel";
 import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { SignatureDivider } from "@/components/SignatureDivider";
@@ -98,9 +99,8 @@ export function AboutPage() {
           </a>
         </section>
 
-        <section className="mt-16 relative rounded-3xl bg-panel text-panel-foreground p-8 sm:p-12 overflow-hidden">
-          <div className="absolute -top-24 -left-24 h-64 w-64 rounded-full opacity-30 blur-3xl" style={{ background: "var(--accent)" }} aria-hidden="true" />
-          <div className="relative">
+        <InsetPanel className="mt-16" radius="rounded-3xl" contentClassName="p-8 sm:p-12">
+          <section>
             <div className="font-mono text-xs text-panel-foreground/60 uppercase tracking-widest">{d.about.nextSection}</div>
             <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl leading-tight">{d.about.nextH2}</h2>
             <p className="mt-4 text-panel-foreground/70 leading-relaxed">{d.about.nextDesc}</p>
@@ -108,8 +108,8 @@ export function AboutPage() {
               {d.about.nextCta}
               <ArrowLeft size={18} />
             </a>
-          </div>
-        </section>
+          </section>
+        </InsetPanel>
       </main>
       <Footer />
     </div>
