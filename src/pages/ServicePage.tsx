@@ -31,7 +31,12 @@ export function ServicePage({ slug }: { slug: string }) {
           <div className="h-12 w-12 rounded-xl bg-foreground text-background grid place-items-center">
             <Icon size={22} strokeWidth={1.75} />
           </div>
-          <div className="font-mono text-[11px] uppercase tracking-widest text-accent">{service.tag}</div>
+          {service.heroTag ? (
+            // A phrase in Arabic: the site's own font, no letter spacing.
+            <div className="text-sm font-semibold text-accent">{service.heroTag}</div>
+          ) : (
+            <div className="font-mono text-[11px] uppercase tracking-widest text-accent">{service.tag}</div>
+          )}
         </div>
 
         <h1 className="mt-4 font-display font-bold text-3xl sm:text-4xl text-foreground leading-tight">{service.heroTitle}</h1>

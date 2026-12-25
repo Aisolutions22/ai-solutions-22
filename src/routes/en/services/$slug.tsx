@@ -22,8 +22,8 @@ export const Route = createFileRoute("/en/services/$slug")({
     const url = SITE_ORIGIN + "/en" + arPath;
     return {
       meta: [
-        { title: `${service.title} — ${service.heroTitle} | AI Solutions Egypt` },
-        { name: "description", content: service.heroDesc },
+        { title: service.seoTitle ?? `${service.title} — ${service.heroTitle} | AI Solutions Egypt` },
+        { name: "description", content: service.seoDescription ?? service.heroDesc },
         { property: "og:title", content: service.title },
         { property: "og:description", content: service.heroDesc },
         { property: "og:type", content: "website" },

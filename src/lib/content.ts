@@ -433,6 +433,11 @@ export type Service = {
   title: string;
   heroTitle: string;
   heroDesc: string;
+  // Optional, per language: the search phrase shown above the page heading,
+  // and the page's own title and description for search results (P55).
+  heroTag?: string;
+  seoTitle?: string;
+  seoDescription?: string;
   audience: string[];
   process: { title: string; desc: string }[];
   faq: { q: string; a: string }[];
@@ -446,6 +451,9 @@ type ServiceRaw = {
   title: LS;
   heroTitle: LS;
   heroDesc: LS;
+  heroTag?: Partial<LS>;
+  seoTitle?: Partial<LS>;
+  seoDescription?: Partial<LS>;
   audience: LSA;
   process: { title: LS; desc: LS }[];
   faq: { q: LS; a: LS }[];
@@ -458,6 +466,13 @@ const servicesRaw: ServiceRaw[] = [
     tag: "n8n",
     icon: "Workflow",
     title: { ar: "أتمتة الأعمال بـ n8n", en: "Business automation with n8n" },
+    // The Arabic page targets «شركة أتمتة n8n في مصر» (P55). The personal site
+    // links here with that text (P59), so the URL of this page must not change.
+    heroTag: { ar: "شركة أتمتة n8n في مصر والخليج" },
+    seoTitle: { ar: "شركة أتمتة n8n في مصر والخليج | AI Solutions Egypt" },
+    seoDescription: {
+      ar: "شركة أتمتة n8n في مصر والخليج: نربط أنظمتك (CRM، واتساب، المخزون، الفواتير) في workflow واحد ذكي يشتغل لوحده على مدار اليوم — بدون فريق تقني داخلي.",
+    },
     heroTitle: {
       ar: "نظام واحد يشتغل بدل عشر خطوات يدوية",
       en: "One system that runs instead of ten manual steps",
@@ -603,6 +618,9 @@ export function getServices(locale: Locale): Service[] {
     title: s.title[locale],
     heroTitle: s.heroTitle[locale],
     heroDesc: s.heroDesc[locale],
+    heroTag: s.heroTag?.[locale],
+    seoTitle: s.seoTitle?.[locale],
+    seoDescription: s.seoDescription?.[locale],
     audience: s.audience[locale],
     process: s.process.map((p) => ({ title: p.title[locale], desc: p.desc[locale] })),
     faq: s.faq.map((f) => ({ q: f.q[locale], a: f.a[locale] })),
