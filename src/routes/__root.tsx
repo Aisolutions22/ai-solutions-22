@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { localeFromPath, dicts, localizeHref } from "../lib/i18n";
 import { Navbar } from "../components/Navbar";
+import { AmbientBackground } from "../components/AmbientBackground";
 import { Footer } from "../components/Footer";
 import { organizationJsonLd } from "../lib/schema";
 import { gaBootstrap, gaScriptSrc, trackPageView, trackContactClicks } from "../lib/analytics";
@@ -27,7 +28,8 @@ function NotFoundComponent() {
   const locale = localeFromPath(pathname);
   const d = dicts[locale];
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip text-foreground">
+      <AmbientBackground />
       <Navbar />
       <main className="mx-auto max-w-md px-5 py-24 text-center">
         <p className="font-mono text-7xl font-bold text-foreground">404</p>

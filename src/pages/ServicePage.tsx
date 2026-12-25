@@ -18,7 +18,7 @@ export function ServicePage({ slug }: { slug: string }) {
   const related = getCases(locale).filter((c) => c.stack.includes(service.relatedTag)).slice(0, 3);
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
       <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
@@ -119,7 +119,7 @@ export function ServiceNotFoundPage() {
   const d = useDict();
   const locale = useLocale();
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip text-foreground">
       <Navbar />
       <main className="mx-auto max-w-2xl px-5 py-24 text-center">
         <h1 className="text-3xl font-bold">{d.servicePage.notFoundH1}</h1>

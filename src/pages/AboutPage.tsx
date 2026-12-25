@@ -11,7 +11,7 @@ export function AboutPage() {
   const d = useDict();
   const locale = useLocale();
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
       <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">

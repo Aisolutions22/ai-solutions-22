@@ -13,7 +13,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
   const related = getCases(locale).filter((c) => c.id !== study.id).slice(0, 2);
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
       <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
@@ -129,7 +129,7 @@ export function CaseStudyNotFoundPage() {
   const d = useDict();
   const locale = useLocale();
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip text-foreground">
       <Navbar />
       <main className="mx-auto max-w-2xl px-5 py-24 text-center">
         <h1 className="text-3xl font-bold">{d.caseStudyPage.notFoundH1}</h1>

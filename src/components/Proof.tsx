@@ -24,7 +24,7 @@ export function Proof() {
   const d = useDict();
 
   return (
-    <section aria-label={d.proof.aria} className="border-y border-border bg-background">
+    <section aria-label={d.proof.aria} className="border-y border-border">
       <div className="mx-auto max-w-6xl px-5 sm:px-8 py-10 grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-4">
         {stats.map((value, i) => (
           <Stat key={i} value={value} label={d.proof.items[i].label} />

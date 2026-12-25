@@ -11,7 +11,7 @@ export function CaseStudiesIndexPage() {
   const locale = useLocale();
   const cases = getCases(locale);
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
       <main className="mx-auto max-w-6xl px-5 sm:px-8 py-20 sm:py-28">

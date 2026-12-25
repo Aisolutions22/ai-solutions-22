@@ -11,7 +11,7 @@ import { Reveal } from "@/components/Reveal";
 
 export function HomePage() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
       <main>

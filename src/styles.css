@@ -31,18 +31,24 @@
 
 :root {
   --radius: 0.5rem;
-  --background: #ffffff;
+  /* Warm light (DESIGN.md): sand page, charcoal ink, the logo's orange and blue */
+  --background: #f5efe6;
   --foreground: #14181c;
   --surface-dark: #14181c;
-  --muted-foreground: #6b6b68;
+  --muted-foreground: #655d53;
   --accent: #e8590c;
-  --accent-foreground: #ffffff;
-  --manual: #8a8680;
-  --border: #e5e4e0;
-  --card: #ffffff;
+  --accent-foreground: #14181c;
+  --manual: #8a7d6c;
+  --border: #e3d8c8;
+  --card: #fbf8f2;
   --card-foreground: #14181c;
   --panel: #14181c;
-  --panel-foreground: #ffffff;
+  --panel-foreground: #f5f4f1;
+  --brand-blue: #1f86ff;
+  --grid-dot: #6f5e48;
+  --grid-opacity: 0.13;
+  --glow-accent-opacity: 0.26;
+  --glow-blue-opacity: 0.15;
 }
 
 .dark {
@@ -53,10 +59,15 @@
   --accent-foreground: #14181c;
   --manual: #6b6863;
   --border: #2a2f35;
-  --card: #1b2026;
+  --card: #1a1f25;
   --card-foreground: #f5f4f1;
-  --panel: #1b2026;
+  --panel: #1a1f25;
   --panel-foreground: #f5f4f1;
+  --brand-blue: #3a94ff;
+  --grid-dot: #ffffff;
+  --grid-opacity: 0.07;
+  --glow-accent-opacity: 0.22;
+  --glow-blue-opacity: 0.12;
 }
 
 
@@ -106,20 +117,21 @@
   .sig-fill-anim { animation: none !important; width: 100% !important; }
 }
 
-/* Ambient background: subtle living grid + drifting glows */
+/* Ambient background: one continuous layer behind every section (dots and
+   the logo's orange and blue light), so a page never jumps from one flat
+   colour band to another (DESIGN.md, section 3). */
 .ambient-grid {
-  background-image: radial-gradient(var(--manual) 1px, transparent 1px);
+  background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
   background-size: 34px 34px;
-  opacity: 0.06;
+  opacity: var(--grid-opacity);
   animation: ambient-drift 60s linear infinite;
 }
 .ambient-glow {
-  filter: blur(90px);
-  opacity: 0.14;
+  filter: blur(110px);
   animation: ambient-float 24s ease-in-out infinite alternate;
 }
-.ambient-glow-a { background: var(--accent); }
-.ambient-glow-b { background: var(--manual); animation-duration: 28s; animation-delay: -9s; }
+.ambient-glow-a { background: var(--accent); opacity: var(--glow-accent-opacity); }
+.ambient-glow-b { background: var(--brand-blue); opacity: var(--glow-blue-opacity); animation-duration: 28s; animation-delay: -9s; }
 
 @keyframes ambient-drift {
   from { background-position: 0 0; }

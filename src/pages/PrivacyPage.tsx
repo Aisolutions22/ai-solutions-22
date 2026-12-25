@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/Navbar";
+import { AmbientBackground } from "@/components/AmbientBackground";
 import { Footer } from "@/components/Footer";
 import { useDict } from "@/lib/i18n";
 
@@ -7,7 +8,8 @@ import { useDict } from "@/lib/i18n";
 export function PrivacyPage() {
   const d = useDict();
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip text-foreground">
+      <AmbientBackground />
       <Navbar />
       <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
         <h1 className="font-display font-bold text-3xl sm:text-4xl text-foreground">{d.privacy.h1}</h1>

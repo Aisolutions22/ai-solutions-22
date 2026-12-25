@@ -23,7 +23,7 @@ export function Footer() {
   ];
 
   return (
-    <footer className="border-t border-border bg-background">
+    <footer className="border-t border-border">
       <div className="mx-auto max-w-6xl px-5 sm:px-8 py-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3 text-sm">
         <div>
           <div className="font-display font-bold text-lg text-foreground">AI Solutions Egypt</div>
