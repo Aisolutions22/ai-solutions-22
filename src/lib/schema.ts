@@ -53,7 +53,22 @@ export const organizationJsonLd = JSON.stringify({
       "@id": FOUNDER_ID,
       name: FOUNDER_NAME,
       alternateName: FOUNDER_NAME_AR,
-      jobTitle: "Founder",
+      // Founder of this company, plus the title and description that both
+      // sites use for him (P54), word for word as on aisolutions-n8n.com.
+      jobTitle: ["Founder", "Business Development & AI Automation Consultant"],
+      description:
+        "Mohamed Ali Hafez is a business development and AI automation consultant in Cairo, Egypt, and the founder of AI Solutions Egypt. He has 13+ years in pharmaceutical sales and distribution, hands-on experience with SAP, and builds AI automation with n8n and Lovable for digital transformation projects in Egypt and the Gulf.",
+      knowsAbout: [
+        "Business Development",
+        "AI Automation",
+        "n8n",
+        "Lovable",
+        "SAP",
+        "Digital Transformation",
+        "Pharmaceutical Sales & Distribution",
+        "Go-To-Market Strategy",
+        "WhatsApp AI Agents",
+      ],
       worksFor: { "@id": ORG_ID },
       url: FOUNDER_URL,
       // Personal profiles only; the company pages stay on the Organization.
