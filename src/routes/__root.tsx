@@ -166,11 +166,13 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
-  const href = useRouterState({ select: (s) => s.location.href });
+  // Path and query only. A link to a section of the same page (/#process,
+  // /#contact, /#cases) changes the hash, not the page, so it is not a view.
+  const page = useRouterState({ select: (s) => s.location.href.split("#")[0] });
   const firstPage = useRef(true);
 
   // The Google tag sends the page view for every page load by itself (P48).
-  // A page view is sent from here only when the route changes inside the app
+  // A page view is sent from here only when the page changes inside the app
   // without a reload, after the head (and its title) has updated.
   useEffect(() => {
     if (firstPage.current) {
@@ -179,7 +181,7 @@ function RootComponent() {
     }
     const id = window.setTimeout(trackPageView, 0);
     return () => window.clearTimeout(id);
-  }, [href]);
+  }, [page]);
 
   // WhatsApp and email clicks anywhere on the site.
   useEffect(() => {
