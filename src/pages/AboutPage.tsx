@@ -1,5 +1,5 @@
-import { ArrowLeft } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { DirArrow } from "@/components/DirArrow";
 import { InsetPanel } from "@/components/InsetPanel";
 import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
@@ -79,7 +79,7 @@ export function AboutPage() {
           </ul>
           <a href={localizeHref("/case-studies", locale)} className="mt-5 inline-flex items-center gap-2 text-sm text-accent-ink font-semibold hover:opacity-80">
             {d.about.sectorsCta}
-            <ArrowLeft size={14} />
+            <DirArrow size={14} />
           </a>
         </section>
 
@@ -95,7 +95,7 @@ export function AboutPage() {
           <p className="mt-3 text-muted-foreground leading-relaxed">{d.about.founderBio}</p>
           <a href={FOUNDER_URL} target="_blank" rel="noopener" className="mt-5 inline-flex items-center gap-2 text-accent-ink font-semibold hover:opacity-80">
             {d.about.founderCta}
-            <ArrowLeft size={16} />
+            <DirArrow size={16} />
           </a>
         </section>
 
@@ -106,7 +106,7 @@ export function AboutPage() {
             <p className="mt-4 text-panel-foreground/70 leading-relaxed">{d.about.nextDesc}</p>
             <a href={whatsappLink(d.contact.waBook)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
               {d.about.nextCta}
-              <ArrowLeft size={18} />
+              <DirArrow size={18} />
             </a>
           </section>
         </InsetPanel>

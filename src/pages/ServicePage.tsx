@@ -1,4 +1,5 @@
-import { ArrowLeft, Workflow, Bot, LayoutDashboard, Globe, ChevronDown } from "lucide-react";
+import { Workflow, Bot, LayoutDashboard, Globe, ChevronDown } from "lucide-react";
+import { DirArrow } from "@/components/DirArrow";
 import { Navbar } from "@/components/Navbar";
 import { InsetPanel } from "@/components/InsetPanel";
 import { Footer } from "@/components/Footer";
@@ -24,7 +25,7 @@ export function ServicePage({ slug }: { slug: string }) {
       <Navbar />
       <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
         <a href={localizeHref("/services", locale)} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-accent-ink transition">
-          <ArrowLeft size={14} />
+          <DirArrow to="back" size={14} />
           {d.servicePage.back}
         </a>
 

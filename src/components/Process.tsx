@@ -32,7 +32,7 @@ export function Process() {
                 {s.desc}
               </p>
               {i < d.process.steps.length - 1 && (
-                <span className="hidden lg:block absolute top-4 -left-3 h-2 w-2 rounded-full bg-panel-foreground/20" />
+                <span className="hidden lg:block absolute top-4 -end-3 h-2 w-2 rounded-full bg-panel-foreground/20" />
               )}
             </li>
           ))}

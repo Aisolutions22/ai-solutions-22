@@ -37,7 +37,7 @@ export function ServicesIndexPage() {
                   <div className="h-11 w-11 rounded-xl bg-foreground text-background grid place-items-center">
                     <Icon size={20} strokeWidth={1.75} />
                   </div>
-                  <ArrowUpLeft size={18} className="text-muted-foreground group-hover:text-accent transition-colors" />
+                  <ArrowUpLeft size={18} className="text-muted-foreground group-hover:text-accent transition-colors ltr:-scale-x-100" />
                 </div>
                 <div className="mt-5 font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{s.tag}</div>
                 <h2 className="mt-2 font-display font-semibold text-lg text-foreground leading-snug">{s.title}</h2>

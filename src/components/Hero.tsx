@@ -1,5 +1,5 @@
-import { ArrowLeft } from "lucide-react";
 import { HeroNetwork } from "./SignatureDivider";
+import { DirArrow } from "./DirArrow";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import { whatsappLink } from "@/lib/contact";
 
@@ -31,7 +31,7 @@ export function Hero() {
             className="inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition"
           >
             {d.hero.ctaBook}
-            <ArrowLeft size={18} />
+            <DirArrow size={18} />
           </a>
           <a
             href={localizeHref("/#cases", locale)}

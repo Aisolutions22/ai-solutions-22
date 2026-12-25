@@ -1,4 +1,5 @@
-import { ArrowUpLeft, ArrowLeft } from "lucide-react";
+import { ArrowUpLeft } from "lucide-react";
+import { DirArrow } from "./DirArrow";
 import { SignatureDivider } from "./SignatureDivider";
 import { getCases } from "@/lib/content";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
@@ -30,7 +31,7 @@ export function CaseStudies() {
                 <span className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">
                   {c.sector}
                 </span>
-                <ArrowUpLeft size={18} className="text-muted-foreground group-hover:text-accent transition-colors" />
+                <ArrowUpLeft size={18} className="text-muted-foreground group-hover:text-accent transition-colors ltr:-scale-x-100" />
               </div>
               <h3 className="mt-6 font-display font-semibold text-lg text-foreground leading-snug">{c.title}</h3>
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed line-clamp-3">{c.summary}</p>
@@ -51,7 +52,7 @@ export function CaseStudies() {
             className="inline-flex items-center gap-2 h-11 px-6 rounded-full border border-border text-foreground font-semibold hover:border-accent hover:text-accent-ink transition"
           >
             {d.cases.viewAll}
-            <ArrowLeft size={16} />
+            <DirArrow size={16} />
           </a>
         </div>
 

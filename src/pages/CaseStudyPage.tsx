@@ -1,4 +1,5 @@
-import { ArrowLeft, Sparkles, FlaskConical } from "lucide-react";
+import { Sparkles, FlaskConical } from "lucide-react";
+import { DirArrow } from "@/components/DirArrow";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
@@ -18,7 +19,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
       <Navbar />
       <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
         <a href={localizeHref("/case-studies", locale)} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-accent-ink transition">
-          <ArrowLeft size={14} />
+          <DirArrow to="back" size={14} />
           {d.caseStudyPage.back}
         </a>
 

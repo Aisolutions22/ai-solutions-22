@@ -1,4 +1,5 @@
-import { ArrowLeft, Mail, MessageCircle, Linkedin } from "lucide-react";
+import { Mail, MessageCircle, Linkedin } from "lucide-react";
+import { DirArrow } from "./DirArrow";
 import { InsetPanel } from "./InsetPanel";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import { CONTACT_EMAIL, WHATSAPP_URL, LINKEDIN_URL, whatsappLink } from "@/lib/contact";
@@ -25,7 +26,7 @@ export function Contact() {
               className="mt-6 inline-flex items-center gap-2 text-accent-ink font-semibold hover:opacity-80"
             >
               {d.contact.aboutLink}
-              <ArrowLeft size={16} />
+              <DirArrow size={16} />
             </a>
 
             <div className="mt-10 space-y-3">
@@ -65,7 +66,7 @@ export function Contact() {
                 className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition"
               >
                 {d.contact.cardCta}
-                <ArrowLeft size={18} />
+                <DirArrow size={18} />
               </a>
               <div className="mt-8 pt-6 border-t border-panel-foreground/10 flex items-center gap-6 font-mono text-xs text-panel-foreground/50">
                 <span>{d.contact.cardFoot1}</span>

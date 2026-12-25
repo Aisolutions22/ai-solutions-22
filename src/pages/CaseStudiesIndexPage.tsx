@@ -30,7 +30,7 @@ export function CaseStudiesIndexPage() {
             >
               <div className="flex items-center justify-between">
                 <span className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{c.sector}</span>
-                <ArrowUpLeft size={18} className="text-muted-foreground group-hover:text-accent transition-colors" />
+                <ArrowUpLeft size={18} className="text-muted-foreground group-hover:text-accent transition-colors ltr:-scale-x-100" />
               </div>
 
               {c.featured && (
