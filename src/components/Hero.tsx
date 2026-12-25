@@ -8,13 +8,13 @@ export function Hero() {
   const locale = useLocale();
   return (
     <section id="top" className="relative overflow-hidden">
-      <div className="mx-auto max-w-6xl px-5 sm:px-8 pt-16 sm:pt-24 pb-20 sm:pb-28">
-        <div className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-1.5 text-xs text-muted-foreground">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8 pt-16 sm:pt-24 pb-12 sm:pb-16">
+        <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 backdrop-blur px-3 py-1.5 text-xs text-muted-foreground">
           <span className="h-1.5 w-1.5 rounded-full bg-accent" />
           {d.hero.badge}
         </div>
 
-        <h1 className="mt-6 font-display font-bold text-foreground text-[2.25rem] leading-[1.15] sm:text-6xl sm:leading-[1.08] max-w-4xl">
+        <h1 className="mt-6 font-display font-extrabold text-foreground text-[2.25rem] leading-[1.15] sm:text-6xl sm:leading-[1.08] max-w-4xl">
           {d.hero.title1}
           <span className="text-accent">{d.hero.titleAccent}</span>
           {d.hero.title2}

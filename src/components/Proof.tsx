@@ -24,11 +24,15 @@ export function Proof() {
   const d = useDict();
 
   return (
-    <section aria-label={d.proof.aria} className="border-y border-border">
-      <div className="mx-auto max-w-6xl px-5 sm:px-8 py-10 grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-4">
+    // Under the hero, like the share image: a hairline across the content
+    // width, then the numbers (DESIGN.md, section 8). No full-width band.
+    <section aria-label={d.proof.aria}>
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+       <div className="border-t border-border pt-10 pb-2 grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-4">
         {stats.map((value, i) => (
           <Stat key={i} value={value} label={d.proof.items[i].label} />
         ))}
+       </div>
       </div>
     </section>
   );
