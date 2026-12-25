@@ -17,6 +17,7 @@ import { Navbar } from "../components/Navbar";
 import { Footer } from "../components/Footer";
 import { organizationJsonLd } from "../lib/schema";
 import { gaBootstrap, gaScriptSrc, trackPageView, trackContactClicks } from "../lib/analytics";
+import { shareMeta } from "../lib/share";
 
 
 // 404 page in the visitor's language, with the site's navbar and footer
@@ -83,7 +84,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
+  head: ({ matches }) => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -109,9 +110,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       // No twitter:title / twitter:description here: X falls back to each
       // page's og:title and og:description. A site-wide value made every page,
       // English included, share with the Arabic home-page title (step 8.5).
-      { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/KtqGVkh2ZOQmeKb7IKlh7rKzoS92/social-images/social-1784851075497-28a93424-7f55-4fdb-a7a3-577d45c4ebec.webp" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/KtqGVkh2ZOQmeKb7IKlh7rKzoS92/social-images/social-1784851075497-28a93424-7f55-4fdb-a7a3-577d45c4ebec.webp" },
+      // Preview image, site name and language for WhatsApp, LinkedIn, Facebook
+      // and X: English pages get the English image, every other page the
+      // Arabic one (step 11). The English 404 page has no route of its own, so
+      // it keeps the Arabic image.
+      ...shareMeta(localeFromPath(matches[matches.length - 1]?.pathname ?? "/")),
     ],
     links: [
       { rel: "stylesheet", href: appCss },
