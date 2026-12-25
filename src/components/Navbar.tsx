@@ -21,6 +21,16 @@ export function Navbar() {
     setIsDark(document.documentElement.classList.contains("dark"));
   }, []);
 
+  // Clear over the page's light at the top; frosted once the page moves
+  // (DESIGN.md, section 8), so there is no band across the top of the page.
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   const toggleTheme = () => {
     const next = !isDark;
     setIsDark(next);
@@ -41,7 +51,7 @@ export function Navbar() {
   const ctaHref = whatsappLink(d.contact.waBook);
 
   return (
-    <header className="sticky top-0 z-50 bg-background/85 backdrop-blur-md border-b border-border">
+    <header className={`sticky top-0 z-50 border-b transition-[background-color,border-color] duration-300 ${scrolled || open ? "bg-background/75 backdrop-blur-md border-border/70" : "bg-transparent border-transparent"}`}>
       <div className="mx-auto max-w-6xl px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
         <a
           href={logoHref}
