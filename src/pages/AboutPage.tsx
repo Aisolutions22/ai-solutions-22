@@ -46,7 +46,7 @@ export function AboutPage() {
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
             {d.about.differentiators.map((it, i) => (
               <article key={i} className="rounded-2xl border border-border bg-card p-5">
-                <div className="font-mono text-xs text-accent">{String(i + 1).padStart(2, "0")}</div>
+                <div className="font-mono text-xs text-accent-ink">{String(i + 1).padStart(2, "0")}</div>
                 <h3 className="mt-2 font-display font-semibold text-foreground leading-snug">{it.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{it.desc}</p>
               </article>
@@ -67,7 +67,7 @@ export function AboutPage() {
                     {s.cases.map((slug) => {
                       const c = getCaseBySlug(slug, locale);
                       return c ? (
-                        <a key={slug} href={localizeHref(`/case-studies/${slug}`, locale)} className="text-sm text-accent font-semibold hover:opacity-80">
+                        <a key={slug} href={localizeHref(`/case-studies/${slug}`, locale)} className="text-sm text-accent-ink font-semibold hover:opacity-80">
                           {c.title}
                         </a>
                       ) : null;
@@ -77,7 +77,7 @@ export function AboutPage() {
               </li>
             ))}
           </ul>
-          <a href={localizeHref("/case-studies", locale)} className="mt-5 inline-flex items-center gap-2 text-sm text-accent font-semibold hover:opacity-80">
+          <a href={localizeHref("/case-studies", locale)} className="mt-5 inline-flex items-center gap-2 text-sm text-accent-ink font-semibold hover:opacity-80">
             {d.about.sectorsCta}
             <ArrowLeft size={14} />
           </a>
@@ -93,7 +93,7 @@ export function AboutPage() {
           </p>
           <p className="mt-3 font-medium text-foreground">{d.about.founderTitle}</p>
           <p className="mt-3 text-muted-foreground leading-relaxed">{d.about.founderBio}</p>
-          <a href={FOUNDER_URL} target="_blank" rel="noopener" className="mt-5 inline-flex items-center gap-2 text-accent font-semibold hover:opacity-80">
+          <a href={FOUNDER_URL} target="_blank" rel="noopener" className="mt-5 inline-flex items-center gap-2 text-accent-ink font-semibold hover:opacity-80">
             {d.about.founderCta}
             <ArrowLeft size={16} />
           </a>

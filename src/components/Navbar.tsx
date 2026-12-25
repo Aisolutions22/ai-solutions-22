@@ -78,7 +78,7 @@ export function Navbar() {
         </a>
         <nav className="hidden lg:flex items-center gap-8 text-sm text-foreground">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="hover:text-accent transition-colors">
+            <a key={l.href} href={l.href} className="hover:text-accent-ink transition-colors">
               {l.label}
             </a>
           ))}

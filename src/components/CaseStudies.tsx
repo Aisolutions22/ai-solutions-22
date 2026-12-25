@@ -48,7 +48,7 @@ export function CaseStudies() {
         <div className="mt-10 flex justify-center">
           <a
             href={localizeHref("/case-studies", locale)}
-            className="inline-flex items-center gap-2 h-11 px-6 rounded-full border border-border text-foreground font-semibold hover:border-accent hover:text-accent transition"
+            className="inline-flex items-center gap-2 h-11 px-6 rounded-full border border-border text-foreground font-semibold hover:border-accent hover:text-accent-ink transition"
           >
             {d.cases.viewAll}
             <ArrowLeft size={16} />

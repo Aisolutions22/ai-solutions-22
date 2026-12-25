@@ -32,7 +32,7 @@ export function Footer() {
             href={FOUNDER_URL}
             target="_blank"
             rel="noopener"
-            className="mt-4 inline-block text-accent font-semibold hover:opacity-80"
+            className="mt-4 inline-block text-accent-ink font-semibold hover:opacity-80"
           >
             {d.about.founderCta}
           </a>
@@ -48,7 +48,7 @@ export function Footer() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-foreground hover:text-accent transition-colors"
+                className="inline-flex items-center gap-2 text-foreground hover:text-accent-ink transition-colors"
               >
                 <MessageCircle size={16} aria-hidden="true" />
                 <span>{d.footer.whatsapp}</span>
@@ -60,7 +60,7 @@ export function Footer() {
             <li>
               <a
                 href={`mailto:${CONTACT_EMAIL}`}
-                className="inline-flex items-center gap-2 text-foreground hover:text-accent transition-colors"
+                className="inline-flex items-center gap-2 text-foreground hover:text-accent-ink transition-colors"
               >
                 <Mail size={16} aria-hidden="true" />
                 <span dir="ltr" className="font-mono">
@@ -82,7 +82,7 @@ export function Footer() {
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-foreground hover:text-accent transition-colors"
+                  className="inline-flex items-center gap-2 text-foreground hover:text-accent-ink transition-colors"
                 >
                   <Icon size={16} aria-hidden="true" />
                   <span>{label}</span>
@@ -96,7 +96,7 @@ export function Footer() {
       <div className="border-t border-border">
         <div className="mx-auto max-w-6xl px-5 sm:px-8 py-6 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground">
           <span>© {new Date().getFullYear()} AI Solutions Egypt — {d.contact.rights}</span>
-          <a href={localizeHref("/privacy", locale)} className="hover:text-accent transition-colors">
+          <a href={localizeHref("/privacy", locale)} className="hover:text-accent-ink transition-colors">
             {d.privacy.footerLink}
           </a>
         </div>

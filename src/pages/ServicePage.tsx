@@ -23,7 +23,7 @@ export function ServicePage({ slug }: { slug: string }) {
       <AmbientBackground />
       <Navbar />
       <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
-        <a href={localizeHref("/services", locale)} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-accent transition">
+        <a href={localizeHref("/services", locale)} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-accent-ink transition">
           <ArrowLeft size={14} />
           {d.servicePage.back}
         </a>
@@ -34,9 +34,9 @@ export function ServicePage({ slug }: { slug: string }) {
           </div>
           {service.heroTag ? (
             // A phrase in Arabic: the site's own font, no letter spacing.
-            <div className="text-sm font-semibold text-accent">{service.heroTag}</div>
+            <div className="text-sm font-semibold text-accent-ink">{service.heroTag}</div>
           ) : (
-            <div className="font-mono text-[11px] uppercase tracking-widest text-accent">{service.tag}</div>
+            <div className="font-mono text-[11px] uppercase tracking-widest text-accent-ink">{service.tag}</div>
           )}
         </div>
 
@@ -60,7 +60,7 @@ export function ServicePage({ slug }: { slug: string }) {
           <ol className="mt-4 grid gap-4 sm:grid-cols-2">
             {service.process.map((p, i) => (
               <li key={p.title} className="rounded-2xl border border-border bg-card p-5">
-                <div className="font-mono text-xs text-accent">{String(i + 1).padStart(2, "0")}</div>
+                <div className="font-mono text-xs text-accent-ink">{String(i + 1).padStart(2, "0")}</div>
                 <h3 className="mt-2 font-display font-semibold text-foreground">{p.title}</h3>
                 <p className="mt-1 text-sm text-muted-foreground leading-relaxed">{p.desc}</p>
               </li>

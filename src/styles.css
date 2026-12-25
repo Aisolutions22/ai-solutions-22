@@ -15,6 +15,7 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-accent-ink: var(--accent-ink);
   --color-manual: var(--manual);
   --color-border: var(--border);
   --color-card: var(--card);
@@ -38,6 +39,8 @@
   --muted-foreground: #655d53;
   --accent: #e8590c;
   --accent-foreground: #14181c;
+  /* Orange for small text on light surfaces: 4.8:1 on sand (DESIGN.md, 2) */
+  --accent-ink: #b8430a;
   --manual: #8a7d6c;
   --border: #e3d8c8;
   --card: #fbf8f2;
@@ -57,6 +60,7 @@
   --muted-foreground: #a3a29d;
   --accent: #ff6b1a;
   --accent-foreground: #14181c;
+  --accent-ink: #ff6b1a;
   --manual: #6b6863;
   --border: #2a2f35;
   --card: #1a1f25;

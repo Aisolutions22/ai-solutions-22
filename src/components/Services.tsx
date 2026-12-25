@@ -49,7 +49,7 @@ export function Services() {
         <div className="mt-10 text-center">
           <a
             href={localizeHref("/services", locale)}
-            className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:opacity-80 transition"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-accent-ink hover:opacity-80 transition"
           >
             {d.services.viewAll}
           </a>

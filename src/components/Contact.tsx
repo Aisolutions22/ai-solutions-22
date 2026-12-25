@@ -22,7 +22,7 @@ export function Contact() {
             </p>
             <a
               href={localizeHref("/about", locale)}
-              className="mt-6 inline-flex items-center gap-2 text-accent font-semibold hover:opacity-80"
+              className="mt-6 inline-flex items-center gap-2 text-accent-ink font-semibold hover:opacity-80"
             >
               {d.contact.aboutLink}
               <ArrowLeft size={16} />

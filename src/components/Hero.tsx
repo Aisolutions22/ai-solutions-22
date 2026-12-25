@@ -45,7 +45,7 @@ export function Hero() {
           <HeroNetwork />
           <div className="mt-3 flex justify-between max-w-lg mx-auto text-[11px] font-mono uppercase tracking-widest">
             <span className="text-manual">{d.hero.manual}</span>
-            <span className="text-accent">{d.hero.automated}</span>
+            <span className="text-accent-ink">{d.hero.automated}</span>
           </div>
         </div>
       </div>

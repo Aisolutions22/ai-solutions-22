@@ -17,12 +17,12 @@ export function CaseStudyPage({ slug }: { slug: string }) {
       <AmbientBackground />
       <Navbar />
       <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
-        <a href={localizeHref("/case-studies", locale)} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-accent transition">
+        <a href={localizeHref("/case-studies", locale)} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-accent-ink transition">
           <ArrowLeft size={14} />
           {d.caseStudyPage.back}
         </a>
 
-        <div className="mt-8 font-mono text-[11px] uppercase tracking-widest text-accent">{study.sector}</div>
+        <div className="mt-8 font-mono text-[11px] uppercase tracking-widest text-accent-ink">{study.sector}</div>
 
         {study.featured &&
           (study.featured.url ? (
@@ -79,7 +79,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
             <ol className="mt-4 space-y-3">
               {study.solutionSteps.map((step, i) => (
                 <li key={i} className="flex items-start gap-3 rounded-xl border border-border bg-card p-4">
-                  <span className="font-mono text-[11px] text-accent shrink-0 mt-0.5">
+                  <span className="font-mono text-[11px] text-accent-ink shrink-0 mt-0.5">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <span className="text-sm text-foreground leading-relaxed">{step}</span>
