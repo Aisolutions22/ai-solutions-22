@@ -1,4 +1,5 @@
 import { Mail, MessageCircle, Linkedin, Facebook, Youtube } from "lucide-react";
+import { LovableBadge } from "./LovableBadge";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import {
   CONTACT_EMAIL,
@@ -36,6 +37,7 @@ export function Footer() {
           >
             {d.about.founderCta}
           </a>
+          <LovableBadge className="mt-6 block h-[72px] w-fit" />
         </div>
 
         <div>

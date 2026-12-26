@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { LovableBadge } from "./LovableBadge";
 import { Menu, X, Sun, Moon } from "lucide-react";
 
 import { useRouterState } from "@tanstack/react-router";
@@ -53,32 +54,38 @@ export function Navbar() {
   return (
     <header className={`sticky top-0 z-50 border-b transition-[background-color,border-color] duration-300 ${scrolled || open ? "bg-background/75 backdrop-blur-md border-border/70" : "bg-transparent border-transparent"}`}>
       <div className="mx-auto max-w-6xl px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-        <a
-          href={logoHref}
-          dir="ltr"
-          aria-label="AI Solutions Egypt"
-          className="inline-flex shrink-0 items-center"
-        >
-          <img
-            src={headerLogoLight.url}
-            alt=""
-            aria-hidden="true"
-            width={983}
-            height={176}
-            className="block h-[26px] w-auto min-[380px]:h-[30px] lg:h-[38px] xl:h-[44px] dark:hidden"
-          />
-          <img
-            src={headerLogoDark.url}
-            alt=""
-            aria-hidden="true"
-            width={983}
-            height={176}
-            className="hidden h-[26px] w-auto min-[380px]:h-[30px] lg:h-[38px] xl:h-[44px] dark:block"
-          />
-        </a>
-        <nav className="hidden lg:flex items-center gap-8 text-sm text-foreground">
+        <div className="flex min-w-0 items-center gap-3">
+          {/* The badge sits where the row has room: beside the logo on tablets (menu collapsed) and
+              from 1152px; between 1024 and 1151px the full menu needs that room (footer has it). */}
+          <a
+            href={logoHref}
+            dir="ltr"
+            aria-label="AI Solutions Egypt"
+            className="inline-flex shrink-0 items-center"
+          >
+            <img
+              src={headerLogoLight.url}
+              alt=""
+              aria-hidden="true"
+              width={983}
+              height={176}
+              className="block h-[26px] w-auto min-[380px]:h-[30px] lg:h-[38px] xl:h-[40px] dark:hidden"
+            />
+            <img
+              src={headerLogoDark.url}
+              alt=""
+              aria-hidden="true"
+              width={983}
+              height={176}
+              className="hidden h-[26px] w-auto min-[380px]:h-[30px] lg:h-[38px] xl:h-[40px] dark:block"
+            />
+          </a>
+          <span aria-hidden="true" className="hidden md:block lg:max-[1152px]:hidden h-7 w-px bg-border" />
+          <LovableBadge className="hidden md:block lg:max-[1152px]:hidden h-8 min-[1152px]:h-9" />
+        </div>
+        <nav className="hidden lg:flex items-center gap-6 text-sm text-foreground">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="hover:text-accent-ink transition-colors">
+            <a key={l.href} href={l.href} className="whitespace-nowrap hover:text-accent-ink transition-colors">
               {l.label}
             </a>
           ))}
@@ -104,7 +111,7 @@ export function Navbar() {
           <a
             href={ctaHref}
             target="_blank" rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center h-10 px-5 rounded-full bg-accent text-accent-foreground text-sm font-semibold hover:opacity-90 transition"
+            className="hidden sm:inline-flex items-center whitespace-nowrap h-10 px-5 rounded-full bg-accent text-accent-foreground text-sm font-semibold hover:opacity-90 transition"
           >
             {d.nav.cta}
           </a>
@@ -134,6 +141,7 @@ export function Navbar() {
             >
               {d.nav.cta}
             </a>
+            <LovableBadge className="md:hidden self-start h-9" />
           </nav>
         </div>
       )}
