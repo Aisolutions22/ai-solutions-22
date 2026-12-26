@@ -21,6 +21,12 @@ export const YOUTUBE_URL = "https://www.youtube.com/@AIAutomationLab-n8n";
 export const FOUNDER_NAME = "Mohamed Ali Hafez";
 export const FOUNDER_NAME_AR = "محمد علي حافظ";
 export const FOUNDER_URL = "https://aisolutions-n8n.com";
+// The founder's "about" page in the visitor's language (P63, P70). FOUNDER_URL stays the
+// identity URL (the Person @id and url in the schema).
+export const FOUNDER_PAGE = {
+  ar: "https://aisolutions-n8n.com/ar/about",
+  en: "https://aisolutions-n8n.com/about",
+} as const;
 export const FOUNDER_LINKEDIN_URL = "https://www.linkedin.com/in/moh-ali-ai-solutions/";
 // One GitHub account for the founder and the company. It is listed on the
 // founder (Person) only, with the same URL as on aisolutions-n8n.com.

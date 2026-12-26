@@ -5,7 +5,7 @@ import { Footer } from "@/components/Footer";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { SignatureDivider } from "@/components/SignatureDivider";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
-import { whatsappLink, FOUNDER_URL, FOUNDER_NAME, FOUNDER_NAME_AR } from "@/lib/contact";
+import { whatsappLink, FOUNDER_PAGE, FOUNDER_NAME, FOUNDER_NAME_AR } from "@/lib/contact";
 import { getCaseBySlug } from "@/lib/content";
 
 export function AboutPage() {
@@ -93,7 +93,7 @@ export function AboutPage() {
           </p>
           <p className="mt-3 font-medium text-foreground">{d.about.founderTitle}</p>
           <p className="mt-3 text-muted-foreground leading-relaxed">{d.about.founderBio}</p>
-          <a href={FOUNDER_URL} target="_blank" rel="noopener" className="mt-5 inline-flex items-center gap-2 text-accent-ink font-semibold hover:opacity-80">
+          <a href={FOUNDER_PAGE[locale]} target="_blank" rel="noopener" className="mt-5 inline-flex items-center gap-2 text-accent-ink font-semibold hover:opacity-80">
             {d.about.founderCta}
             <DirArrow size={16} />
           </a>

@@ -8,7 +8,7 @@ import {
   LINKEDIN_URL,
   FACEBOOK_URL,
   YOUTUBE_URL,
-  FOUNDER_URL,
+  FOUNDER_PAGE,
 } from "@/lib/contact";
 
 // One footer for every page (decision P33): company name, direct contact,
@@ -30,7 +30,7 @@ export function Footer() {
           <div className="font-display font-bold text-lg text-foreground">AI Solutions Egypt</div>
           <p className="mt-3 text-muted-foreground leading-relaxed">{d.footer.tagline}</p>
           <a
-            href={FOUNDER_URL}
+            href={FOUNDER_PAGE[locale]}
             target="_blank"
             rel="noopener"
             className="mt-4 inline-block text-accent-ink font-semibold hover:opacity-80"
