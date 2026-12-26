@@ -6,6 +6,7 @@ import { Services } from "@/components/Services";
 import { Process } from "@/components/Process";
 import { CaseStudies } from "@/components/CaseStudies";
 import { Contact } from "@/components/Contact";
+import { LovableSection } from "@/components/LovableSection";
 import { AmbientBackground } from "@/components/AmbientBackground";
 import { Reveal } from "@/components/Reveal";
 
@@ -20,6 +21,7 @@ export function HomePage() {
         <Reveal><Services /></Reveal>
         <Reveal><Process /></Reveal>
         <Reveal><CaseStudies /></Reveal>
+        <Reveal><LovableSection /></Reveal>
         <Reveal><Contact /></Reveal>
       </main>
       <Footer />
