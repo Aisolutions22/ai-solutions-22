@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { HomePage } from "@/pages/HomePage";
 import { hreflangLinks, SITE_ORIGIN } from "@/lib/i18n";
+import { lovableItemList } from "@/lib/lovable";
 
 export const Route = createFileRoute("/en/")({
   head: () => ({
@@ -16,6 +17,8 @@ export const Route = createFileRoute("/en/")({
       { rel: "canonical", href: SITE_ORIGIN + "/en" },
       ...hreflangLinks("/"),
     ],
+    // The Lovable projects on this page, as a list search engines and AI tools can read (P70).
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(lovableItemList("en")) }],
   }),
   component: HomePage,
 });

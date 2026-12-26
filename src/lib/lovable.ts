@@ -1,4 +1,4 @@
-import type { Locale } from "@/lib/i18n";
+import { SITE_ORIGIN, type Locale } from "@/lib/i18n";
 
 // Lovable on the company site (decisions P62, P69, P70). Facts, pictures, badges and project
 // names are the same as on aisolutions-n8n.com; the words are the company's own.
@@ -125,3 +125,25 @@ export const lovableProjects: LovableProject[] = [
     url: "https://ai-marketing-solutions.lovable.app",
   },
 ];
+
+// Search engines and AI tools read the list as data (P70, item 6).
+export const lovableItemList = (locale: Locale) => ({
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": `${SITE_ORIGIN}${locale === "ar" ? "/" : "/en"}#lovable`,
+  name: locale === "ar" ? "تطبيقات ومواقع نبنيها بـ Lovable" : "Apps and websites we build with Lovable",
+  numberOfItems: lovableProjects.length,
+  itemListElement: lovableProjects.map((p, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    item: {
+      "@type": "CreativeWork",
+      name: p.name,
+      genre: p.type[locale],
+      description: p.text[locale],
+      image: `${SITE_ORIGIN}${p.image}`,
+      creator: { "@id": `${SITE_ORIGIN}/#organization` },
+      ...(p.url ? { url: p.url } : {}),
+    },
+  })),
+});

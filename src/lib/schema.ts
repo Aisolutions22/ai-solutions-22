@@ -46,6 +46,17 @@ export const organizationJsonLd = JSON.stringify({
         { "@type": "Place", name: "Gulf Cooperation Council (GCC)" },
       ],
       founder: { "@id": FOUNDER_ID },
+      // What the company builds (P70): its services, with Lovable for web apps and websites.
+      knowsAbout: [
+        "AI Automation",
+        "n8n Workflow Automation",
+        "AI Agents",
+        "WhatsApp Business API",
+        "Business Dashboards",
+        "Lovable",
+        "Web Application Development",
+        "Digital Transformation",
+      ],
       sameAs: [LINKEDIN_URL, FACEBOOK_URL, YOUTUBE_URL],
     },
     {
