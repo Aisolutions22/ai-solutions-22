@@ -125,6 +125,7 @@ export const dict: Dict = {
     private: "Private client system",
     founderQ: "Want to work with the founder directly?",
     serviceLink: "Our Lovable development service",
+    stripLink: "See the projects we built with Lovable",
   },
   about: {
     section: "/ About",

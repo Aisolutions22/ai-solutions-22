@@ -123,6 +123,7 @@ export const dict = {
     private: "نظام داخلي للعميل",
     founderQ: "تريد التعامل مع المؤسس مباشرة؟",
     serviceLink: "خدمة تطوير التطبيقات بـ Lovable",
+    stripLink: "شاهد المشاريع التي بنيناها بـ Lovable",
   },
   about: {
     section: "/ من نحن",

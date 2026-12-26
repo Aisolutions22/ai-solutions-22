@@ -7,6 +7,7 @@ import { AmbientBackground } from "@/components/AmbientBackground";
 import { getServiceBySlug, getCases, type ServiceIcon } from "@/lib/content";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import { whatsappLink } from "@/lib/contact";
+import { LovableStrip } from "@/components/LovableStrip";
 
 const iconMap: Record<ServiceIcon, typeof Workflow> = {
   Workflow, Bot, LayoutDashboard, Globe,
@@ -43,6 +44,7 @@ export function ServicePage({ slug }: { slug: string }) {
 
         <h1 className="mt-4 font-display font-bold text-3xl sm:text-4xl text-foreground leading-tight">{service.heroTitle}</h1>
         <p className="mt-4 text-lg text-muted-foreground leading-relaxed">{service.heroDesc}</p>
+        {slug === "web-development" && <LovableStrip />}
 
         <section className="mt-14">
           <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.servicePage.audienceSection}</div>
@@ -84,7 +86,17 @@ export function ServicePage({ slug }: { slug: string }) {
                     aria-hidden="true"
                   />
                 </summary>
-                <p className="pb-4 text-sm text-muted-foreground leading-relaxed">{f.a}</p>
+                <p className="pb-4 text-sm text-muted-foreground leading-relaxed">
+                  {f.a}
+                  {f.link && (
+                    <>
+                      {" "}
+                      <a href={f.link.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-accent-ink underline-offset-4 hover:underline">
+                        {f.link.label}
+                      </a>
+                    </>
+                  )}
+                </p>
               </details>
             ))}
           </div>

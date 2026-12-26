@@ -42,7 +42,7 @@ export const Route = createFileRoute("/services/$slug")({
             mainEntity: service.faq.map((f) => ({
               "@type": "Question",
               name: f.q,
-              acceptedAnswer: { "@type": "Answer", text: f.a },
+              acceptedAnswer: { "@type": "Answer", text: f.link ? `${f.a} ${f.link.href}` : f.a },
             })),
           }),
         },

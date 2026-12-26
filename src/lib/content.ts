@@ -1,4 +1,5 @@
 import type { Locale } from "./i18n";
+import { LOVABLE_PROFILE_URL } from "@/lib/lovable";
 
 type LS = { ar: string; en: string };
 type LSA = { ar: string[]; en: string[] };
@@ -440,7 +441,7 @@ export type Service = {
   seoDescription?: string;
   audience: string[];
   process: { title: string; desc: string }[];
-  faq: { q: string; a: string }[];
+  faq: { q: string; a: string; link?: { href: string; label: string } }[];
   relatedTag: string;
 };
 
@@ -456,7 +457,7 @@ type ServiceRaw = {
   seoDescription?: Partial<LS>;
   audience: LSA;
   process: { title: LS; desc: LS }[];
-  faq: { q: LS; a: LS }[];
+  faq: { q: LS; a: LS; link?: { href: string; label: LS } }[];
   relatedTag: string;
 };
 
@@ -578,13 +579,24 @@ const servicesRaw: ServiceRaw[] = [
     tag: "Web",
     icon: "Globe",
     title: { ar: "تصميم مواقع وتطبيقات ويب", en: "Web design & development" },
+    // The company's Lovable page (P70): the agency phrases live here, "expert" and
+    // "Lovable developer" belong to the founder's site.
+    heroTag: { ar: "شركة تطوير تطبيقات Lovable في مصر والخليج", en: "Lovable agency in Egypt and the GCC" },
+    seoTitle: {
+      ar: "شركة تطوير تطبيقات Lovable في مصر والخليج | AI Solutions Egypt",
+      en: "Lovable agency in Egypt and the GCC | AI Solutions Egypt",
+    },
+    seoDescription: {
+      ar: "شركة تطوير تطبيقات Lovable في مصر والخليج: نبني تطبيقات ويب ومواقع للشركات، ونربطها بالـ CRM والواتساب وأنظمة الأتمتة. مؤسسنا Lovable Certified Expert.",
+      en: "Lovable agency in Egypt and the GCC. We build web apps and websites for companies, connected to your CRM, WhatsApp and automation. Our founder is a Lovable Certified Expert.",
+    },
     heroTitle: {
-      ar: "موقع سريع، مربوط بالنظام اللي بيشغّل شركتك فعلياً",
+      ar: "موقع سريع، مرتبط بالنظام الذي تُدار به شركتك فعلاً",
       en: "A fast site, wired into the system that actually runs your business",
     },
     heroDesc: {
-      ar: "مواقع وتطبيقات ويب سريعة قابلة للتوسع، مبنية بنفس فلسفة الأتمتة — لا كموقع منفصل عن باقي أنظمتك.",
-      en: "Fast, scalable websites and web apps built on the same automation philosophy — not a site disconnected from the rest of your systems.",
+      ar: "نبني بـ Lovable مواقع وتطبيقات ويب سريعة وقابلة للتوسع، ونربطها بالـ CRM والواتساب وأنظمة الحجز والطلبات لديك، فلا تعمل بمعزل عن باقي أنظمتك.",
+      en: "We use Lovable to build fast, scalable websites and web apps, connected to your CRM, WhatsApp, booking and order systems, so they never run cut off from the rest of your systems.",
     },
     audience: {
       ar: [
@@ -597,16 +609,22 @@ const servicesRaw: ServiceRaw[] = [
       ],
     },
     process: [
-      { title: { ar: "البنية والهدف", en: "Structure & goal" }, desc: { ar: "نحدد إيه الهدف الأساسي للموقع (تحويل، معلومات، حجز) قبل أي تصميم.", en: "We define the site's core goal (conversion, information, booking) before any design." } },
-      { title: { ar: "التصميم", en: "Design" }, desc: { ar: "نظام تصميم متسق (ألوان، خطوط، تباعد) من الأول.", en: "A consistent design system (colors, fonts, spacing) from day one." } },
-      { title: { ar: "البناء والربط", en: "Build & integrate" }, desc: { ar: "الموقع نفسه + ربطه بأنظمة الأتمتة عندك لو محتاج.", en: "The site itself plus integration with your automation systems if needed." } },
-      { title: { ar: "الأداء والإطلاق", en: "Performance & launch" }, desc: { ar: "اختبار سرعة (Core Web Vitals) وتوافق الموبايل قبل الإطلاق.", en: "Speed testing (Core Web Vitals) and mobile compatibility before launch." } },
+      { title: { ar: "البنية والهدف", en: "Structure & goal" }, desc: { ar: "نحدد الهدف الأساسي من الموقع (تحويل الزوار إلى عملاء، أو التعريف، أو الحجز) قبل أي تصميم.", en: "We define the site's core goal (conversion, information, booking) before any design." } },
+      { title: { ar: "التصميم", en: "Design" }, desc: { ar: "نظام تصميم متسق للألوان والخطوط والمسافات من البداية.", en: "A consistent design system (colors, fonts, spacing) from day one." } },
+      { title: { ar: "البناء على Lovable والربط", en: "Build on Lovable & integrate" }, desc: { ar: "نبني الموقع أو التطبيق على Lovable، ونربطه بأنظمة الأتمتة لديك عند الحاجة.", en: "We build the site or app on Lovable and connect it to your automation systems when needed." } },
+      { title: { ar: "الأداء والإطلاق", en: "Performance & launch" }, desc: { ar: "نختبر السرعة (Core Web Vitals) والتوافق مع الموبايل قبل الإطلاق.", en: "Speed testing (Core Web Vitals) and mobile compatibility before launch." } },
     ],
     faq: [
-      { q: { ar: "هل سيكون الموقع بطيئاً كمواقع الشركات التقليدية؟", en: "Will the site be slow like typical corporate sites?" }, a: { ar: "لأ، بنبني على معايير أداء حديثة (LCP أقل من 2.5 ثانية) من الأول.", en: "No — we build to modern performance standards (LCP under 2.5s) from the start." } },
-      { q: { ar: "هل ينفع أعمل تعديلات بنفسي بعد التسليم؟", en: "Can I make edits myself after handoff?" }, a: { ar: "حسب الأداة المستخدمة، بنوضح الجزء اللي تقدر تعدّله بنفسك من غير احتياج مبرمج.", en: "Depending on the tooling, we specify which parts you can edit yourself without needing a developer." } },
+      { q: { ar: "هل سيكون الموقع بطيئاً كمواقع الشركات التقليدية؟", en: "Will the site be slow like typical corporate sites?" }, a: { ar: "لا. نبني وفق معايير أداء حديثة من البداية، ونستهدف أن يكون LCP أقل من 2.5 ثانية.", en: "No. We build to modern performance standards from the start, targeting an LCP under 2.5 seconds." } },
+      { q: { ar: "هل يمكنني إجراء تعديلات بنفسي بعد التسليم؟", en: "Can I make edits myself after handoff?" }, a: { ar: "يعتمد ذلك على الأداة المستخدمة، ونوضح لك منذ البداية الأجزاء التي يمكنك تعديلها بنفسك دون الحاجة إلى مبرمج.", en: "Depending on the tooling, we specify which parts you can edit yourself without needing a developer." } },
+      {
+        q: { ar: "هل AI Solutions Egypt ضمن شركاء Lovable؟", en: "Is AI Solutions Egypt a Lovable partner?" },
+        a: { ar: "نعم. AI Solutions Egypt مُدرجة بتصنيف Expert في دليل شركاء Lovable.", en: "Yes. AI Solutions Egypt is listed as an Expert in the Lovable partner directory." },
+        link: { href: LOVABLE_PROFILE_URL, label: { ar: "صفحتنا في دليل شركاء Lovable", en: "Our page in the Lovable partner directory" } },
+      },
     ],
-    relatedTag: "API",
+    // Related work on this page is the Lovable work (Crunchy), not n8n API cases.
+    relatedTag: "Lovable",
   },
 ];
 
@@ -623,7 +641,7 @@ export function getServices(locale: Locale): Service[] {
     seoDescription: s.seoDescription?.[locale],
     audience: s.audience[locale],
     process: s.process.map((p) => ({ title: p.title[locale], desc: p.desc[locale] })),
-    faq: s.faq.map((f) => ({ q: f.q[locale], a: f.a[locale] })),
+    faq: s.faq.map((f) => ({ q: f.q[locale], a: f.a[locale], link: f.link && { href: f.link.href, label: f.link.label[locale] } })),
     relatedTag: s.relatedTag,
   }));
 }
