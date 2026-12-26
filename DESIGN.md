@@ -127,7 +127,7 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
 - **Card:** `--card`, 1px `--border`, 16px radius, lifts 4px on hover.
 - **Numbers row:** under the hero, a hairline across the container, then the
   mono numbers, as on the share image. Only the decided numbers: 32+ projects,
-  10+ industries, 7+ countries, 2h reply (P40, step 4).
+  10+ industries, 7 countries (exactly seven, no plus, P69), 2h reply (P40, step 4).
 - **Footer:** clear background (the ambient layer shows), top hairline.
 
 ## 9. Images and icons

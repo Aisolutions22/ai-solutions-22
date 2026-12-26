@@ -2,17 +2,18 @@ import { SITE_ORIGIN, type Locale } from "@/lib/i18n";
 
 // Link preview for WhatsApp, LinkedIn, Facebook and X (step 11): one image per
 // language, 1200x630 JPG under 75 KB, with the logo, the footer line and the
-// home-page numbers (32+ projects, 10+ industries, 7+ countries, P40).
-// Approved by Mohamed on 25 December 2026. A new image gets a new file name,
+// home-page numbers (32+ projects, 10+ industries, 7 countries, P40, P69).
+// Approved by Mohamed on 25 December 2026; v2 (26 December) shows 7 countries without a
+// plus, the exact count. A new image gets a new file name,
 // because the platforms keep a preview cached by the image URL.
 export const SHARE_IMAGE: Record<Locale, { url: string; alt: string; ogLocale: string }> = {
   ar: {
-    url: `${SITE_ORIGIN}/og/ai-solutions-egypt-ar.jpg`,
+    url: `${SITE_ORIGIN}/og/ai-solutions-egypt-v2-ar.jpg`,
     alt: "AI Solutions Egypt: أنظمة أتمتة ووكلاء ذكاء اصطناعي للشركات في مصر والخليج",
     ogLocale: "ar_AR",
   },
   en: {
-    url: `${SITE_ORIGIN}/og/ai-solutions-egypt-en.jpg`,
+    url: `${SITE_ORIGIN}/og/ai-solutions-egypt-v2-en.jpg`,
     alt: "AI Solutions Egypt: AI automation systems and AI agents for companies in Egypt and the GCC",
     ogLocale: "en_US",
   },
