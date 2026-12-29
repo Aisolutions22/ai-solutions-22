@@ -129,13 +129,19 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
   mono numbers, as on the share image. Only the decided numbers: 32+ projects,
   10+ industries, 7 countries (exactly seven, no plus, P69), 2h reply (P40, step 4).
 - **Footer:** clear background (the ambient layer shows), top hairline.
+- **Lovable Expert badge (P62, P70):** the official short files only, light file on light and
+  dark file on dark, never recoloured, cropped, animated or redrawn, no text beside it that
+  suggests Lovable sponsors our work, and it links to our partner directory page. Header:
+  36px on tablets, 44px from 1152px, hidden from 1024 to 1151px where the full menu needs the
+  room. Phones: 48px under the hero buttons and 44px in the menu. Footer: 72px. It comes off
+  if the certification (to 24 December 2027) is not renewed.
 
 ## 9. Images and icons
 
 - Icons: `lucide-react`, stroke 1.75, in 48px tiles. No emoji as icons.
 - Logo: `header-logo-light` on light, `header-logo-dark` on dark. Never
   recoloured or redrawn.
-- Share images: `/og/ai-solutions-egypt-ar.jpg` and `-en.jpg`, 1200x630.
+- Share images: `/og/ai-solutions-egypt-v2-ar.jpg` and `-v2-en.jpg`, 1200x630 (v2 shows 7 countries).
   A new image gets a new file name (platforms cache by URL).
 - Project images: real screenshots of delivered work, with the client's
   approval (P47). No stock photos of people or robots.
@@ -144,8 +150,10 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
 
 ## 10. Motion
 
-Sections fade in and rise 20px (550ms) on scroll; the ambient layer drifts
-slowly. Everything stops under `prefers-reduced-motion`.
+Sections fade in and rise 20px (550ms) on scroll, once their top is 15% above the bottom of
+the screen, whatever their height (a share-of-block rule never fires for a block taller than
+the screen ÷ 0.15). The ambient layer drifts slowly. Everything stops under
+`prefers-reduced-motion`, so tests also run with motion on.
 
 ## 11. Do not
 
