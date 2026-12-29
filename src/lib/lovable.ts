@@ -121,7 +121,7 @@ export const lovableProjects: LovableProject[] = [
       ar: "ديمو يقارن التسويق اليدوي بمحرك نمو بالذكاء الاصطناعي، مع رحلة العميل وحاسبة للأثر المالي. أرقامه توضيحية.",
       en: "A demo that compares manual marketing with an AI growth engine, with the customer journey and a financial-impact calculator. Its figures are illustrative.",
     },
-    image: "/images/lovable/ai-marketing.webp",
+    image: "/images/lovable/ai-marketing-card.webp",
     url: "https://ai-marketing-solutions.lovable.app",
   },
 ];
