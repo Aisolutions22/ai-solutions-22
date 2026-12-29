@@ -1,4 +1,5 @@
 import { HeroNetwork } from "./SignatureDivider";
+import { LovableBadge } from "./LovableBadge";
 import { DirArrow } from "./DirArrow";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import { whatsappLink } from "@/lib/contact";
@@ -40,6 +41,8 @@ export function Hero() {
             {d.hero.ctaWork}
           </a>
         </div>
+        {/* Phones have no room for the badge in the top bar, so it shows here on the first screen. */}
+        <LovableBadge className="mt-6 block h-12 w-fit md:hidden" />
 
         <div className="mt-16">
           <HeroNetwork />

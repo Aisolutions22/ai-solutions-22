@@ -54,7 +54,7 @@ export function Navbar() {
   return (
     <header className={`sticky top-0 z-50 border-b transition-[background-color,border-color] duration-300 ${scrolled || open ? "bg-background/75 backdrop-blur-md border-border/70" : "bg-transparent border-transparent"}`}>
       <div className="mx-auto max-w-6xl px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-        <div className="flex min-w-0 items-center gap-3">
+        <div className="flex min-w-0 items-center gap-3 min-[1152px]:gap-2.5">
           {/* The badge sits where the row has room: beside the logo on tablets (menu collapsed) and
               from 1152px; between 1024 and 1151px the full menu needs that room (footer has it). */}
           <a
@@ -81,9 +81,9 @@ export function Navbar() {
             />
           </a>
           <span aria-hidden="true" className="hidden md:block lg:max-[1152px]:hidden h-7 w-px bg-border" />
-          <LovableBadge className="hidden md:block lg:max-[1152px]:hidden h-8 min-[1152px]:h-9" />
+          <LovableBadge className="hidden md:block lg:max-[1152px]:hidden h-9 min-[1152px]:h-11" />
         </div>
-        <nav className="hidden lg:flex items-center gap-6 text-sm text-foreground">
+        <nav className="hidden lg:flex items-center gap-6 min-[1152px]:gap-5 text-sm text-foreground">
           {links.map((l) => (
             <a key={l.href} href={l.href} className="whitespace-nowrap hover:text-accent-ink transition-colors">
               {l.label}
@@ -141,7 +141,7 @@ export function Navbar() {
             >
               {d.nav.cta}
             </a>
-            <LovableBadge className="md:hidden self-start h-9" />
+            <LovableBadge className="md:hidden self-start h-11" />
           </nav>
         </div>
       )}
