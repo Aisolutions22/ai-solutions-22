@@ -20,7 +20,10 @@ export function Reveal({
           observer.disconnect();
         }
       },
-      { threshold: 0.15 },
+      // Show the block once its top is 15% above the bottom of the screen, whatever its height.
+      // A ratio (threshold 0.15) never fires for a block taller than the screen ÷ 0.15: the
+      // Lovable list on phones (5,600px on an 812px screen) stayed invisible, a blank gap.
+      { threshold: 0, rootMargin: "0px 0px -15% 0px" },
     );
     observer.observe(el);
     return () => observer.disconnect();
