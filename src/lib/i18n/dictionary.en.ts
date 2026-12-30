@@ -50,12 +50,12 @@ export const dict: Dict = {
   cases: {
     section: "/ Case studies",
     h2: "Real projects — from manual to automatic",
-    desc: "Click any card to see the full project details and workflow diagram.",
+    desc: "Click any card to see the full project details.",
     viewAll: "See all projects",
   },
   casesIndex: {
     h1: "Real projects — from manual to automatic",
-    desc: "Each project shows the challenge, the solution, the workflow diagram, and the measured impact.",
+    desc: "Each project shows the challenge, the solution and the impact.",
   },
   caseStudyPage: {
     back: "All case studies",
