@@ -5,7 +5,7 @@ export const dict = {
     cases: "دراسات الحالة",
     about: "من نحن",
     contact: "تواصل معنا",
-    cta: "احجز استشارتك المجانية",
+    cta: "اطلب ديمو مجاني",
     menu: "القائمة",
     themeToLight: "التبديل إلى الوضع الفاتح",
     themeToDark: "التبديل إلى الوضع الداكن",
@@ -17,7 +17,7 @@ export const dict = {
     title2: " يعمل بالذكاء الاصطناعي",
     subtitle:
       "أنظمة أتمتة ووكلاء ذكاء اصطناعي مصممة خصيصاً لشركتك، مبنية على n8n، دون الحاجة إلى فريق تقني داخلي",
-    ctaBook: "احجز استشارتك المجانية",
+    ctaBook: "اطلب ديمو مجاني",
     ctaWork: "شاهد أعمالنا",
     manual: "Manual",
     automated: "Automated",
@@ -110,6 +110,7 @@ export const dict = {
     rights: "جميع الحقوق محفوظة",
     mailSubject: "طلب استشارة مجانية",
     waBook: "مرحباً، أرغب في حجز استشارة مجانية مع AI Solutions Egypt.",
+    waDemo: "مرحباً، أرغب في طلب ديمو مجاني من AI Solutions Egypt.",
     waService: "مرحباً، أرغب في حجز استشارة مجانية بخصوص خدمة: ",
   },
   lovable: {

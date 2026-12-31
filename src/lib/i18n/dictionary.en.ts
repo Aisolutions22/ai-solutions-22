@@ -7,7 +7,7 @@ export const dict: Dict = {
     cases: "Case studies",
     about: "About",
     contact: "Contact",
-    cta: "Book a consultation",
+    cta: "Get a free demo",
     menu: "Menu",
     themeToLight: "Switch to light mode",
     themeToDark: "Switch to dark mode",
@@ -19,7 +19,7 @@ export const dict: Dict = {
     title2: " powered by AI",
     subtitle:
       "Custom automation systems and AI agents built for your company on n8n — no in-house tech team required",
-    ctaBook: "Book a free consultation",
+    ctaBook: "Get a free demo",
     ctaWork: "See our work",
     manual: "Manual",
     automated: "Automated",
@@ -112,6 +112,7 @@ export const dict: Dict = {
     rights: "All rights reserved",
     mailSubject: "Free consultation request",
     waBook: "Hello, I'd like to book a free consultation with AI Solutions Egypt.",
+    waDemo: "Hello, I'd like to request a free demo from AI Solutions Egypt.",
     waService: "Hello, I'd like to book a free consultation about: ",
   },
   lovable: {

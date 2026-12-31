@@ -27,7 +27,7 @@ export function Hero() {
 
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <a
-            href={whatsappLink(d.contact.waBook)}
+            href={whatsappLink(d.contact.waDemo)}
             target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition"
           >

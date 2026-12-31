@@ -49,7 +49,8 @@ export function Navbar() {
   ];
 
   const logoHref = localizeHref("/#top", locale);
-  const ctaHref = whatsappLink(d.contact.waBook);
+  // The header button carries the free-demo offer (P10), like the hero button.
+  const ctaHref = whatsappLink(d.contact.waDemo);
 
   return (
     <header className={`sticky top-0 z-50 border-b transition-[background-color,border-color] duration-300 ${scrolled || open ? "bg-background/75 backdrop-blur-md border-border/70" : "bg-transparent border-transparent"}`}>
