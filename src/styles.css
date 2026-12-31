@@ -121,6 +121,60 @@
   .sig-fill-anim { animation: none !important; width: 100% !important; }
 }
 
+/* Hero workflow (HeroWorkflow.tsx): each step lights up in turn and gets its
+   check, then the wave starts again. Under reduced motion every step shows as
+   done. The rgb() line before each color-mix() is the fallback for browsers
+   without color-mix (the step then stays readable, only less orange). */
+.hw-node {
+  background-color: rgb(255 255 255 / 0.06);
+  color: rgb(245 244 241 / 0.6);
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.1);
+}
+.hw-check { opacity: 0; transform: scale(0.6); }
+@keyframes hw-lit {
+  0%, 4% {
+    background-color: rgb(255 255 255 / 0.06);
+    color: rgb(245 244 241 / 0.6);
+    box-shadow: 0 0 0 1px rgb(255 255 255 / 0.1);
+  }
+  10%, 72% {
+    background-color: rgb(232 89 12 / 0.2);
+    background-color: color-mix(in srgb, var(--accent) 20%, transparent);
+    color: var(--accent);
+    box-shadow: 0 0 0 1px rgb(232 89 12 / 0.55), 0 0 28px -8px rgb(232 89 12);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent), 0 0 28px -8px var(--accent);
+  }
+  82%, 100% {
+    background-color: rgb(255 255 255 / 0.06);
+    color: rgb(245 244 241 / 0.6);
+    box-shadow: 0 0 0 1px rgb(255 255 255 / 0.1);
+  }
+}
+@keyframes hw-done {
+  0%, 8% { opacity: 0; transform: scale(0.6); }
+  14%, 72% { opacity: 1; transform: scale(1); }
+  82%, 100% { opacity: 0; transform: scale(0.6); }
+}
+@keyframes hw-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hw-node { animation: hw-lit 7.5s ease-in-out infinite; animation-delay: calc(var(--i) * 0.8s); }
+  .hw-check { animation: hw-done 7.5s ease-in-out infinite; animation-delay: calc(var(--i) * 0.8s); }
+  .hw-pulse { animation: hw-pulse 1.6s ease-in-out infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hw-node {
+    background-color: rgb(232 89 12 / 0.2);
+    background-color: color-mix(in srgb, var(--accent) 20%, transparent);
+    color: var(--accent);
+    box-shadow: 0 0 0 1px rgb(232 89 12 / 0.55);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+  .hw-check { opacity: 1; transform: none; }
+}
+
 /* Ambient background: one continuous layer behind every section (dots and
    the logo's orange and blue light), so a page never jumps from one flat
    colour band to another (DESIGN.md, section 3). */

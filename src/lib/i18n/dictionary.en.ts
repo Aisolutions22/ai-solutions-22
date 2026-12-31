@@ -13,16 +13,28 @@ export const dict: Dict = {
     themeToDark: "Switch to dark mode",
   },
   hero: {
-    badge: "Trusted AI automation partner",
+    sectorsLabel: "Industries we serve",
+    sectors: ["Healthcare & pharma", "Construction & engineering", "Training & education"],
     title1: "We turn daily operational chaos into a ",
     titleAccent: "business system",
     title2: " powered by AI",
     subtitle:
-      "Custom automation systems and AI agents built for your company on n8n — no in-house tech team required",
+      "Automation systems and AI agents built on n8n that connect WhatsApp, your CRM, inventory and reports in one system, for companies in Egypt and the GCC, with no in-house tech team.",
     ctaBook: "Get a free demo",
     ctaWork: "See our work",
-    manual: "Manual",
-    automated: "Automated",
+    offer: "A 30-minute call, then a free demo of one workflow before you pay anything. Limited each month.",
+    flow: {
+      status: "Running",
+      title: "From a new request to the management report",
+      steps: [
+        { title: "New request from a customer", tag: "WhatsApp · Form · Email" },
+        { title: "AI reads and sorts the request", tag: "AI Agent" },
+        { title: "Order logged, stock updated", tag: "CRM · ERP" },
+        { title: "Owner notified, customer confirmed", tag: "Email · WhatsApp" },
+        { title: "Management dashboard updated", tag: "Dashboard" },
+      ],
+      caption: "An example of how an n8n workflow runs, not client data.",
+    },
   },
   proof: {
     aria: "Our numbers",
