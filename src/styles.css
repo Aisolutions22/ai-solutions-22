@@ -79,8 +79,11 @@
   * {
     border-color: var(--color-border);
   }
-  html {
-    scroll-behavior: smooth;
+  /* Smooth scrolling only for visitors who did not ask for less motion. */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
   }
   body {
     background-color: var(--color-background);
