@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { ClientStrip } from "@/components/ClientStrip";
 import { Proof } from "@/components/Proof";
+import { SectorSolutions } from "@/components/SectorSolutions";
 import { Services } from "@/components/Services";
 import { Process } from "@/components/Process";
 import { CaseStudies } from "@/components/CaseStudies";
@@ -21,6 +22,7 @@ export function HomePage() {
         {/* Not inside Reveal: it sits on the first screen, so it shows at once. */}
         <ClientStrip />
         <Reveal><Proof /></Reveal>
+        <Reveal><SectorSolutions /></Reveal>
         <Reveal><Services /></Reveal>
         <Reveal><Process /></Reveal>
         <Reveal><CaseStudies /></Reveal>

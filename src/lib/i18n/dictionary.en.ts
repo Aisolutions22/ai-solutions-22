@@ -48,6 +48,37 @@ export const dict: Dict = {
   clients: {
     label: "Companies we've worked with",
   },
+  sectorsHome: {
+    section: "/ Industries",
+    h2: "Automation by industry",
+    desc: "Three industries we specialise in, with systems built around how each one works.",
+    workLabelShort: "Our work:",
+    listSep: ", ",
+    medical: {
+      title: "Healthcare & pharma",
+      segmentsLabel: "Healthcare segments",
+      segments: ["Pharma companies & distributors", "Pharmacies", "Clinics", "Hospitals"],
+      uses: [
+        "Pharmacy orders captured from WhatsApp automatically",
+        "Rep follow-up and visit reports",
+        "Early alerts on customers who are ordering less",
+        "A daily dashboard for management",
+      ],
+      proof: "Led by a founder with 13+ years in pharmaceutical sales and distribution.",
+      workLabel: "Our work in the sector:",
+      dentalCase: "Dental clinic automation",
+      cta: "Solutions for pharmaceutical distributors",
+    },
+    construction: {
+      title: "Construction & engineering",
+      desc: "Automated reporting and follow-up between site and office, and systems for business development teams at contractors and engineering firms.",
+    },
+    training: {
+      title: "Training & education",
+      desc: "Automated registration and communication with trainees and parents, and study content turned into interactive lessons and assessments.",
+      work: { label: "Telegram study assistant", href: "/case-studies/telegram-study-assistant" },
+    },
+  },
   services: {
     section: "/ Services",
     h2: "Four capabilities, one integrated system",
