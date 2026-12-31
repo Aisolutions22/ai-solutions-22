@@ -198,7 +198,7 @@ export const dict: Dict = {
     specSection: "/ Our focus",
     specH2: "Three sectors we focus on",
     specialties: [
-      { title: "Pharmaceutical & medical distribution", desc: "Pharmacy orders captured from WhatsApp automatically, rep follow-up and visit reports, early alerts on customers who are ordering less, and a daily dashboard for management." },
+      { title: "Healthcare & pharma", desc: "Pharmacy orders captured from WhatsApp automatically, rep follow-up and visit reports, early alerts on customers who are ordering less, and a daily dashboard for management." },
       { title: "Construction & engineering", desc: "Automated reporting and follow-up between site and office, and systems for business development teams at contractors and engineering firms." },
       { title: "Training & education", desc: "Automated registration and communication with trainees and parents, and study content turned into interactive lessons and assessments." },
     ],
