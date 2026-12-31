@@ -22,6 +22,9 @@ Contact: WhatsApp +201038290203, email sales@aisolutions-egypt.com.
 - [Custom dashboards](/en/services/dashboards): Sales and operations data from scattered sources in one view. Arabic: [/services/dashboards](/services/dashboards)
 - [Web design & development](/en/services/web-development): Websites and web apps connected to the company's systems. Arabic: [/services/web-development](/services/web-development)
 
+## Industries
+- [AI sales automation for pharmaceutical distributors](/en/industries/pharmaceutical-distribution): A WhatsApp agent that logs pharmacy orders in Egyptian Arabic and every Gulf dialect, rep follow-up and visit reports, early alerts on pharmacies ordering less, and a daily management dashboard, connected to SAP, Odoo, Excel and more. Starts with a free demo of one workflow. Arabic: [/industries/pharmaceutical-distribution](/industries/pharmaceutical-distribution)
+
 ## Lovable
 - AI Solutions Egypt is listed as an Expert in the Lovable partner directory: https://lovable.dev/partners/partner-directory/ai-solutions-egypt
 - Our founder, Mohamed Ali Hafez, is a Lovable Certified Expert (Website + App builder) and is in the Top 6% of everyone who built on Lovable in 2026.
