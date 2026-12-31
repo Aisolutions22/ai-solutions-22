@@ -103,7 +103,7 @@ export function Navbar() {
             type="button"
             onClick={toggleTheme}
             className="h-10 w-10 inline-flex items-center justify-center rounded-full text-muted-foreground hover:bg-foreground/5 hover:text-foreground transition-colors"
-            aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+            aria-label={isDark ? d.nav.themeToLight : d.nav.themeToDark}
           >
             {isDark ? <Sun size={18} /> : <Moon size={18} />}
           </button>

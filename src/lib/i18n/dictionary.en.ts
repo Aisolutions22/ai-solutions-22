@@ -9,6 +9,8 @@ export const dict: Dict = {
     contact: "Contact",
     cta: "Book a consultation",
     menu: "Menu",
+    themeToLight: "Switch to light mode",
+    themeToDark: "Switch to dark mode",
   },
   hero: {
     badge: "Trusted AI automation partner",
