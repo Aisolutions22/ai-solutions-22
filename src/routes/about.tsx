@@ -6,7 +6,7 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "من نحن — فريق أتمتة أعمال ووكلاء AI | AI Solutions Egypt" },
-      { name: "description", content: "AI Solutions Egypt فريق يقوده مؤسسه، يبني أنظمة أتمتة وأدوات داخلية بالذكاء الاصطناعي لفرق المبيعات والتشغيل في مصر والخليج، مع تخصص في القطاع الطبي والإنشاءات والهندسة والتدريب والتعليم." },
+      { name: "description", content: "فريق يقوده مؤسسه يبني أنظمة أتمتة وأدوات داخلية بالذكاء الاصطناعي لفرق المبيعات والتشغيل في مصر والخليج، مع تخصص في القطاع الطبي والإنشاءات والتدريب." },
       { property: "og:title", content: "من نحن | AI Solutions Egypt" },
       { property: "og:description", content: "قصة AI Solutions Egypt وتخصصاتها، وأمثلة من مشاريع حقيقية في 11 قطاعاً، والمؤسس محمد علي حافظ." },
       { property: "og:type", content: "website" },

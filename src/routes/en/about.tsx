@@ -6,7 +6,7 @@ export const Route = createFileRoute("/en/about")({
   head: () => ({
     meta: [
       { title: "About Our AI Automation Team | AI Solutions Egypt" },
-      { name: "description", content: "AI Solutions Egypt is a founder-led team building AI automation systems and internal tools for sales and operations teams in Egypt and the GCC, focused on healthcare and pharma, construction and engineering, and training and education." },
+      { name: "description", content: "A founder-led team building AI automation and internal tools for sales and operations teams in Egypt and the GCC: healthcare, construction and training." },
       { property: "og:title", content: "About | AI Solutions Egypt" },
       { property: "og:description", content: "The story and focus of AI Solutions Egypt, examples of real projects across 11 industries, and founder Mohamed Ali Hafez." },
       { property: "og:type", content: "website" },
