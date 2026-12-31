@@ -20,7 +20,7 @@ import {
 // One entity across both sites (decision P45): the company is defined here
 // only, and the founder uses the same @id as on his own site
 // (aisolutions-n8n.com), so search engines and AI tools join the two.
-const ORG_ID = `${SITE_ORIGIN}/#organization`;
+export const ORG_ID = `${SITE_ORIGIN}/#organization`;
 const FOUNDER_ID = `${FOUNDER_URL}/#person`;
 
 export const organizationJsonLd = JSON.stringify({

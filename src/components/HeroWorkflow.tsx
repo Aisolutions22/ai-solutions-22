@@ -10,11 +10,14 @@ import { useDict } from "@/lib/i18n";
 // site's scene of a WhatsApp agent answering a pharmacy (P59, item 7). Every
 // word is real HTML for search engines and AI tools. The motion lives in
 // styles.css (hw-*) and stops under prefers-reduced-motion, where every step
-// shows as done.
+// shows as done. Industry pages pass their own steps (IndustryPage.tsx).
 const ICONS = [Inbox, BrainCircuit, Database, BellRing, ChartColumn];
 
-export function HeroWorkflow() {
-  const f = useDict().hero.flow;
+type Flow = { status: string; title: string; steps: { title: string; tag: string }[]; caption: string };
+
+export function HeroWorkflow({ flow }: { flow?: Flow } = {}) {
+  const homeFlow = useDict().hero.flow;
+  const f = flow ?? homeFlow;
   return (
     <figure className="relative mx-auto w-full max-w-md lg:max-w-none">
       <InsetPanel contentClassName="p-5 sm:p-7">
