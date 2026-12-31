@@ -12,7 +12,7 @@ export function Contact() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
           <div>
-            <div className="font-mono text-xs text-muted-foreground uppercase tracking-widest">
+            <div className="kicker text-xs text-muted-foreground">
               {d.contact.section}
             </div>
             <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground">
@@ -53,7 +53,7 @@ export function Contact() {
 
           <InsetPanel radius="rounded-3xl" contentClassName="p-8 sm:p-12">
             <div>
-              <div className="font-mono text-xs text-panel-foreground/60 uppercase tracking-widest">
+              <div className="kicker text-xs text-panel-foreground/60">
                 {d.contact.cardSection}
               </div>
               <h3 className="mt-3 font-display font-bold text-3xl sm:text-4xl leading-tight">
@@ -68,9 +68,9 @@ export function Contact() {
                 {d.contact.cardCta}
                 <DirArrow size={18} />
               </a>
-              <div className="mt-8 pt-6 border-t border-panel-foreground/10 flex items-center gap-6 font-mono text-xs text-panel-foreground/50">
+              <div className="mt-8 pt-6 border-t border-panel-foreground/10 flex flex-col gap-1.5 sm:flex-row sm:items-center sm:gap-6 text-xs text-panel-foreground/75">
                 <span>{d.contact.cardFoot1}</span>
-                <span>•</span>
+                <span aria-hidden="true" className="hidden sm:inline">•</span>
                 <span>{d.contact.cardFoot2}</span>
               </div>
             </div>

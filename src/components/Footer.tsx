@@ -41,7 +41,7 @@ export function Footer() {
         </div>
 
         <div>
-          <div className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
+          <div className="kicker text-[11px] text-muted-foreground">
             {d.footer.contactTitle}
           </div>
           <ul className="mt-4 space-y-3">
@@ -74,7 +74,7 @@ export function Footer() {
         </div>
 
         <div>
-          <div className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
+          <div className="kicker text-[11px] text-muted-foreground">
             {d.footer.followTitle}
           </div>
           <ul className="mt-4 space-y-3">

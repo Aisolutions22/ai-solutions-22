@@ -13,7 +13,7 @@ export function CaseStudies() {
     <section id="cases" className="py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="max-w-2xl">
-          <div className="font-mono text-xs text-muted-foreground uppercase tracking-widest">
+          <div className="kicker text-xs text-muted-foreground">
             {d.cases.section}
           </div>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground">{d.cases.h2}</h2>
@@ -28,7 +28,7 @@ export function CaseStudies() {
               className="group text-start rounded-2xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-[0_12px_30px_-12px_rgba(232,89,12,0.25)]"
             >
               <div className="flex items-center justify-between">
-                <span className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">
+                <span className="kicker text-[10px] text-muted-foreground">
                   {c.sector}
                 </span>
                 <ArrowUpLeft size={18} className="text-muted-foreground group-hover:text-accent transition-colors ltr:-scale-x-100" />

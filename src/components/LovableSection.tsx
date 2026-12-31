@@ -24,7 +24,7 @@ export function LovableSection() {
     <section id="lovable" className="py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="max-w-2xl">
-          <div className="font-mono text-xs text-muted-foreground uppercase tracking-widest">{t.section}</div>
+          <div className="kicker text-xs text-muted-foreground">{t.section}</div>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground">{t.h2}</h2>
           <p dir="ltr" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-foreground">
             <BadgeCheck size={18} className="text-accent-ink" aria-hidden="true" />
@@ -97,7 +97,7 @@ export function LovableSection() {
                 className="aspect-[16/10] w-full object-cover border-b border-border"
               />
               <div className="flex flex-1 flex-col p-5">
-                <div className={locale === "ar" ? "text-xs font-semibold text-accent-ink" : "font-mono text-[11px] uppercase tracking-widest text-accent-ink"}>
+                <div className={locale === "ar" ? "text-xs font-semibold text-accent-ink" : "kicker text-[11px] text-accent-ink"}>
                   {p.type[locale]}
                 </div>
                 <h3 className="mt-2 font-display text-lg font-bold text-foreground">{p.name}</h3>
@@ -121,7 +121,7 @@ export function LovableSection() {
             </article>
           ))}
           <div className="flex flex-col justify-center rounded-2xl border border-border bg-card p-8 sm:p-10 md:col-span-2 lg:col-span-2">
-            <div className="font-mono text-xs text-muted-foreground uppercase tracking-widest">{d.about.founderSection}</div>
+            <div className="kicker text-xs text-muted-foreground">{d.about.founderSection}</div>
             <p className="mt-3 font-display text-2xl sm:text-3xl font-bold text-foreground">{t.founderQ}</p>
             <p className="mt-3 text-sm text-muted-foreground">
               {locale === "ar" ? FOUNDER_NAME_AR : FOUNDER_NAME} · {d.about.founderTitle}

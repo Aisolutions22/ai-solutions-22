@@ -23,7 +23,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
           {d.caseStudyPage.back}
         </a>
 
-        <div className="mt-8 font-mono text-[11px] uppercase tracking-widest text-accent-ink">{study.sector}</div>
+        <div className="kicker mt-8 text-[11px] text-accent-ink">{study.sector}</div>
 
         {study.featured &&
           (study.featured.url ? (
@@ -31,19 +31,19 @@ export function CaseStudyPage({ slug }: { slug: string }) {
               href={study.featured.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-accent text-accent-foreground px-3 py-1 text-[11px] font-mono uppercase tracking-widest hover:opacity-90"
+              className="kicker mt-3 inline-flex items-center gap-1.5 rounded-full bg-accent text-accent-foreground px-3 py-1 text-[11px] hover:opacity-90"
             >
               <Sparkles size={12} />
               {study.featured.label}
             </a>
           ) : (
-            <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-accent text-accent-foreground px-3 py-1 text-[11px] font-mono uppercase tracking-widest">
+            <div className="kicker mt-3 inline-flex items-center gap-1.5 rounded-full bg-accent text-accent-foreground px-3 py-1 text-[11px]">
               <Sparkles size={12} />
               {study.featured.label}
             </div>
           ))}
         {study.isDemo && (
-          <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-foreground/10 text-muted-foreground px-3 py-1 text-[11px] font-mono uppercase tracking-widest">
+          <div className="kicker mt-3 inline-flex items-center gap-1.5 rounded-full bg-foreground/10 text-muted-foreground px-3 py-1 text-[11px]">
             <FlaskConical size={12} />
             {d.caseStudyPage.demoBadge}
           </div>
@@ -68,7 +68,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
         {/* Challenge */}
         {study.challenge && (
           <section className="mt-12">
-            <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.caseStudyPage.challengeSection}</div>
+            <div className="kicker text-[10px] text-muted-foreground">{d.caseStudyPage.challengeSection}</div>
             <p className="mt-3 text-foreground leading-relaxed">{study.challenge}</p>
           </section>
         )}
@@ -76,7 +76,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
         {/* Solution */}
         {study.solutionSteps && study.solutionSteps.length > 0 && (
           <section className="mt-10">
-            <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.caseStudyPage.solutionSection}</div>
+            <div className="kicker text-[10px] text-muted-foreground">{d.caseStudyPage.solutionSection}</div>
             <ol className="mt-4 space-y-3">
               {study.solutionSteps.map((step, i) => (
                 <li key={i} className="flex items-start gap-3 rounded-xl border border-border bg-card p-4">
@@ -109,11 +109,11 @@ export function CaseStudyPage({ slug }: { slug: string }) {
 
         {related.length > 0 && (
           <section className="mt-16">
-            <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.caseStudyPage.other}</div>
+            <div className="kicker text-[10px] text-muted-foreground">{d.caseStudyPage.other}</div>
             <div className="mt-4 grid gap-4 sm:grid-cols-2">
               {related.map((c) => (
                 <a key={c.id} href={localizeHref(`/case-studies/${c.id}`, locale)} className="rounded-2xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:border-accent">
-                  <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{c.sector}</div>
+                  <div className="kicker text-[10px] text-muted-foreground">{c.sector}</div>
                   <div className="mt-2 font-semibold text-foreground leading-snug">{c.title}</div>
                 </a>
               ))}

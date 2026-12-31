@@ -35,7 +35,7 @@ const WHY_ICONS = [Pill, Plug, BadgeCheck];
 function SectionHead({ label, title, desc }: { label: string; title: string; desc?: string }) {
   return (
     <div className="max-w-2xl">
-      <div className="font-mono text-xs text-muted-foreground uppercase tracking-widest">{label}</div>
+      <div className="kicker text-xs text-muted-foreground">{label}</div>
       <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground text-balance">{title}</h2>
       {desc && <p className="mt-4 text-muted-foreground">{desc}</p>}
     </div>
@@ -161,7 +161,7 @@ export function IndustryPage({ slug }: { slug: string }) {
           <section className="py-8 sm:py-12">
             <div className="mx-auto max-w-6xl px-3 sm:px-6">
               <InsetPanel contentClassName="p-8 sm:p-12">
-                <div className="font-mono text-xs text-panel-foreground/60 uppercase tracking-widest">{L.whySection}</div>
+                <div className="kicker text-xs text-panel-foreground/60">{L.whySection}</div>
                 <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-panel-foreground text-balance">{ind.whyH2}</h2>
                 <div className="mt-10 grid gap-8 md:grid-cols-3">
                   {ind.why.map((w, i) => {

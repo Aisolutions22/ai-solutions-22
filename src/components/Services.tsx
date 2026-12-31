@@ -15,7 +15,7 @@ export function Services() {
     <section id="services" className="py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="max-w-2xl">
-          <div className="font-mono text-xs text-muted-foreground uppercase tracking-widest">
+          <div className="kicker text-xs text-muted-foreground">
             {d.services.section}
           </div>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground">{d.services.h2}</h2>

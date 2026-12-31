@@ -24,7 +24,7 @@ export function SectorSolutions() {
     <section id="sectors" className="py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="max-w-2xl">
-          <div className="font-mono text-xs text-muted-foreground uppercase tracking-widest">{s.section}</div>
+          <div className="kicker text-xs text-muted-foreground">{s.section}</div>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground">{s.h2}</h2>
           <p className="mt-4 text-muted-foreground">{s.desc}</p>
         </div>

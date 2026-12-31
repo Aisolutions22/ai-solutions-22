@@ -16,14 +16,14 @@ export function AboutPage() {
       <AmbientBackground />
       <Navbar />
       <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
-        <div className="font-mono text-xs text-muted-foreground uppercase tracking-widest">{d.about.section}</div>
+        <div className="kicker text-xs text-muted-foreground">{d.about.section}</div>
         <h1 className="mt-3 font-display font-bold text-3xl sm:text-5xl text-foreground leading-tight">{d.about.h1}</h1>
         <p className="mt-5 text-lg text-muted-foreground leading-relaxed">{d.about.intro}</p>
 
         <div className="mt-12"><SignatureDivider /></div>
 
         <section className="mt-14">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.about.specSection}</div>
+          <div className="kicker text-[10px] text-muted-foreground">{d.about.specSection}</div>
           <h2 className="mt-3 font-display font-semibold text-2xl sm:text-3xl text-foreground">{d.about.specH2}</h2>
           <div className="mt-5 grid gap-4">
             {d.about.specialties.map((it) => (
@@ -36,13 +36,13 @@ export function AboutPage() {
         </section>
 
         <section className="mt-14">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.about.whySection}</div>
+          <div className="kicker text-[10px] text-muted-foreground">{d.about.whySection}</div>
           <h2 className="mt-3 font-display font-semibold text-2xl sm:text-3xl text-foreground">{d.about.whyH2}</h2>
           <p className="mt-4 text-muted-foreground leading-relaxed">{d.about.whyDesc}</p>
         </section>
 
         <section className="mt-14">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.about.diffSection}</div>
+          <div className="kicker text-[10px] text-muted-foreground">{d.about.diffSection}</div>
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
             {d.about.differentiators.map((it, i) => (
               <article key={i} className="rounded-2xl border border-border bg-card p-5">
@@ -55,7 +55,7 @@ export function AboutPage() {
         </section>
 
         <section className="mt-14">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.about.sectorsSection}</div>
+          <div className="kicker text-[10px] text-muted-foreground">{d.about.sectorsSection}</div>
           <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{d.about.sectorsDesc}</p>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {d.about.sectors.map((s) => (
@@ -84,7 +84,7 @@ export function AboutPage() {
         </section>
 
         <section className="mt-14" id="founder">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.about.founderSection}</div>
+          <div className="kicker text-[10px] text-muted-foreground">{d.about.founderSection}</div>
           <h2 className="mt-3 font-display font-semibold text-2xl sm:text-3xl text-foreground">
             {locale === "ar" ? FOUNDER_NAME_AR : FOUNDER_NAME}
           </h2>
@@ -101,7 +101,7 @@ export function AboutPage() {
 
         <InsetPanel className="mt-16" radius="rounded-3xl" contentClassName="p-8 sm:p-12">
           <section>
-            <div className="font-mono text-xs text-panel-foreground/60 uppercase tracking-widest">{d.about.nextSection}</div>
+            <div className="kicker text-xs text-panel-foreground/60">{d.about.nextSection}</div>
             <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl leading-tight">{d.about.nextH2}</h2>
             <p className="mt-4 text-panel-foreground/70 leading-relaxed">{d.about.nextDesc}</p>
             <a href={whatsappLink(d.contact.waBook)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">

@@ -19,7 +19,7 @@ export function ServicesIndexPage() {
       <Navbar />
       <main className="mx-auto max-w-6xl px-5 sm:px-8 py-20 sm:py-28">
         <div className="max-w-2xl">
-          <div className="font-mono text-xs text-muted-foreground uppercase tracking-widest">{d.servicesIndex.section}</div>
+          <div className="kicker text-xs text-muted-foreground">{d.servicesIndex.section}</div>
           <h1 className="mt-3 text-4xl sm:text-5xl font-bold text-foreground">{d.servicesIndex.h1}</h1>
           <p className="mt-4 text-muted-foreground">{d.servicesIndex.desc}</p>
         </div>

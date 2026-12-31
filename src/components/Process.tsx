@@ -8,7 +8,7 @@ export function Process() {
     <section id="process" className="px-3 sm:px-6 py-6 sm:py-10">
       <InsetPanel className="mx-auto max-w-6xl" contentClassName="px-6 sm:px-12 py-16 sm:py-20">
         <div className="max-w-2xl">
-          <div className="font-mono text-xs text-panel-foreground/60 uppercase tracking-widest">
+          <div className="kicker text-xs text-panel-foreground/60">
             {d.process.section}
           </div>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-panel-foreground">

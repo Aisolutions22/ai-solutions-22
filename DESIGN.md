@@ -110,10 +110,10 @@ the joining of letters). Digits stay Western, as on the rest of the site.
 Industry pages: h1 32px phone / 44px from 640px, line height 1.25 / 1.2,
 balanced lines.
 
-Known gap, to fix in package 5: section labels («/ القطاعات» and the like)
-still use the mono label style on Arabic pages, new sections included so
-every page matches until then. Package 5 moves every Arabic label to the
-Arabic font with no letter spacing, in one change.
+Small labels (section labels, sectors on cards, badges) use the `kicker` class
+in `src/styles.css`: the mono label style on English pages; on Arabic pages
+the Arabic font, 13px, 600, no letter spacing. Labels that are always Latin
+(service tags such as "n8n", tool names) keep the mono font in both languages.
 
 ## 6. Layout and spacing
 

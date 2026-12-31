@@ -47,7 +47,7 @@ export function ServicePage({ slug }: { slug: string }) {
         {slug === "web-development" && <LovableStrip />}
 
         <section className="mt-14">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.servicePage.audienceSection}</div>
+          <div className="kicker text-[10px] text-muted-foreground">{d.servicePage.audienceSection}</div>
           <ul className="mt-4 space-y-3">
             {service.audience.map((a) => (
               <li key={a} className="flex items-start gap-3 rounded-xl bg-foreground/[0.03] p-4">
@@ -59,7 +59,7 @@ export function ServicePage({ slug }: { slug: string }) {
         </section>
 
         <section className="mt-14">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.servicePage.processSection}</div>
+          <div className="kicker text-[10px] text-muted-foreground">{d.servicePage.processSection}</div>
           <ol className="mt-4 grid gap-4 sm:grid-cols-2">
             {service.process.map((p, i) => (
               <li key={p.title} className="rounded-2xl border border-border bg-card p-5">
@@ -72,7 +72,7 @@ export function ServicePage({ slug }: { slug: string }) {
         </section>
 
         <section className="mt-14">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.servicePage.faqSection}</div>
+          <div className="kicker text-[10px] text-muted-foreground">{d.servicePage.faqSection}</div>
           {/* Native <details> keeps every answer in the server HTML, so search
               engines and AI tools read the answers, not only the questions
               (step 8.2). The Radix accordion only rendered an answer after a click. */}
@@ -104,11 +104,11 @@ export function ServicePage({ slug }: { slug: string }) {
 
         {related.length > 0 && (
           <section className="mt-16">
-            <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{d.servicePage.relatedSection}</div>
+            <div className="kicker text-[10px] text-muted-foreground">{d.servicePage.relatedSection}</div>
             <div className="mt-4 grid gap-4 sm:grid-cols-2">
               {related.map((c) => (
                 <a key={c.id} href={localizeHref(`/case-studies/${c.id}`, locale)} className="rounded-2xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:border-accent">
-                  <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{c.sector}</div>
+                  <div className="kicker text-[10px] text-muted-foreground">{c.sector}</div>
                   <div className="mt-2 font-semibold text-foreground leading-snug">{c.title}</div>
                 </a>
               ))}

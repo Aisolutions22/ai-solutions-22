@@ -252,3 +252,25 @@ html[lang="en"] {
   --font-display: "Inter", system-ui, sans-serif;
   --font-sans: "Inter", system-ui, sans-serif;
 }
+
+/* Small labels above headings and on cards (DESIGN.md, section 5). English:
+   the mono label. Arabic: the site's Arabic font at 13px with no letter
+   spacing, because the mono font has no Arabic letters and spacing breaks
+   the joining between them. */
+.kicker {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+html[lang="ar"] .kicker {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}
+html[lang="ar"] :is(h1, h2, h3, h4) {
+  letter-spacing: 0;
+}
