@@ -6,6 +6,7 @@ export const dict = {
     about: "من نحن",
     contact: "تواصل معنا",
     cta: "اطلب ديمو مجاني",
+    skip: "انتقل إلى المحتوى",
     menu: "القائمة",
     themeToLight: "التبديل إلى الوضع الفاتح",
     themeToDark: "التبديل إلى الوضع الداكن",

@@ -57,7 +57,7 @@ export function IndustryPage({ slug }: { slug: string }) {
     <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
-      <main>
+      <main id="main" tabIndex={-1} className="outline-none">
         <section className="relative">
           <div className="mx-auto max-w-6xl px-5 sm:px-8 pt-10 sm:pt-14 lg:pt-16 pb-12 sm:pb-16">
             <nav aria-label={L.breadcrumb} className="text-sm text-muted-foreground">
@@ -275,7 +275,7 @@ export function IndustryNotFoundPage() {
   return (
     <div className="min-h-screen overflow-x-clip text-foreground">
       <Navbar />
-      <main className="mx-auto max-w-2xl px-5 py-24 text-center">
+      <main id="main" tabIndex={-1} className="outline-none mx-auto max-w-2xl px-5 py-24 text-center">
         <h1 className="text-3xl font-bold">{d.industryPage.notFoundH1}</h1>
         <p className="mt-3 text-muted-foreground">{d.industryPage.notFoundDesc}</p>
         <a

@@ -15,7 +15,7 @@ export function AboutPage() {
     <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
-      <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
+      <main id="main" tabIndex={-1} className="outline-none mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
         <div className="kicker text-xs text-muted-foreground">{d.about.section}</div>
         <h1 className="mt-3 font-display font-bold text-3xl sm:text-5xl text-foreground leading-tight">{d.about.h1}</h1>
         <p className="mt-5 text-lg text-muted-foreground leading-relaxed">{d.about.intro}</p>

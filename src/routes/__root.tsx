@@ -31,7 +31,7 @@ function NotFoundComponent() {
     <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
-      <main className="mx-auto max-w-md px-5 py-24 text-center">
+      <main id="main" tabIndex={-1} className="outline-none mx-auto max-w-md px-5 py-24 text-center">
         <p className="font-mono text-7xl font-bold text-foreground">404</p>
         <h1 className="mt-4 text-xl font-semibold text-foreground">{d.notFound.h1}</h1>
         <p className="mt-2 text-sm text-muted-foreground">{d.notFound.desc}</p>

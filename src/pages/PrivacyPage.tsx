@@ -11,7 +11,7 @@ export function PrivacyPage() {
     <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
-      <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
+      <main id="main" tabIndex={-1} className="outline-none mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
         <h1 className="font-display font-bold text-3xl sm:text-4xl text-foreground">{d.privacy.h1}</h1>
         <p className="mt-3 text-sm text-muted-foreground">{d.privacy.updated}</p>
         {d.privacy.sections.map((s) => (

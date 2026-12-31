@@ -14,7 +14,7 @@ export function CaseStudiesIndexPage() {
     <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
-      <main className="mx-auto max-w-6xl px-5 sm:px-8 py-20 sm:py-28">
+      <main id="main" tabIndex={-1} className="outline-none mx-auto max-w-6xl px-5 sm:px-8 py-20 sm:py-28">
         <div className="max-w-2xl">
           <div className="kicker text-xs text-muted-foreground">{d.cases.section}</div>
           <h1 className="mt-3 text-4xl sm:text-5xl font-bold text-foreground">{d.casesIndex.h1}</h1>

@@ -17,7 +17,7 @@ export function HomePage() {
     <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
-      <main>
+      <main id="main" tabIndex={-1} className="outline-none">
         <Hero />
         {/* Not inside Reveal: it sits on the first screen, so it shows at once. */}
         <ClientStrip />

@@ -54,6 +54,13 @@ export function Navbar() {
 
   return (
     <header className={`sticky top-0 z-50 border-b transition-[background-color,border-color] duration-300 ${scrolled || open ? "bg-background/75 backdrop-blur-md border-border/70" : "bg-transparent border-transparent"}`}>
+      {/* First stop for keyboard users; hidden until it gets focus. */}
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-3 focus:z-10 focus:rounded-full focus:bg-foreground focus:px-5 focus:py-2 focus:text-sm focus:font-semibold focus:text-background"
+      >
+        {d.nav.skip}
+      </a>
       <div className="mx-auto max-w-6xl px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
         <div className="flex min-w-0 items-center gap-3 min-[1152px]:gap-2.5">
           {/* The badge sits where the row has room: beside the logo on tablets (menu collapsed) and

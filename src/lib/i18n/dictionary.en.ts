@@ -8,6 +8,7 @@ export const dict: Dict = {
     about: "About",
     contact: "Contact",
     cta: "Get a free demo",
+    skip: "Skip to content",
     menu: "Menu",
     themeToLight: "Switch to light mode",
     themeToDark: "Switch to dark mode",

@@ -19,7 +19,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
     <div className="min-h-screen overflow-x-clip text-foreground">
       <AmbientBackground />
       <Navbar />
-      <main className="mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
+      <main id="main" tabIndex={-1} className="outline-none mx-auto max-w-3xl px-5 sm:px-8 py-16 sm:py-24">
         <a href={localizeHref("/case-studies", locale)} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-accent-ink transition">
           <DirArrow to="back" size={14} />
           {d.caseStudyPage.back}
@@ -145,7 +145,7 @@ export function CaseStudyNotFoundPage() {
   return (
     <div className="min-h-screen overflow-x-clip text-foreground">
       <Navbar />
-      <main className="mx-auto max-w-2xl px-5 py-24 text-center">
+      <main id="main" tabIndex={-1} className="outline-none mx-auto max-w-2xl px-5 py-24 text-center">
         <h1 className="text-3xl font-bold">{d.caseStudyPage.notFoundH1}</h1>
         <p className="mt-3 text-muted-foreground">{d.caseStudyPage.notFoundDesc}</p>
         <a href={localizeHref("/case-studies", locale)} className="mt-6 inline-flex items-center gap-2 h-11 px-6 rounded-full bg-accent text-accent-foreground font-semibold">
