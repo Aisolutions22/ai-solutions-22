@@ -103,8 +103,8 @@ export const dict = {
     cardDesc:
       "نصف ساعة نناقش خلالها عملياتك الحالية، ونحدد معاً أعلى فرص الأتمتة أثراً على أعمالك — دون أي التزام.",
     cardCta: "احجز استشارتك المجانية",
-    cardFoot1: "2h response",
-    cardFoot2: "Made with n8n + AI",
+    cardFoot1: "الرد خلال ساعتين",
+    cardFoot2: "مبني بـ n8n والذكاء الاصطناعي",
     rights: "جميع الحقوق محفوظة",
     mailSubject: "طلب استشارة مجانية",
     waBook: "مرحباً، أرغب في حجز استشارة مجانية مع AI Solutions Egypt.",
