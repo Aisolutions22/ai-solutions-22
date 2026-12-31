@@ -22,7 +22,7 @@ export const Route = createFileRoute("/en/case-studies/$slug")({
     const url = SITE_ORIGIN + "/en" + arPath;
     return {
       meta: [
-        { title: `${study.title} — Case study | AI Solutions Egypt` },
+        { title: `${study.seoTitle ?? study.title} | AI Solutions Egypt` },
         { name: "description", content: study.summary },
         { property: "og:title", content: study.title },
         { property: "og:description", content: study.summary },

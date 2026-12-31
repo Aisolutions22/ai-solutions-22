@@ -28,6 +28,8 @@ export type CaseStudy = {
   id: string;
   sector: string;
   title: string;
+  // Shorter title for search results, when the page title is too long there.
+  seoTitle?: string;
   summary: string;
   stack: string[];
   impact: string;
@@ -44,6 +46,7 @@ type CaseStudyRaw = {
   id: string;
   sector: LS;
   title: LS;
+  seoTitle?: Partial<LS>;
   summary: LS;
   stack: string[];
   impact: LS;
@@ -100,6 +103,10 @@ const casesRaw: CaseStudyRaw[] = [
     title: {
       ar: "وكيل مبيعات ذكاء اصطناعي — إنستجرام وماسنجر",
       en: "AI sales agent — Instagram & Messenger",
+    },
+    seoTitle: {
+      ar: "وكيل مبيعات AI لإنستجرام وماسنجر",
+      en: "AI sales agent: Instagram & Messenger",
     },
     summary: {
       ar: "رد فوري وذكي على كل استفسار عميل، بالنص والصوت والصورة، على مدار الساعة.",
@@ -174,6 +181,7 @@ const casesRaw: CaseStudyRaw[] = [
       ar: "نظام طلبات وحسابات لمطعم Crunchy",
       en: "Ordering & accounts system for Crunchy restaurant",
     },
+    seoTitle: { en: "Restaurant Ordering System: Crunchy" },
     summary: {
       ar: "منيو وطلبات أونلاين، وحسابات العملاء والمصروفات والتقارير في نظام واحد يعمل الآن مع العملاء.",
       en: "Online menu and ordering, plus customer accounts, expenses and reports, in one live system.",
@@ -403,6 +411,7 @@ export function getCases(locale: Locale): CaseStudy[] {
     id: c.id,
     sector: c.sector[locale],
     title: c.title[locale],
+    seoTitle: c.seoTitle?.[locale],
     summary: c.summary[locale],
     stack: c.stack,
     impact: c.impact[locale],
@@ -470,7 +479,10 @@ const servicesRaw: ServiceRaw[] = [
     // The Arabic page targets «شركة أتمتة n8n في مصر» (P55). The personal site
     // links here with that text (P59), so the URL of this page must not change.
     heroTag: { ar: "شركة أتمتة n8n في مصر والخليج" },
-    seoTitle: { ar: "شركة أتمتة n8n في مصر والخليج | AI Solutions Egypt" },
+    seoTitle: {
+      ar: "شركة أتمتة n8n في مصر والخليج | AI Solutions Egypt",
+      en: "n8n Automation Company in Egypt | AI Solutions Egypt",
+    },
     seoDescription: {
       ar: "شركة أتمتة n8n في مصر والخليج: نربط أنظمتك (CRM، واتساب، المخزون، الفواتير) في workflow واحد ذكي يعمل تلقائياً على مدار الساعة، دون الحاجة إلى فريق تقني داخلي.",
     },
@@ -512,6 +524,10 @@ const servicesRaw: ServiceRaw[] = [
     tag: "AI Agent",
     icon: "Bot",
     title: { ar: "وكلاء ذكاء اصطناعي", en: "AI agents" },
+    seoTitle: {
+      ar: "وكلاء ذكاء اصطناعي للشركات | AI Solutions Egypt",
+      en: "AI Agents for Business in Egypt | AI Solutions Egypt",
+    },
     heroTitle: { ar: "رد فوري على عملائك على مدار الساعة", en: "Instant replies to your customers, even while you sleep" },
     heroDesc: {
       ar: "وكيل ذكاء اصطناعي يرد على الاستفسارات، ويؤهّل العملاء المحتملين، ويتابع المبيعات بصوت شركتك وأسلوبها، على مدار الساعة.",
@@ -547,6 +563,10 @@ const servicesRaw: ServiceRaw[] = [
     tag: "Dashboards",
     icon: "LayoutDashboard",
     title: { ar: "Dashboards مخصصة", en: "Custom dashboards" },
+    seoTitle: {
+      ar: "لوحات متابعة Dashboards للإدارة | AI Solutions Egypt",
+      en: "Custom Business Dashboards | AI Solutions Egypt",
+    },
     heroTitle: { ar: "أرقامك كلها في مكان واحد، لحظياً", en: "All your numbers in one place, in real time" },
     heroDesc: {
       ar: "لوحة تحكم تجمع بيانات مبيعاتك وتشغيلك من مصادر متفرقة في مكان واحد واضح — بدون تصدير Excel يدوي كل يوم.",

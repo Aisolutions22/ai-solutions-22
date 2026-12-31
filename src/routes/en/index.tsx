@@ -6,7 +6,7 @@ import { lovableItemList } from "@/lib/lovable";
 export const Route = createFileRoute("/en/")({
   head: () => ({
     meta: [
-      { title: "AI Solutions Egypt — Business automation & AI agents built on n8n" },
+      { title: "AI Automation Company in Egypt & GCC | AI Solutions Egypt" },
       { name: "description", content: "AI Solutions Egypt builds custom business automation and AI agents on n8n, with dashboards and web apps to turn manual operations into a system that runs itself." },
       { property: "og:title", content: "AI Solutions Egypt — Business automation & AI agents built on n8n" },
       { property: "og:description", content: "Custom AI automation, agents and dashboards, built on n8n — no in-house tech team required." },

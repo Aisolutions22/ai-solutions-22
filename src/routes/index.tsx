@@ -10,7 +10,7 @@ export const Route = createFileRoute("/")({
       ...hreflangLinks("/"),
     ],
     meta: [
-      { title: "AI Solutions Egypt — أتمتة أعمال ووكلاء ذكاء اصطناعي مبنية على n8n" },
+      { title: "أتمتة أعمال ووكلاء AI في مصر والخليج | AI Solutions Egypt" },
       {
         name: "description",
         content:
