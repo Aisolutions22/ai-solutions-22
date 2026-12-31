@@ -18,10 +18,12 @@ import { Route as CaseStudiesSlugRouteImport } from './routes/case-studies/$slug
 import { Route as EnIndexRouteImport } from './routes/en/index'
 import { Route as EnAboutRouteImport } from './routes/en/about'
 import { Route as EnPrivacyRouteImport } from './routes/en/privacy'
+import { Route as IndustriesSlugRouteImport } from './routes/industries/$slug'
 import { Route as ServicesIndexRouteImport } from './routes/services/index'
 import { Route as ServicesSlugRouteImport } from './routes/services/$slug'
 import { Route as EnCaseStudiesIndexRouteImport } from './routes/en/case-studies/index'
 import { Route as EnCaseStudiesSlugRouteImport } from './routes/en/case-studies/$slug'
+import { Route as EnIndustriesSlugRouteImport } from './routes/en/industries/$slug'
 import { Route as EnServicesIndexRouteImport } from './routes/en/services/index'
 import { Route as EnServicesSlugRouteImport } from './routes/en/services/$slug'
 
@@ -70,6 +72,11 @@ const EnPrivacyRoute = EnPrivacyRouteImport.update({
   path: '/en/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const IndustriesSlugRoute = IndustriesSlugRouteImport.update({
+  id: '/industries/$slug',
+  path: '/industries/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesIndexRoute = ServicesIndexRouteImport.update({
   id: '/services/',
   path: '/services/',
@@ -88,6 +95,11 @@ const EnCaseStudiesIndexRoute = EnCaseStudiesIndexRouteImport.update({
 const EnCaseStudiesSlugRoute = EnCaseStudiesSlugRouteImport.update({
   id: '/en/case-studies/$slug',
   path: '/en/case-studies/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnIndustriesSlugRoute = EnIndustriesSlugRouteImport.update({
+  id: '/en/industries/$slug',
+  path: '/en/industries/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnServicesIndexRoute = EnServicesIndexRouteImport.update({
@@ -109,11 +121,13 @@ export interface FileRoutesByFullPath {
   '/case-studies/$slug': typeof CaseStudiesSlugRoute
   '/en/about': typeof EnAboutRoute
   '/en/privacy': typeof EnPrivacyRoute
+  '/industries/$slug': typeof IndustriesSlugRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/case-studies/': typeof CaseStudiesIndexRoute
   '/en/': typeof EnIndexRoute
   '/services/': typeof ServicesIndexRoute
   '/en/case-studies/$slug': typeof EnCaseStudiesSlugRoute
+  '/en/industries/$slug': typeof EnIndustriesSlugRoute
   '/en/services/$slug': typeof EnServicesSlugRoute
   '/en/case-studies/': typeof EnCaseStudiesIndexRoute
   '/en/services/': typeof EnServicesIndexRoute
@@ -126,11 +140,13 @@ export interface FileRoutesByTo {
   '/case-studies/$slug': typeof CaseStudiesSlugRoute
   '/en/about': typeof EnAboutRoute
   '/en/privacy': typeof EnPrivacyRoute
+  '/industries/$slug': typeof IndustriesSlugRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/case-studies': typeof CaseStudiesIndexRoute
   '/en': typeof EnIndexRoute
   '/services': typeof ServicesIndexRoute
   '/en/case-studies/$slug': typeof EnCaseStudiesSlugRoute
+  '/en/industries/$slug': typeof EnIndustriesSlugRoute
   '/en/services/$slug': typeof EnServicesSlugRoute
   '/en/case-studies': typeof EnCaseStudiesIndexRoute
   '/en/services': typeof EnServicesIndexRoute
@@ -144,11 +160,13 @@ export interface FileRoutesById {
   '/case-studies/$slug': typeof CaseStudiesSlugRoute
   '/en/about': typeof EnAboutRoute
   '/en/privacy': typeof EnPrivacyRoute
+  '/industries/$slug': typeof IndustriesSlugRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/case-studies/': typeof CaseStudiesIndexRoute
   '/en/': typeof EnIndexRoute
   '/services/': typeof ServicesIndexRoute
   '/en/case-studies/$slug': typeof EnCaseStudiesSlugRoute
+  '/en/industries/$slug': typeof EnIndustriesSlugRoute
   '/en/services/$slug': typeof EnServicesSlugRoute
   '/en/case-studies/': typeof EnCaseStudiesIndexRoute
   '/en/services/': typeof EnServicesIndexRoute
@@ -163,11 +181,13 @@ export interface FileRouteTypes {
     | '/case-studies/$slug'
     | '/en/about'
     | '/en/privacy'
+    | '/industries/$slug'
     | '/services/$slug'
     | '/case-studies/'
     | '/en/'
     | '/services/'
     | '/en/case-studies/$slug'
+    | '/en/industries/$slug'
     | '/en/services/$slug'
     | '/en/case-studies/'
     | '/en/services/'
@@ -180,11 +200,13 @@ export interface FileRouteTypes {
     | '/case-studies/$slug'
     | '/en/about'
     | '/en/privacy'
+    | '/industries/$slug'
     | '/services/$slug'
     | '/case-studies'
     | '/en'
     | '/services'
     | '/en/case-studies/$slug'
+    | '/en/industries/$slug'
     | '/en/services/$slug'
     | '/en/case-studies'
     | '/en/services'
@@ -197,11 +219,13 @@ export interface FileRouteTypes {
     | '/case-studies/$slug'
     | '/en/about'
     | '/en/privacy'
+    | '/industries/$slug'
     | '/services/$slug'
     | '/case-studies/'
     | '/en/'
     | '/services/'
     | '/en/case-studies/$slug'
+    | '/en/industries/$slug'
     | '/en/services/$slug'
     | '/en/case-studies/'
     | '/en/services/'
@@ -215,11 +239,13 @@ export interface RootRouteChildren {
   CaseStudiesSlugRoute: typeof CaseStudiesSlugRoute
   EnAboutRoute: typeof EnAboutRoute
   EnPrivacyRoute: typeof EnPrivacyRoute
+  IndustriesSlugRoute: typeof IndustriesSlugRoute
   ServicesSlugRoute: typeof ServicesSlugRoute
   CaseStudiesIndexRoute: typeof CaseStudiesIndexRoute
   EnIndexRoute: typeof EnIndexRoute
   ServicesIndexRoute: typeof ServicesIndexRoute
   EnCaseStudiesSlugRoute: typeof EnCaseStudiesSlugRoute
+  EnIndustriesSlugRoute: typeof EnIndustriesSlugRoute
   EnServicesSlugRoute: typeof EnServicesSlugRoute
   EnCaseStudiesIndexRoute: typeof EnCaseStudiesIndexRoute
   EnServicesIndexRoute: typeof EnServicesIndexRoute
@@ -290,6 +316,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnPrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/industries/$slug': {
+      id: '/industries/$slug'
+      path: '/industries/$slug'
+      fullPath: '/industries/$slug'
+      preLoaderRoute: typeof IndustriesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/': {
       id: '/services/'
       path: '/services'
@@ -318,6 +351,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnCaseStudiesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/en/industries/$slug': {
+      id: '/en/industries/$slug'
+      path: '/en/industries/$slug'
+      fullPath: '/en/industries/$slug'
+      preLoaderRoute: typeof EnIndustriesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/services/': {
       id: '/en/services/'
       path: '/en/services'
@@ -343,11 +383,13 @@ const rootRouteChildren: RootRouteChildren = {
   CaseStudiesSlugRoute: CaseStudiesSlugRoute,
   EnAboutRoute: EnAboutRoute,
   EnPrivacyRoute: EnPrivacyRoute,
+  IndustriesSlugRoute: IndustriesSlugRoute,
   ServicesSlugRoute: ServicesSlugRoute,
   CaseStudiesIndexRoute: CaseStudiesIndexRoute,
   EnIndexRoute: EnIndexRoute,
   ServicesIndexRoute: ServicesIndexRoute,
   EnCaseStudiesSlugRoute: EnCaseStudiesSlugRoute,
+  EnIndustriesSlugRoute: EnIndustriesSlugRoute,
   EnServicesSlugRoute: EnServicesSlugRoute,
   EnCaseStudiesIndexRoute: EnCaseStudiesIndexRoute,
   EnServicesIndexRoute: EnServicesIndexRoute,
