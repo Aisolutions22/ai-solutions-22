@@ -115,6 +115,7 @@ export const dict: Dict = {
     toolsSection: "/ Tools",
     impact: "Impact: ",
     other: "/ Other projects",
+    ctaH2: "Want a similar system for your company?",
     featuredBadge: "Featured",
     demoBadge: "Demo project",
     notFoundH1: "Case study not found",

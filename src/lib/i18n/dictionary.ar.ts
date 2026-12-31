@@ -113,6 +113,7 @@ export const dict = {
     toolsSection: "/ الأدوات المستخدمة",
     impact: "الأثر: ",
     other: "/ مشاريع أخرى",
+    ctaH2: "هل تريد نظاماً مشابهاً لشركتك؟",
     featuredBadge: "مميز",
     demoBadge: "مشروع تجريبي",
     notFoundH1: "دراسة الحالة غير موجودة",
