@@ -43,6 +43,9 @@ export const dict = {
       { label: "وقت الاستجابة" },
     ],
   },
+  clients: {
+    label: "شركات عملنا معها",
+  },
   services: {
     section: "/ الخدمات",
     h2: "أربع قدرات، منظومة واحدة متكاملة",

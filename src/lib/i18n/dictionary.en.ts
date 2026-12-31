@@ -45,6 +45,9 @@ export const dict: Dict = {
       { label: "Response time" },
     ],
   },
+  clients: {
+    label: "Companies we've worked with",
+  },
   services: {
     section: "/ Services",
     h2: "Four capabilities, one integrated system",

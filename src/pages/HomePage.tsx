@@ -1,6 +1,7 @@
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
+import { ClientStrip } from "@/components/ClientStrip";
 import { Proof } from "@/components/Proof";
 import { Services } from "@/components/Services";
 import { Process } from "@/components/Process";
@@ -17,6 +18,8 @@ export function HomePage() {
       <Navbar />
       <main>
         <Hero />
+        {/* Not inside Reveal: it sits on the first screen, so it shows at once. */}
+        <ClientStrip />
         <Reveal><Proof /></Reveal>
         <Reveal><Services /></Reveal>
         <Reveal><Process /></Reveal>
