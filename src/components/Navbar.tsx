@@ -95,7 +95,9 @@ export function Navbar() {
           <a
             href={other}
             hrefLang={locale === "ar" ? "en" : "ar"}
-            className="h-10 min-w-10 px-2 inline-flex items-center justify-center rounded-full font-mono text-xs text-muted-foreground hover:bg-foreground/5 hover:text-foreground transition-colors"
+            // foreground at 80%, not muted: this 12px label sits on the orange light at the
+            // top of the page and needs 4.5:1 (muted gave 3.4 light / 3.2 dark in axe).
+            className="h-10 min-w-10 px-2 inline-flex items-center justify-center rounded-full font-mono text-xs text-foreground/80 hover:bg-foreground/5 hover:text-foreground transition-colors"
             aria-label={otherLabel}
           >
             {otherLabel}
