@@ -1,6 +1,8 @@
 # DESIGN.md: AI Solutions Egypt (aisolutions-egypt.com)
 
 Approved direction, 25 December 2026 (Mohamed Ali Hafez, step 16 in file 02).
+First screen updated 31 December 2026 (package 1, approved by Mohamed): sectors,
+free-demo offer, example workflow card and client names (section 8, Hero).
 Source: the share images in `public/og/` and the home-page preview made on a
 local copy of this code (light and dark, desktop and phone). Applies to every
 page, Arabic (RTL, the main language) and English.
@@ -36,7 +38,7 @@ CSS variables in `src/styles.css`, used through Tailwind names
 | `--accent-foreground` | `#14181c` | `#14181c` | Text on the accent |
 | `--accent-ink` (to add) | `#b8430a` | same as `--accent` | Small orange text and links |
 | `--brand-blue` | `#1f86ff` | `#3a94ff` | Secondary light only, never text or buttons |
-| `--manual` | `#8a7d6c` | `#6b6863` | The "manual" side of the hero signature |
+| `--manual` | `#8a7d6c` | `#6b6863` | The grey ("manual") side of the section divider (`SignatureDivider`) |
 | `--grid-dot` / `--grid-opacity` | `#6f5e48` / `.13` | `#ffffff` / `.07` | Ambient dots |
 | `--glow-accent-opacity` | `.26` | `.22` | Orange light |
 | `--glow-blue-opacity` | `.15` | `.12` | Blue light |
@@ -95,7 +97,9 @@ gradient text.
 | English | Inter 400 to 800 | Line height 1.6 |
 | Numbers and Latin labels | IBM Plex Mono 400 to 600 | Never for Arabic text |
 
-Scale: h1 36px phone / 60px desktop, line height 1.15 / 1.08; h2 30 / 36;
+Scale: h1 36px phone / 48px from 640px (the home hero shares its row with the
+workflow card), line height 1.2 / 1.15, in balanced lines (`text-balance`: no
+word left alone on the last line); h2 30 / 36;
 h3 18 / 20; body 16 to 18; small 14; Latin label 10 to 11px mono, uppercase,
 wide tracking. Arabic text never gets uppercase or letter spacing (it breaks
 the joining of letters). Digits stay Western, as on the rest of the site.
@@ -115,7 +119,30 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
 
 - **Header:** sticky. Clear, with no border, at the top of the page; after
   8px of scroll, background at 75% with a 12px blur and a hairline border.
-  Frosted while the phone menu is open.
+  Frosted while the phone menu is open. The language link (EN / AR) uses
+  foreground at 80%, not muted: it sits on the orange light and needs 4.5:1.
+  The header button says «اطلب ديمو مجاني» / "Get a free demo" (P10) and
+  opens WhatsApp with the demo message (`contact.waDemo`).
+- **Hero (home, package 1):**
+  - Layout: two columns from 1024px, text on the reading side and the
+    example workflow card on the other; one column below 1024px, text first.
+  - Above the headline, the three sectors as small pills (P09, P36):
+    `bg-card/60`, border, muted text.
+  - Headline unchanged in wording (it matches the share images), 48px from
+    640px, balanced lines. Subtitle names what we connect and where we work.
+  - Buttons: the free demo (primary) and «شاهد أعمالنا». Under them, the
+    demo terms from P10 in small muted text (`text-pretty`).
+  - Phones: the Lovable Expert badge under the demo terms (see badge rule).
+  - Example workflow card (`HeroWorkflow`): an inset panel with five steps
+    from a new request to the management dashboard. It is an illustration and
+    its caption says so: no client name, system or figure, and not the
+    personal site's WhatsApp-pharmacy scene (P59). Small texts on the panel
+    are at least 75% of the panel foreground (worst case measured over the
+    panel's light: 5.0:1 dark, 5.8:1 light).
+- **Client names (home):** directly under the hero, between hairlines:
+  «شركات عملنا معها» / "Companies we've worked with", then the names as text
+  (Inter semibold 18 / 20px, foreground at 65%). Only clients who agreed to
+  be named (P46, P47); no logos until logos are decided in file 02.
 - **Primary button:** accent background, charcoal text, pill, 48px high,
   semibold. Hover 90% opacity. Focus: visible 2px accent ring with offset.
   Disabled: 50% opacity, no pointer.
@@ -125,8 +152,8 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
   semibold. Arrows point in the reading direction: left in Arabic, right in
   English (English pages still use the left arrow: to fix).
 - **Card:** `--card`, 1px `--border`, 16px radius, lifts 4px on hover.
-- **Numbers row:** under the hero, a hairline across the container, then the
-  mono numbers, as on the share image. Only the decided numbers: 32+ projects,
+- **Numbers row:** under the client names, a hairline across the container,
+  then the mono numbers, as on the share image. Only the decided numbers: 32+ projects,
   10+ industries, 7 countries (exactly seven, no plus, P69), 2h reply (P40, step 4).
 - **Footer:** clear background (the ambient layer shows), top hairline.
 - **Lovable Expert badge (P62, P70):** the official short files only, light file on light and
@@ -152,8 +179,10 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
 
 Sections fade in and rise 20px (550ms) on scroll, once their top is 15% above the bottom of
 the screen, whatever their height (a share-of-block rule never fires for a block taller than
-the screen ÷ 0.15). The ambient layer drifts slowly. Everything stops under
-`prefers-reduced-motion`, so tests also run with motion on.
+the screen ÷ 0.15). The ambient layer drifts slowly. The hero's workflow card
+lights its steps one after another (7.5s cycle, 0.8s apart) and the status dot
+pulses. Everything stops under `prefers-reduced-motion` (the card then shows
+every step done), so tests also run with motion on.
 
 ## 11. Do not
 
