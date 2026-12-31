@@ -42,7 +42,7 @@ export function AboutPage() {
         </section>
 
         <section className="mt-14">
-          <div className="kicker text-[10px] text-muted-foreground">{d.about.diffSection}</div>
+          <h2 className="kicker text-[10px] text-muted-foreground">{d.about.diffSection}</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
             {d.about.differentiators.map((it, i) => (
               <article key={i} className="rounded-2xl border border-border bg-card p-5">
@@ -55,7 +55,7 @@ export function AboutPage() {
         </section>
 
         <section className="mt-14">
-          <div className="kicker text-[10px] text-muted-foreground">{d.about.sectorsSection}</div>
+          <h2 className="kicker text-[10px] text-muted-foreground">{d.about.sectorsSection}</h2>
           <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{d.about.sectorsDesc}</p>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {d.about.sectors.map((s) => (

@@ -68,7 +68,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
         {/* Challenge */}
         {study.challenge && (
           <section className="mt-12">
-            <div className="kicker text-[10px] text-muted-foreground">{d.caseStudyPage.challengeSection}</div>
+            <h2 className="kicker text-[10px] text-muted-foreground">{d.caseStudyPage.challengeSection}</h2>
             <p className="mt-3 text-foreground leading-relaxed">{study.challenge}</p>
           </section>
         )}
@@ -76,7 +76,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
         {/* Solution */}
         {study.solutionSteps && study.solutionSteps.length > 0 && (
           <section className="mt-10">
-            <div className="kicker text-[10px] text-muted-foreground">{d.caseStudyPage.solutionSection}</div>
+            <h2 className="kicker text-[10px] text-muted-foreground">{d.caseStudyPage.solutionSection}</h2>
             <ol className="mt-4 space-y-3">
               {study.solutionSteps.map((step, i) => (
                 <li key={i} className="flex items-start gap-3 rounded-xl border border-border bg-card p-4">
@@ -109,7 +109,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
 
         {related.length > 0 && (
           <section className="mt-16">
-            <div className="kicker text-[10px] text-muted-foreground">{d.caseStudyPage.other}</div>
+            <h2 className="kicker text-[10px] text-muted-foreground">{d.caseStudyPage.other}</h2>
             <div className="mt-4 grid gap-4 sm:grid-cols-2">
               {related.map((c) => (
                 <a key={c.id} href={localizeHref(`/case-studies/${c.id}`, locale)} className="rounded-2xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:border-accent">
