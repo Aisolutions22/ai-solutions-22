@@ -61,7 +61,7 @@ export function Contact() {
               </h3>
               <p className="mt-4 text-panel-foreground/70 leading-relaxed">{d.contact.cardDesc}</p>
               <a
-                href={whatsappLink(d.contact.waBook)}
+                href={whatsappLink(d.contact.waDemo)}
                 target="_blank" rel="noopener noreferrer"
                 className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition"
               >

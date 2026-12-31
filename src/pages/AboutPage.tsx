@@ -111,7 +111,7 @@ export function AboutPage() {
             <div className="kicker text-xs text-panel-foreground/60">{d.about.nextSection}</div>
             <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl leading-tight">{d.about.nextH2}</h2>
             <p className="mt-4 text-panel-foreground/70 leading-relaxed">{d.about.nextDesc}</p>
-            <a href={whatsappLink(d.contact.waBook)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
+            <a href={whatsappLink(d.contact.waDemo)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
               {d.about.nextCta}
               <DirArrow size={18} />
             </a>

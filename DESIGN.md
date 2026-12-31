@@ -187,6 +187,9 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
   9. Closing call to action: an inset panel, centred, one demo button.
   Facts on an industry page come from file 02 or from Mohamed in writing; no
   client figure or named client project that is not decided there.
+- **One offer (P10):** every call to action, on every page, is «اطلب ديمو مجاني» /
+  "Get a free demo" and opens the WhatsApp demo message (`contact.waDemo`).
+  Service pages and case studies end with it in a centred inset panel.
 - **Primary button:** accent background, charcoal text, pill, 48px high,
   semibold. Hover 90% opacity. Focus: visible 2px accent ring with offset.
   Disabled: 50% opacity, no pointer.
