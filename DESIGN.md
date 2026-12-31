@@ -3,6 +3,8 @@
 Approved direction, 25 December 2026 (Mohamed Ali Hafez, step 16 in file 02).
 First screen updated 31 December 2026 (package 1, approved by Mohamed): sectors,
 free-demo offer, example workflow card and client names (section 8, Hero).
+Sectors section on the home page and the industry page template added the same
+day (package 2, approved by Mohamed): section 8, Sectors and Industry page.
 Source: the share images in `public/og/` and the home-page preview made on a
 local copy of this code (light and dark, desktop and phone). Applies to every
 page, Arabic (RTL, the main language) and English.
@@ -85,8 +87,10 @@ gradient text.
   inline-start bottom (25%).
 - Outside: the same two lights behind the panel's corners at the ambient
   opacities, so the light spills onto the page.
-- Used for: Process, the contact card, the About next-step card and any future
-  highlight block.
+- Used for: Process, the contact card, the About next-step card, the example
+  workflow card, the healthcare card in the home sectors section, and on
+  industry pages the "why us" block and the closing call to action. Any future
+  highlight block uses it too.
 
 ## 5. Typography
 
@@ -103,6 +107,13 @@ word left alone on the last line); h2 30 / 36;
 h3 18 / 20; body 16 to 18; small 14; Latin label 10 to 11px mono, uppercase,
 wide tracking. Arabic text never gets uppercase or letter spacing (it breaks
 the joining of letters). Digits stay Western, as on the rest of the site.
+Industry pages: h1 32px phone / 44px from 640px, line height 1.25 / 1.2,
+balanced lines.
+
+Known gap, to fix in package 5: section labels («/ القطاعات» and the like)
+still use the mono label style on Arabic pages, new sections included so
+every page matches until then. Package 5 moves every Arabic label to the
+Arabic font with no letter spacing, in one change.
 
 ## 6. Layout and spacing
 
@@ -143,6 +154,38 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
   «شركات عملنا معها» / "Companies we've worked with", then the names as text
   (Inter semibold 18 / 20px, foreground at 65%). Only clients who agreed to
   be named (P46, P47); no logos until logos are decided in file 02.
+- **Sectors (home, package 2):** right after the numbers row, `id="sectors"`
+  (the industry pages' breadcrumb points here).
+  - Layout: from 1024px a two-column grid with two rows; healthcare, the lead
+    sector, is an inset panel across both rows, construction and training are
+    light cards beside it. One column below 1024px, healthcare first.
+  - Healthcare card: its four segments as pills (white at 7%, text at 85%),
+    four uses with small accent check marks, the founder line, "our work"
+    links, and the section's one primary button, to the pharmaceutical
+    distribution page.
+  - Side cards: the About page's approved texts, a work link only where a
+    real case exists (training: the Telegram study assistant), and the
+    free-demo link. Construction names no project (P31).
+- **Industry page (template, package 2):** `/industries/<slug>` and
+  `/en/industries/<slug>`, content in `src/lib/industries.ts`, one template
+  for every sector. Order, as a buyer decides:
+  1. Breadcrumb: home / sector (link to `/#sectors`) / page.
+  2. Hero: h1, description, the free-demo button (primary) and «شاهد ما نبنيه»
+     (secondary, to the solutions), the founder line; beside it the sector's
+     own example workflow card (`HeroWorkflow` with `flow`), labelled as an
+     example like the home card.
+  3. Where time is lost: 2×2 cards with muted icon tiles.
+  4. What we build: 2×2 cards, solid icon tiles in the foreground colour, a
+     mono number and a mono line of tools.
+  5. Why us: an inset panel, three columns.
+  6. How we start: three numbered steps (the free demo, P10; the usual
+     duration, P58).
+  7. Our work: link cards (an external project opens in a new tab).
+  8. Questions: native `<details>`, so every answer is in the server HTML;
+     the same texts feed the FAQPage data.
+  9. Closing call to action: an inset panel, centred, one demo button.
+  Facts on an industry page come from file 02 or from Mohamed in writing; no
+  client figure or named client project that is not decided there.
 - **Primary button:** accent background, charcoal text, pill, 48px high,
   semibold. Hover 90% opacity. Focus: visible 2px accent ring with offset.
   Disabled: 50% opacity, no pointer.
@@ -179,9 +222,9 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
 
 Sections fade in and rise 20px (550ms) on scroll, once their top is 15% above the bottom of
 the screen, whatever their height (a share-of-block rule never fires for a block taller than
-the screen ÷ 0.15). The ambient layer drifts slowly. The hero's workflow card
-lights its steps one after another (7.5s cycle, 0.8s apart) and the status dot
-pulses. Everything stops under `prefers-reduced-motion` (the card then shows
+the screen ÷ 0.15). The ambient layer drifts slowly. The workflow card (home
+hero and industry pages) lights its steps one after another (7.5s cycle, 0.8s
+apart) and the status dot pulses. Everything stops under `prefers-reduced-motion` (the card then shows
 every step done), so tests also run with motion on.
 
 ## 11. Do not
