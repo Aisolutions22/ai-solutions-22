@@ -503,7 +503,7 @@ const servicesRaw: ServiceRaw[] = [
     faq: [
       { q: { ar: "هل أحتاج إلى فريق تقني داخلي لاستخدام n8n بعد التسليم؟", en: "Do I need an in-house tech team to use n8n after handoff?" }, a: { ar: "لا، نسلّمك نظاماً جاهزاً بعد تدريب فريقك عليه، والدعم متاح لأي تعديل لاحق.", en: "No — we hand over a ready-to-use system with your team trained on it, and support is available for future changes." } },
       { q: { ar: "ماذا لو تغيّرت عمليتي بعد شهور؟", en: "What if my process changes months later?" }, a: { ar: "الـ workflows مبنية بمرونة تسمح بالتعديل دون إعادة البناء من الصفر.", en: "Workflows are built to be flexible — you can modify them without rebuilding from scratch." } },
-      { q: { ar: "هل بياناتي آمنة؟", en: "Is my data safe?" }, a: { ar: "الأتمتة بتشتغل على أنظمتك الحالية مباشرة، من غير تخزين بيانات حساسة في أماكن خارجية بدون إذنك.", en: "Automation runs directly on your existing systems, with no sensitive data stored in external locations without your consent." } },
+      { q: { ar: "هل بياناتي آمنة؟", en: "Is my data safe?" }, a: { ar: "تعمل الأتمتة على أنظمتك الحالية مباشرة، ولا تمر بياناتك إلا عبر الخدمات التي نتفق عليها معك مسبقاً، مثل نموذج الذكاء الاصطناعي المستخدم.", en: "Automation runs directly on your existing systems, and your data only passes through services we agree with you in advance, such as the AI model used." } },
     ],
     relatedTag: "n8n",
   },
@@ -538,7 +538,7 @@ const servicesRaw: ServiceRaw[] = [
     faq: [
       { q: { ar: "هل يحلّ الوكيل محل فريق خدمة العملاء بالكامل؟", en: "Will the agent fully replace my customer service team?" }, a: { ar: "لا، يتولى الاستفسارات المتكررة والتأهيل الأولي، ويحوّل الحالات المعقدة إلى فريقك.", en: "No — it handles repetitive inquiries and initial qualification, and hands off complex cases to your team." } },
       { q: { ar: "كيف يميّز الوكيل بين العميل الجاد والعميل الذي يستكشف فقط؟", en: "How does it distinguish a serious lead from a browser?" }, a: { ar: "نصمم أسئلة تأهيل داخل المحادثة نفسها تحدد أولوية كل عميل.", en: "We design lead-qualification questions inside the conversation itself to prioritize." } },
-      { q: { ar: "هل بيرد بالعربي المصري؟", en: "Does it respond in Egyptian Arabic?" }, a: { ar: "أيوه، بندرّبه على لهجتك وأسلوب شركتك تحديداً.", en: "Yes — we specifically train it on your dialect and company style." } },
+      { q: { ar: "هل يرد باللهجة المصرية واللهجات الخليجية؟", en: "Does it reply in Egyptian and Gulf Arabic?" }, a: { ar: "نعم، ندرّبه على لهجة عملائك وأسلوب شركتك تحديداً.", en: "Yes — we train it on your customers' dialect and your company's style." } },
     ],
     relatedTag: "AI Agent",
   },
