@@ -31,14 +31,14 @@ CSS variables in `src/styles.css`, used through Tailwind names
 |---|---|---|---|
 | `--background` | `#f5efe6` | `#14181c` | The one page surface (painted by `body`) |
 | `--foreground` | `#14181c` | `#f5f4f1` | Text, icon tiles |
-| `--muted-foreground` | `#655d53` | `#a3a29d` | Secondary text |
+| `--muted-foreground` | `#5a5249` | `#a3a29d` | Secondary text |
 | `--card` | `#fbf8f2` | `#1a1f25` | Cards (services, case studies) |
 | `--border` | `#e3d8c8` | `#2a2f35` | Hairlines, card borders |
 | `--panel` | `#14181c` | `#1a1f25` | Inset dark panels |
 | `--panel-foreground` | `#f5f4f1` | `#f5f4f1` | Text on panels |
 | `--accent` | `#e8590c` | `#ff6b1a` | Primary buttons, large accent words, highlights |
 | `--accent-foreground` | `#14181c` | `#14181c` | Text on the accent |
-| `--accent-ink` (to add) | `#b8430a` | same as `--accent` | Small orange text and links |
+| `--accent-ink` | `#963507` | same as `--accent` | Small orange text and links |
 | `--brand-blue` | `#1f86ff` | `#3a94ff` | Secondary light only, never text or buttons |
 | `--manual` | `#8a7d6c` | `#6b6863` | The grey ("manual") side of the section divider (`SignatureDivider`) |
 | `--grid-dot` / `--grid-opacity` | `#6f5e48` / `.13` | `#ffffff` / `.07` | Ambient dots |
@@ -50,11 +50,12 @@ Contrast (WCAG 2.1; body text needs 4.5:1, large text 3:1):
 | Pair | Ratio |
 |---|---|
 | foreground on background, light / dark | 15.6 / 16.2 |
-| muted on background, light / dark | 5.7 / 7.0 |
-| muted on card, light / dark | 6.1 / 6.5 |
+| muted on background, light / dark | 6.7 / 7.0 |
+| muted on card, light / dark | 7.3 / 6.5 |
 | text on accent (charcoal), light / dark | 5.0 / 6.3 (white on orange was 3.6) |
 | accent on background, light | 3.1: large text only |
-| accent-ink on background, light | 4.8 |
+| accent-ink on background, light | 6.5 |
+| muted / accent-ink over the orange light at its strongest, light | 5.0 / 4.8 |
 | accent on background, dark | 6.3 |
 
 Rules: orange text under 24px (or under 18.7px bold) on a light surface uses

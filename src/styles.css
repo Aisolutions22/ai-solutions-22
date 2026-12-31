@@ -36,11 +36,11 @@
   --background: #f5efe6;
   --foreground: #14181c;
   --surface-dark: #14181c;
-  --muted-foreground: #655d53;
+  --muted-foreground: #5a5249;
   --accent: #e8590c;
   --accent-foreground: #14181c;
-  /* Orange for small text on light surfaces: 4.8:1 on sand (DESIGN.md, 2) */
-  --accent-ink: #b8430a;
+  /* Orange for small text on light surfaces: 6.5:1 on sand, 4.8:1 over the orange light (DESIGN.md, 2) */
+  --accent-ink: #963507;
   --manual: #8a7d6c;
   --border: #e3d8c8;
   --card: #fbf8f2;
