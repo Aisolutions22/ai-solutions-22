@@ -56,6 +56,13 @@ export function ServicePage({ slug }: { slug: string }) {
               </li>
             ))}
           </ul>
+          {/* The pharmaceutical distribution page is built on these three services. */}
+          {slug !== "web-development" && (
+            <a href={localizeHref("/industries/pharmaceutical-distribution", locale)} className="mt-5 inline-flex items-center gap-2 text-sm text-accent-ink font-semibold hover:opacity-80">
+              {d.sectorsHome.medical.cta}
+              <DirArrow size={14} />
+            </a>
+          )}
         </section>
 
         <section className="mt-14">

@@ -26,10 +26,17 @@ export function AboutPage() {
           <div className="kicker text-[10px] text-muted-foreground">{d.about.specSection}</div>
           <h2 className="mt-3 font-display font-semibold text-2xl sm:text-3xl text-foreground">{d.about.specH2}</h2>
           <div className="mt-5 grid gap-4">
-            {d.about.specialties.map((it) => (
+            {d.about.specialties.map((it, i) => (
               <article key={it.title} className="rounded-2xl border border-border bg-card p-5">
                 <h3 className="font-display font-semibold text-foreground">{it.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{it.desc}</p>
+                {/* Healthcare, the lead sector, has its own page (P36). */}
+                {i === 0 && (
+                  <a href={localizeHref("/industries/pharmaceutical-distribution", locale)} className="mt-3 inline-flex items-center gap-2 text-sm text-accent-ink font-semibold hover:opacity-80">
+                    {d.sectorsHome.medical.cta}
+                    <DirArrow size={14} />
+                  </a>
+                )}
               </article>
             ))}
           </div>
