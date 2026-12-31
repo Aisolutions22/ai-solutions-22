@@ -25,7 +25,7 @@ export function HeroWorkflow() {
             <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
           </div>
           <div className="flex items-center gap-2">
-            <span className="rounded-md bg-white/[0.06] px-2 py-0.5 font-mono text-[11px] text-panel-foreground/70">
+            <span className="rounded-md bg-white/[0.06] px-2 py-0.5 font-mono text-[11px] text-panel-foreground/80">
               n8n
             </span>
             <span className="inline-flex items-center gap-2 rounded-full bg-white/[0.06] px-2.5 py-1 text-xs text-panel-foreground/80">
@@ -54,7 +54,7 @@ export function HeroWorkflow() {
                   <span className="block text-[15px] font-semibold leading-snug text-panel-foreground">
                     {s.title}
                   </span>
-                  <span className="mt-0.5 block font-mono text-[11px] text-panel-foreground/65">{s.tag}</span>
+                  <span className="mt-0.5 block font-mono text-[11px] text-panel-foreground/75">{s.tag}</span>
                 </span>
                 <span
                   className="hw-check grid h-6 w-6 shrink-0 place-items-center rounded-full bg-accent text-accent-foreground"
@@ -67,7 +67,7 @@ export function HeroWorkflow() {
           })}
         </ol>
 
-        <figcaption className="mt-4 border-t border-white/10 pt-4 text-xs leading-relaxed text-panel-foreground/65">
+        <figcaption className="mt-4 border-t border-white/10 pt-4 text-xs leading-relaxed text-panel-foreground/75">
           {f.caption}
         </figcaption>
       </InsetPanel>
