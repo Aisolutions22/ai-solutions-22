@@ -175,7 +175,7 @@ const casesRaw: CaseStudyRaw[] = [
       en: "Ordering & accounts system for Crunchy restaurant",
     },
     summary: {
-      ar: "منيو وطلبات أونلاين، وحسابات العملاء والمصروفات والتقارير في نظام واحد شغال Live.",
+      ar: "منيو وطلبات أونلاين، وحسابات العملاء والمصروفات والتقارير في نظام واحد يعمل الآن مع العملاء.",
       en: "Online menu and ordering, plus customer accounts, expenses and reports, in one live system.",
     },
     challenge: {
@@ -184,7 +184,7 @@ const casesRaw: CaseStudyRaw[] = [
     },
     solutionSteps: {
       ar: [
-        "موقع طلبات بالعربي والإنجليزي، فيه المنيو بأقسامه، والبحث، والسلة، وتسجيل الدخول.",
+        "موقع طلبات بالعربية والإنجليزية، يضم المنيو بأقسامه، والبحث، والسلة، وتسجيل الدخول.",
         "مسار طلب للعملاء أصحاب الحساب الجاري، ومسار للزوار يدفعون فوراً.",
         "لوحة إدارة للمنيو وحسابات العملاء والمصروفات والتقارير المالية.",
         "تخصيص الهوية والعملة، ودعم كامل للعربي من اليمين لليسار.",
@@ -199,11 +199,11 @@ const casesRaw: CaseStudyRaw[] = [
     stack: ["Lovable", "Supabase"],
     tools: t(["Lovable", "Supabase"]),
     impact: {
-      ar: "المنيو والطلبات والحسابات والتقارير في نظام واحد، شغال Live للعملاء.",
+      ar: "المنيو والطلبات والحسابات والتقارير في نظام واحد، يعمل الآن مع العملاء.",
       en: "Menu, orders, accounts and reports in one system, live for customers.",
     },
     featured: {
-      ar: "شغال Live: crunchy-food.lovable.app",
+      ar: "متاح الآن: crunchy-food.lovable.app",
       en: "Live: crunchy-food.lovable.app",
     },
     featuredUrl: "https://crunchy-food.lovable.app/",
@@ -472,20 +472,20 @@ const servicesRaw: ServiceRaw[] = [
     heroTag: { ar: "شركة أتمتة n8n في مصر والخليج" },
     seoTitle: { ar: "شركة أتمتة n8n في مصر والخليج | AI Solutions Egypt" },
     seoDescription: {
-      ar: "شركة أتمتة n8n في مصر والخليج: نربط أنظمتك (CRM، واتساب، المخزون، الفواتير) في workflow واحد ذكي يشتغل لوحده على مدار اليوم — بدون فريق تقني داخلي.",
+      ar: "شركة أتمتة n8n في مصر والخليج: نربط أنظمتك (CRM، واتساب، المخزون، الفواتير) في workflow واحد ذكي يعمل تلقائياً على مدار الساعة، دون الحاجة إلى فريق تقني داخلي.",
     },
     heroTitle: {
-      ar: "نظام واحد يشتغل بدل عشر خطوات يدوية",
+      ar: "نظام واحد يحلّ محل عشر خطوات يدوية",
       en: "One system that runs instead of ten manual steps",
     },
     heroDesc: {
-      ar: "نربط أنظمتك (CRM، واتساب، المخزون، الفواتير) في workflow واحد ذكي يشتغل لوحده على مدار اليوم — بدون فريق تقني داخلي.",
+      ar: "نربط أنظمتك (CRM، واتساب، المخزون، الفواتير) في workflow واحد ذكي يعمل تلقائياً على مدار الساعة، دون الحاجة إلى فريق تقني داخلي.",
       en: "We connect your systems (CRM, WhatsApp, inventory, invoicing) into one smart workflow that runs on its own all day — no in-house tech team.",
     },
     audience: {
       ar: [
-        "شركات بتكرر نفس المهمة اليدوية عشرات المرات في اليوم (إدخال بيانات، نقل معلومات بين نظامين، متابعة طلبات).",
-        "فرق مبيعات أو تشغيل بتضيع وقتها في نسخ ولصق بين أدوات مختلفة.",
+        "شركات تكرر المهمة اليدوية نفسها عشرات المرات يومياً (إدخال بيانات، نقل معلومات بين نظامين، متابعة طلبات).",
+        "فرق مبيعات أو تشغيل تُهدر وقتها في النسخ واللصق بين أدوات مختلفة.",
         "أصحاب أعمال لديهم أنظمة (CRM, WhatsApp Business, Google Sheets) لكنها لا تتواصل فيما بينها.",
       ],
       en: [
@@ -495,14 +495,14 @@ const servicesRaw: ServiceRaw[] = [
       ],
     },
     process: [
-      { title: { ar: "اكتشاف", en: "Discovery" }, desc: { ar: "نراجع عملياتك الحالية ونحدد أكتر مهمة بتاخد وقت.", en: "We review your current operations and identify the biggest time sinks." } },
+      { title: { ar: "اكتشاف", en: "Discovery" }, desc: { ar: "نراجع عملياتك الحالية ونحدد المهمة التي تستهلك أكبر قدر من الوقت.", en: "We review your current operations and identify the biggest time sinks." } },
       { title: { ar: "رسم الـ workflow", en: "Workflow design" }, desc: { ar: "نصمم مسار الأتمتة بشكل مرئي وواضح قبل أي تنفيذ.", en: "We design the automation path visually and clearly before any implementation." } },
       { title: { ar: "بناء واختبار", en: "Build & test" }, desc: { ar: "تنفيذ فعلي على بياناتك الحقيقية، لا على بيانات تجريبية.", en: "Real implementation on your live data, not test data." } },
       { title: { ar: "تسليم ومتابعة", en: "Handoff & follow-up" }, desc: { ar: "تدريب فريقك على مراقبة الـ workflow ومعالجة أي استثناء.", en: "Training your team to monitor the workflow and handle any exception." } },
     ],
     faq: [
-      { q: { ar: "هل محتاج فريق تقني عندي عشان أستخدم n8n بعد التسليم؟", en: "Do I need an in-house tech team to use n8n after handoff?" }, a: { ar: "لأ، بنسلّمك نظام جاهز ومُدرَّب عليه فريقك، والدعم متاح لأي تعديل لاحق.", en: "No — we hand over a ready-to-use system with your team trained on it, and support is available for future changes." } },
-      { q: { ar: "ماذا لو تغيّرت عمليتي بعد شهور؟", en: "What if my process changes months later?" }, a: { ar: "الـ workflows مبنية بمرونة تسمح بالتعديل من غير إعادة بناء من الصفر.", en: "Workflows are built to be flexible — you can modify them without rebuilding from scratch." } },
+      { q: { ar: "هل أحتاج إلى فريق تقني داخلي لاستخدام n8n بعد التسليم؟", en: "Do I need an in-house tech team to use n8n after handoff?" }, a: { ar: "لا، نسلّمك نظاماً جاهزاً بعد تدريب فريقك عليه، والدعم متاح لأي تعديل لاحق.", en: "No — we hand over a ready-to-use system with your team trained on it, and support is available for future changes." } },
+      { q: { ar: "ماذا لو تغيّرت عمليتي بعد شهور؟", en: "What if my process changes months later?" }, a: { ar: "الـ workflows مبنية بمرونة تسمح بالتعديل دون إعادة البناء من الصفر.", en: "Workflows are built to be flexible — you can modify them without rebuilding from scratch." } },
       { q: { ar: "هل بياناتي آمنة؟", en: "Is my data safe?" }, a: { ar: "الأتمتة بتشتغل على أنظمتك الحالية مباشرة، من غير تخزين بيانات حساسة في أماكن خارجية بدون إذنك.", en: "Automation runs directly on your existing systems, with no sensitive data stored in external locations without your consent." } },
     ],
     relatedTag: "n8n",
@@ -512,9 +512,9 @@ const servicesRaw: ServiceRaw[] = [
     tag: "AI Agent",
     icon: "Bot",
     title: { ar: "وكلاء ذكاء اصطناعي", en: "AI agents" },
-    heroTitle: { ar: "رد فوري على عملائك، حتى وأنت نايم", en: "Instant replies to your customers, even while you sleep" },
+    heroTitle: { ar: "رد فوري على عملائك على مدار الساعة", en: "Instant replies to your customers, even while you sleep" },
     heroDesc: {
-      ar: "وكيل AI بيرد على الاستفسارات، يأهّل الـ leads، ويتابع المبيعات بصوت وأسلوب شركتك — 24 ساعة.",
+      ar: "وكيل ذكاء اصطناعي يرد على الاستفسارات، ويؤهّل العملاء المحتملين، ويتابع المبيعات بصوت شركتك وأسلوبها، على مدار الساعة.",
       en: "An AI agent that answers inquiries, qualifies leads, and follows up on sales in your company's voice — 24/7.",
     },
     audience: {
@@ -536,8 +536,8 @@ const servicesRaw: ServiceRaw[] = [
       { title: { ar: "مراقبة وتحسين", en: "Monitor & tune" }, desc: { ar: "نراجع المحادثات الأولى ونضبط الردود قبل الإطلاق الكامل.", en: "We review early conversations and tune responses before full launch." } },
     ],
     faq: [
-      { q: { ar: "هل الوكيل هيحل محل فريق خدمة العملاء بالكامل؟", en: "Will the agent fully replace my customer service team?" }, a: { ar: "لأ — بيتعامل مع الاستفسارات المتكررة والتأهيل الأولي، ويحوّل الحالات المعقدة لفريقك.", en: "No — it handles repetitive inquiries and initial qualification, and hands off complex cases to your team." } },
-      { q: { ar: "إزاي يفرق بين عميل جاد وعميل بيستكشف بس؟", en: "How does it distinguish a serious lead from a browser?" }, a: { ar: "بنصمم أسئلة تأهيل (lead qualification) داخل المحادثة نفسها تحدد الأولوية.", en: "We design lead-qualification questions inside the conversation itself to prioritize." } },
+      { q: { ar: "هل يحلّ الوكيل محل فريق خدمة العملاء بالكامل؟", en: "Will the agent fully replace my customer service team?" }, a: { ar: "لا، يتولى الاستفسارات المتكررة والتأهيل الأولي، ويحوّل الحالات المعقدة إلى فريقك.", en: "No — it handles repetitive inquiries and initial qualification, and hands off complex cases to your team." } },
+      { q: { ar: "كيف يميّز الوكيل بين العميل الجاد والعميل الذي يستكشف فقط؟", en: "How does it distinguish a serious lead from a browser?" }, a: { ar: "نصمم أسئلة تأهيل داخل المحادثة نفسها تحدد أولوية كل عميل.", en: "We design lead-qualification questions inside the conversation itself to prioritize." } },
       { q: { ar: "هل بيرد بالعربي المصري؟", en: "Does it respond in Egyptian Arabic?" }, a: { ar: "أيوه، بندرّبه على لهجتك وأسلوب شركتك تحديداً.", en: "Yes — we specifically train it on your dialect and company style." } },
     ],
     relatedTag: "AI Agent",
@@ -554,8 +554,8 @@ const servicesRaw: ServiceRaw[] = [
     },
     audience: {
       ar: [
-        "مديرين بيحتاجوا يشوفوا أداء العمل بنظرة واحدة بدل تجميع تقارير من كذا مصدر.",
-        "شركات بياناتها موزعة بين أنظمة مختلفة (CRM، مخزون، مبيعات) من غير رؤية موحّدة.",
+        "مديرون يحتاجون إلى متابعة أداء العمل بنظرة واحدة بدلاً من تجميع التقارير من مصادر متعددة.",
+        "شركات بياناتها موزعة بين أنظمة مختلفة (CRM، مخزون، مبيعات) دون رؤية موحّدة.",
       ],
       en: [
         "Managers who need to see business performance at a glance instead of assembling reports from multiple sources.",
@@ -566,11 +566,11 @@ const servicesRaw: ServiceRaw[] = [
       { title: { ar: "تحديد الأرقام المهمة فعلاً", en: "Identify the numbers that actually matter" }, desc: { ar: "ليس كل رقم يستحق مكاناً في اللوحة.", en: "Not every metric deserves a place on the dashboard." } },
       { title: { ar: "ربط المصادر", en: "Connect sources" }, desc: { ar: "نجمع البيانات من أنظمتك الحالية تلقائياً.", en: "We pull data automatically from your existing systems." } },
       { title: { ar: "تصميم اللوحة", en: "Dashboard design" }, desc: { ar: "واجهة واضحة تتابعها في ثوانٍ، لا تحليلاً معقداً.", en: "A clear interface you can scan in seconds, not a complex analysis." } },
-      { title: { ar: "تحديث لحظي", en: "Real-time updates" }, desc: { ar: "الأرقام بتتحدث تلقائياً بدون تدخل يدوي.", en: "Numbers refresh automatically with no manual intervention." } },
+      { title: { ar: "تحديث لحظي", en: "Real-time updates" }, desc: { ar: "تتحدّث الأرقام تلقائياً دون تدخل يدوي.", en: "Numbers refresh automatically with no manual intervention." } },
     ],
     faq: [
-      { q: { ar: "هل محتاج أدخل بياناتي يدوياً؟", en: "Do I need to enter data manually?" }, a: { ar: "لأ، الهدف الأساسي إن اللوحة تسحب البيانات تلقائياً من أنظمتك.", en: "No — the whole point is that the dashboard pulls data automatically from your systems." } },
-      { q: { ar: "أقدر أشوفها من الموبايل؟", en: "Can I view it on mobile?" }, a: { ar: "أيوه، مصممة تشتغل على أي شاشة.", en: "Yes — designed to work on any screen." } },
+      { q: { ar: "هل أحتاج إلى إدخال بياناتي يدوياً؟", en: "Do I need to enter data manually?" }, a: { ar: "لا، الهدف الأساسي أن تسحب اللوحة البيانات تلقائياً من أنظمتك.", en: "No — the whole point is that the dashboard pulls data automatically from your systems." } },
+      { q: { ar: "هل يمكنني متابعتها من الهاتف المحمول؟", en: "Can I view it on mobile?" }, a: { ar: "نعم، صُممت لتعمل على أي شاشة.", en: "Yes — designed to work on any screen." } },
     ],
     relatedTag: "Dashboard",
   },

@@ -215,7 +215,7 @@ export const dict = {
     sectorsDesc: "أمثلة من مشاريع نفّذناها لعملاء حقيقيين. القطاع الذي له دراسة حالة منشورة تجد رابطها تحته.",
     sectors: [
       { name: "التجزئة والتجارة الإلكترونية", desc: "وكلاء مبيعات على إنستجرام وماسنجر وواتساب، وأتمتة الطلبات والمخزون.", cases: ["ai-sales-agent-instagram-messenger", "whatsapp-business-sales-agent", "orders-inventory-automation"] },
-      { name: "المطاعم", desc: "نظام طلبات وحسابات لمطعم Crunchy، شغال Live.", cases: ["crunchy-restaurant-ordering"] },
+      { name: "المطاعم", desc: "نظام طلبات وحسابات لمطعم Crunchy، يعمل الآن مع العملاء.", cases: ["crunchy-restaurant-ordering"] },
       { name: "العقارات", desc: "تسجيل الاجتماعات وتفريغها إلى ملخص وقرارات ومهام، ويصلح لأي شركة.", cases: ["meeting-transcription-automation"] },
       { name: "التعليم", desc: "مساعد دراسي على تيليجرام يحوّل ملف PDF إلى درس وتقييم.", cases: ["telegram-study-assistant"] },
       { name: "الرعاية الصحية", desc: "أتمتة الحجز والتذكير ومتابعة المرضى لعيادة أسنان.", cases: ["dental-clinic-automation"] },

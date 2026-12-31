@@ -99,7 +99,7 @@ export const lovableProjects: LovableProject[] = [
     name: "You AI",
     type: { ar: "موقع", en: "Website" },
     text: {
-      ar: "موقع B2B بالعربية والإنجليزية لشركة ذكاء اصطناعي سعودية، فيه تقييم لجاهزية الشركات وحاسبة للعائد.",
+      ar: "موقع B2B بالعربية والإنجليزية لشركة ذكاء اصطناعي سعودية، يضم تقييماً لجاهزية الشركات وحاسبة للعائد.",
       en: "A bilingual B2B website for a Saudi AI company, with an AI-readiness assessment and an ROI calculator.",
     },
     image: "/images/lovable/you-ai.webp",
