@@ -8,6 +8,8 @@ import { MarqueeButton } from "./Marquee";
 // tools, never partners or clients, so they stay out of the structured data.
 // Lovable is its name only: the official badge may not be animated or cropped
 // (P62), and its logo may not stand alone (P15).
+// The logos load with the page, not lazily: lazy loading waits until a logo is
+// already on screen, so the moving line showed names without their logos.
 type Tool = { id: string; name: string; w?: number; h?: number; mono?: boolean };
 
 const TOOLS: Tool[] = [
@@ -57,7 +59,7 @@ export function AiStack() {
                       alt=""
                       width={t.w}
                       height={t.h}
-                      loading="lazy"
+                      fetchPriority="low"
                       decoding="async"
                       className={t.mono ? "dark:brightness-0 dark:invert" : undefined}
                     />
