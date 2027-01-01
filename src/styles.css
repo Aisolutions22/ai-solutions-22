@@ -242,8 +242,47 @@
 @media (prefers-reduced-motion: reduce) {
   .client-run { direction: inherit; overflow-x: auto; }
   .client-run ul { animation: none; padding-inline: 20px; }
-  .client-run li[aria-hidden], .client-pause { display: none; }
+  .client-run li[aria-hidden], .marquee-pause { display: none; }
   .client-card, .client-card::after { transition: none; }
+}
+
+/* AI Stack line (DESIGN.md, section 8; decision P81): one slim moving line. */
+.stack-run {
+  flex: 1;
+  min-width: 0;
+  direction: ltr;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.stack-run ul {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: client-run 55s linear infinite;
+}
+.stack-run[data-paused] ul { animation-play-state: paused; }
+.stack-run li {
+  position: relative;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 44px;
+  font: 700 16px/1 var(--font-display);
+}
+.stack-run img { height: 26px; width: auto; max-width: none; }
+@media (hover: hover) {
+  .stack-run:hover ul { animation-play-state: paused; }
+}
+@media (max-width: 640px) {
+  .stack-run li { margin-right: 32px; font-size: 15px; }
+  .stack-run img { height: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stack-run { overflow-x: auto; }
+  .stack-run ul { animation: none; padding-inline: 20px; }
+  .stack-run li[aria-hidden] { display: none; }
 }
 
 /* Ambient background: one continuous layer behind every section (dots and

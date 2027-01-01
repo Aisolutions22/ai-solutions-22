@@ -5,6 +5,7 @@ import { ClientStrip } from "@/components/ClientStrip";
 import { Proof } from "@/components/Proof";
 import { SectorSolutions } from "@/components/SectorSolutions";
 import { Services } from "@/components/Services";
+import { AiStack } from "@/components/AiStack";
 import { Process } from "@/components/Process";
 import { CaseStudies } from "@/components/CaseStudies";
 import { Contact } from "@/components/Contact";
@@ -24,6 +25,7 @@ export function HomePage() {
         <Reveal><Proof /></Reveal>
         <Reveal><SectorSolutions /></Reveal>
         <Reveal><Services /></Reveal>
+        <Reveal><AiStack /></Reveal>
         <Reveal><Process /></Reveal>
         <Reveal><CaseStudies /></Reveal>
         <Reveal><LovableSection /></Reveal>

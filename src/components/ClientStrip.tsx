@@ -1,5 +1,7 @@
-import { useEffect, useState, type CSSProperties } from "react";
+import { useState, type CSSProperties } from "react";
 import { useDict } from "@/lib/i18n";
+import { useStill } from "@/hooks/use-still";
+import { MarqueeButton } from "./Marquee";
 
 // The clients' logos right under the hero, in one moving strip (decision P80).
 // The same strip runs on the founder's site and on You AI, so the look follows
@@ -34,16 +36,7 @@ const LOOP_SECONDS = (CLIENTS.length * COPIES.length * SECONDS_PER_CARD) / 2;
 export function ClientStrip() {
   const d = useDict();
   const [paused, setPaused] = useState(false);
-  // Without motion the strip scrolls sideways by hand, so the keyboard must reach it.
-  // True from the server, so that holds before the page's script runs too.
-  const [still, setStill] = useState(true);
-  useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const sync = () => setStill(mq.matches);
-    sync();
-    mq.addEventListener("change", sync);
-    return () => mq.removeEventListener("change", sync);
-  }, []);
+  const still = useStill();
 
   return (
     <section aria-labelledby="clients-title">
@@ -52,16 +45,12 @@ export function ClientStrip() {
           <h2 id="clients-title" className="font-display text-lg font-bold">
             {d.clients.label}
           </h2>
-          <button
-            type="button"
-            className="client-pause grid size-11 shrink-0 cursor-pointer place-items-center rounded-full border border-foreground/30 transition-colors hover:border-foreground/60"
-            aria-label={paused ? d.clients.play : d.clients.pause}
-            onClick={() => setPaused((p) => !p)}
-          >
-            <svg viewBox="0 0 16 16" className="size-4 fill-current" aria-hidden="true">
-              <path d={paused ? "M3 1l11 7-11 7z" : "M3 2h4v12H3zM9 2h4v12H9z"} />
-            </svg>
-          </button>
+          <MarqueeButton
+            paused={paused}
+            onToggle={() => setPaused((p) => !p)}
+            labels={d.clients}
+            className="border border-foreground/30 transition-colors hover:border-foreground/60"
+          />
         </div>
       </div>
       <div

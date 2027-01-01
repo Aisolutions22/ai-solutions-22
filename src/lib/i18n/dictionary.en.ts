@@ -59,6 +59,10 @@ export const dict: Dict = {
       wirgan: "Umrah trips",
     },
   },
+  stack: {
+    pause: "Pause the moving tool logos",
+    play: "Play the moving tool logos",
+  },
   sectorsHome: {
     section: "/ Industries",
     h2: "Automation by industry",

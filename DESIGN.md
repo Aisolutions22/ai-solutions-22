@@ -162,6 +162,14 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
     scrolled by hand.
   - Only clients decided in file 02. Engosoft stays out (P18). Wirgan is a
     logo only until its launch (P60).
+- **AI Stack (home):** one slim moving line between Services and Process (P81),
+  76px high (68px on phones) between hairlines: the label "AI Stack", the tool
+  logos with their names as text, and a pause button. No cards, no links.
+  - Logos keep their own colours; single-colour ones (OpenAI, OpenRouter,
+    GitHub) turn white on dark. Lovable is its name only: the badge may not
+    be animated or cropped (P62).
+  - Tools are never called partners or clients, here or in structured data.
+  - Motion: 55s a loop, same pause and reduced-motion rules as the client logos.
 - **Sectors (home, package 2):** right after the numbers row, `id="sectors"`
   (the industry pages' breadcrumb points here).
   - Layout: from 1024px a two-column grid with two rows; healthcare, the lead
