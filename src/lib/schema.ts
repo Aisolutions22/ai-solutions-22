@@ -11,6 +11,7 @@ import {
   FOUNDER_LINKEDIN_URL,
   FOUNDER_GITHUB_URL,
 } from "./contact";
+import { LOVABLE_PROFILE_URL } from "./lovable";
 
 // Structured data that tells search engines and AI tools who the company is
 // and who founded it (decisions D01, P24, P29). Only facts that are decided in
@@ -57,7 +58,8 @@ export const organizationJsonLd = JSON.stringify({
         "Web Application Development",
         "Digital Transformation",
       ],
-      sameAs: [LINKEDIN_URL, FACEBOOK_URL, YOUTUBE_URL],
+      // The Lovable partner directory page is an independent source about the company (P72).
+      sameAs: [LINKEDIN_URL, FACEBOOK_URL, YOUTUBE_URL, LOVABLE_PROFILE_URL],
     },
     {
       "@type": "Person",
