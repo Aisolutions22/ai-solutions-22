@@ -33,6 +33,8 @@ export const organizationJsonLd = JSON.stringify({
       name: "AI Solutions Egypt",
       alternateName: "AI Solutions 22",
       url: `${SITE_ORIGIN}/`,
+      // When the work started, confirmed by the founder on 1 Jan 2027; not a registration date (P05).
+      foundingDate: "2025-01",
       email: CONTACT_EMAIL,
       telephone: `+${WHATSAPP_NUMBER}`,
       contactPoint: {
