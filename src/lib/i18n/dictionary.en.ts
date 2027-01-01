@@ -236,7 +236,7 @@ export const dict: Dict = {
     // The founder's title and description are the same on both sites (P54).
     founderTitle: "Business Development & AI Automation Consultant",
     founderBio:
-      "Mohamed Ali Hafez is a business development and AI automation consultant in Cairo, Egypt, and the founder of AI Solutions Egypt. He has 13+ years in pharmaceutical sales and distribution, including hands-on SAP experience, and builds AI automation with n8n and Lovable for digital transformation projects in Egypt and the Gulf.",
+      "Mohamed Ali Hafez is a business development and AI automation consultant in Cairo, Egypt, a Lovable Certified Expert, and the founder of AI Solutions Egypt. He has 13+ years in pharmaceutical sales and distribution, including hands-on SAP experience, and builds AI automation with n8n and Lovable for digital transformation projects in Egypt and the Gulf.",
     nextSection: "/ Next step",
     nextH2: "Ready to start? Get a free demo",
     nextDesc: "Half an hour to understand your operations and pick the highest-impact automation opportunity, then a free demo of one workflow on sample data before any commitment.",
