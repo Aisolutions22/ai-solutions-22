@@ -137,6 +137,7 @@ export const dict: Dict = {
     relatedSection: "/ Related case studies",
     readyH2: "Ready to start?",
     readyDesc: "A 30-minute call, then a free demo of one workflow before you pay anything.",
+    readyDescApp: "A 30-minute call, then a free demo (prototype) of one screen of your app before you pay anything.",
     readyCta: "Get a free demo",
     notFoundH1: "Service not found",
     notFoundDesc: "The link you opened doesn't exist or has been moved.",

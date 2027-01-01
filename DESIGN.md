@@ -191,6 +191,8 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
   "Get a free demo" and opens the WhatsApp demo message (`contact.waDemo`). On a
   service page or case study the closing button's message names that service or
   project (`waDemoService`, `waDemoCase`).
+  The free demo is one workflow; for work built with Lovable (the web page and
+  Lovable case studies) it is a prototype of one screen (`readyDescApp`).
   Service pages and case studies end with it in a centred inset panel.
 - **Primary button:** accent background, charcoal text, pill, 48px high,
   semibold. Hover 90% opacity. Focus: visible 2px accent ring with offset.
