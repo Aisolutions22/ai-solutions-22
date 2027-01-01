@@ -50,7 +50,6 @@ export const dict = {
     play: "تشغيل حركة الشعارات",
     sectors: {
       hegazy: "توريد ألومنيوم",
-      inspire: "أدوية",
       crunchy: "مطعم",
       "you-ai": "ذكاء اصطناعي، السعودية",
       eva: "استزراع سمكي، عسير",

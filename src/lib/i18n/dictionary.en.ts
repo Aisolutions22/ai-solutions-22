@@ -52,7 +52,6 @@ export const dict: Dict = {
     play: "Play the moving logos",
     sectors: {
       hegazy: "Aluminium supply",
-      inspire: "Pharmaceuticals",
       crunchy: "Restaurant",
       "you-ai": "AI, Saudi Arabia",
       eva: "Fish farming, Asir",

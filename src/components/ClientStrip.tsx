@@ -10,7 +10,7 @@ import { MarqueeButton } from "./Marquee";
 // read it. No links, numbers or claims here. `h` is the logo's height in the
 // card, chosen so that no client looks bigger than another.
 type Client = {
-  id: "hegazy" | "inspire" | "crunchy" | "you-ai" | "eva" | "wirgan";
+  id: "hegazy" | "crunchy" | "you-ai" | "eva" | "wirgan";
   name: string;
   w: number;
   ht: number;
@@ -21,7 +21,6 @@ type Client = {
 
 const CLIENTS: Client[] = [
   { id: "hegazy", name: "Hegazy Group", w: 397, ht: 360, h: 122, a: "#0b1f5c", b: "#2f7de0" },
-  { id: "inspire", name: "Inspire Pharma", w: 689, ht: 360, h: 102, a: "#f58220", b: "#a7a8ac" },
   { id: "crunchy", name: "Crunchy", w: 476, ht: 480, h: 140, a: "#14110f", b: "#f39a2b" },
   { id: "you-ai", name: "You AI", w: 308, ht: 340, h: 118, a: "#1b7f82", b: "#7fd0c8" },
   { id: "eva", name: "EVA Fish Company", w: 495, ht: 303, h: 118, a: "#06264f", b: "#1f6fb5" },

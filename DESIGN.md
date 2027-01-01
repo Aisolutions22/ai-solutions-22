@@ -160,7 +160,8 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
     claims. Only the first copy is read by screen readers.
   - Motion: 5.5s per card, pauses on hover. With reduced motion: one copy,
     scrolled by hand.
-  - Only clients decided in file 02. Engosoft stays out (P18). Wirgan is a
+  - Only clients decided in file 02. Engosoft stays out (P18), and so does
+    Inspire Pharma: it was the founder's employer, not a client. Wirgan is a
     logo only until its launch (P60).
 - **AI Stack (home):** one slim moving line between Services and Process (P81),
   76px high (68px on phones) between hairlines: the label "AI Stack", the tool
