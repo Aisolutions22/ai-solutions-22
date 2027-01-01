@@ -50,4 +50,4 @@ Each case study also has an Arabic page at the same path without /en, for exampl
 - [Founder's site: Mohamed Ali Hafez](https://aisolutions-n8n.com)
 - [LinkedIn company page](https://www.linkedin.com/company/ai-solutions-for-n8n-smart-agents/)
 - [Facebook](https://www.facebook.com/aisolutionsegypt)
-- [YouTube](https://www.youtube.com/@AIAutomationLab-n8n)
+- [YouTube](https://www.youtube.com/@ai-solutions-egypt)

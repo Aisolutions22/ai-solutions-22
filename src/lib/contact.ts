@@ -15,7 +15,7 @@ export const WHATSAPP_DISPLAY = "+20 103 829 0203";
 
 export const LINKEDIN_URL = "https://www.linkedin.com/company/ai-solutions-for-n8n-smart-agents/";
 export const FACEBOOK_URL = "https://www.facebook.com/aisolutionsegypt";
-export const YOUTUBE_URL = "https://www.youtube.com/@AIAutomationLab-n8n";
+export const YOUTUBE_URL = "https://www.youtube.com/@ai-solutions-egypt";
 
 // The founder (decisions P02, P25 and D03).
 export const FOUNDER_NAME = "Mohamed Ali Hafez";
