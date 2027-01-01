@@ -46,6 +46,16 @@ export const dict = {
   },
   clients: {
     label: "شركات عملنا معها",
+    pause: "إيقاف حركة الشعارات",
+    play: "تشغيل حركة الشعارات",
+    sectors: {
+      hegazy: "توريد ألومنيوم",
+      inspire: "أدوية",
+      crunchy: "مطعم",
+      "you-ai": "ذكاء اصطناعي، السعودية",
+      eva: "استزراع سمكي، عسير",
+      wirgan: "رحلات عمرة",
+    },
   },
   sectorsHome: {
     section: "/ القطاعات",

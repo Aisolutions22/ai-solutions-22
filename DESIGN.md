@@ -151,10 +151,17 @@ Buttons and badges: pill. Cards: 16px. Icon tiles: 12px. Inset panels: 28 to
     personal site's WhatsApp-pharmacy scene (P59). Small texts on the panel
     are at least 75% of the panel foreground (worst case measured over the
     panel's light: 5.0:1 dark, 5.8:1 light).
-- **Client names (home):** directly under the hero, between hairlines:
-  «شركات عملنا معها» / "Companies we've worked with", then the names as text
-  (Inter semibold 18 / 20px, foreground at 65%). Only clients who agreed to
-  be named (P46, P47); no logos until logos are decided in file 02.
+- **Client logos (home):** directly under the hero, one moving strip (P80),
+  the same on the founder's site and You AI. Heading «شركات عملنا معها» /
+  "Companies we've worked with" with a 44px pause button.
+  - Cards: 248x168, radius 22 (184x132, radius 18 up to 600px), white in both
+    themes. Logos keep their own colours: no recolouring, no greyscale.
+  - Under each card, as text: the name, then the sector. No links, numbers or
+    claims. Only the first copy is read by screen readers.
+  - Motion: 5.5s per card, pauses on hover. With reduced motion: one copy,
+    scrolled by hand.
+  - Only clients decided in file 02. Engosoft stays out (P18). Wirgan is a
+    logo only until its launch (P60).
 - **Sectors (home, package 2):** right after the numbers row, `id="sectors"`
   (the industry pages' breadcrumb points here).
   - Layout: from 1024px a two-column grid with two rows; healthcare, the lead

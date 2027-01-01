@@ -48,6 +48,16 @@ export const dict: Dict = {
   },
   clients: {
     label: "Companies we've worked with",
+    pause: "Pause the moving logos",
+    play: "Play the moving logos",
+    sectors: {
+      hegazy: "Aluminium supply",
+      inspire: "Pharmaceuticals",
+      crunchy: "Restaurant",
+      "you-ai": "AI, Saudi Arabia",
+      eva: "Fish farming, Asir",
+      wirgan: "Umrah trips",
+    },
   },
   sectorsHome: {
     section: "/ Industries",

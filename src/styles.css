@@ -178,6 +178,74 @@
   .hw-check { opacity: 1; transform: none; }
 }
 
+/* Client logo strip (DESIGN.md, section 8; decision P80): the same cards and
+   speed as on the founder's site and You AI. Cards stay white in both themes,
+   so every logo keeps its own colours. */
+.client-run {
+  direction: ltr;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+.client-run ul {
+  display: flex;
+  width: max-content;
+  padding: 16px 0 28px;
+  animation: client-run var(--loop) linear infinite;
+}
+.client-run[data-paused] ul { animation-play-state: paused; }
+@keyframes client-run { to { transform: translateX(-50%); } }
+.client-run li {
+  flex: none;
+  width: 248px;
+  margin-right: 20px;
+  text-align: center;
+}
+.client-card {
+  display: block;
+  position: relative;
+  height: 168px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 1px 2px #14181c14, 0 14px 30px -14px #14181c40, inset 0 0 0 1px #14181c12;
+  transition: transform 250ms, box-shadow 250ms;
+}
+.client-card::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--a), var(--b));
+  transform: scaleX(0);
+  transition: transform 300ms;
+}
+.client-card img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  height: var(--h);
+  width: auto;
+  max-width: none;
+}
+@media (hover: hover) {
+  .client-run:hover ul { animation-play-state: paused; }
+  .client-run li:hover .client-card { transform: translateY(-6px); }
+  .client-run li:hover .client-card::after { transform: none; }
+}
+@media (max-width: 600px) {
+  .client-run li { width: 184px; margin-right: 14px; }
+  .client-card { height: 132px; border-radius: 18px; }
+  .client-card img { height: calc(var(--h) * 0.76); }
+}
+/* No motion: one copy that scrolls sideways by hand, from the reading side. */
+@media (prefers-reduced-motion: reduce) {
+  .client-run { direction: inherit; overflow-x: auto; }
+  .client-run ul { animation: none; padding-inline: 20px; }
+  .client-run li[aria-hidden], .client-pause { display: none; }
+  .client-card, .client-card::after { transition: none; }
+}
+
 /* Ambient background: one continuous layer behind every section (dots and
    the logo's orange and blue light), so a page never jumps from one flat
    colour band to another (DESIGN.md, section 3). */
