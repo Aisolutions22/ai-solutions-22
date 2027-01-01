@@ -171,6 +171,9 @@ export const dict = {
     cardFoot2: "مبني بـ n8n والذكاء الاصطناعي",
     rights: "جميع الحقوق محفوظة",
     waDemo: "مرحباً، أرغب في طلب ديمو مجاني من AI Solutions Egypt.",
+    // The same request, naming the service or project the visitor was reading about.
+    waDemoService: (name: string) => `مرحباً، أرغب في طلب ديمو مجاني لخدمة: ${name}.`,
+    waDemoCase: (name: string) => `مرحباً، أرغب في طلب ديمو مجاني لنظام مشابه لمشروع: ${name}.`,
   },
   lovable: {
     section: "/ Lovable",

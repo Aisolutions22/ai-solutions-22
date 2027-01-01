@@ -173,6 +173,8 @@ export const dict: Dict = {
     cardFoot2: "Made with n8n + AI",
     rights: "All rights reserved",
     waDemo: "Hello, I'd like to request a free demo from AI Solutions Egypt.",
+    waDemoService: (name: string) => `Hello, I'd like to request a free demo for: ${name}.`,
+    waDemoCase: (name: string) => `Hello, I'd like a free demo of a system similar to: ${name}.`,
   },
   lovable: {
     section: "/ Lovable",

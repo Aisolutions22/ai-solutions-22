@@ -128,7 +128,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
           <section>
             <h2 className="font-display font-bold text-2xl sm:text-3xl text-balance">{d.caseStudyPage.ctaH2}</h2>
             <p className="mt-3 text-panel-foreground/75 text-sm sm:text-base">{d.servicePage.readyDesc}</p>
-            <a href={whatsappLink(d.contact.waDemo)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center h-11 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
+            <a href={whatsappLink(d.contact.waDemoCase(study.title))} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center h-11 px-6 rounded-full bg-accent text-accent-foreground font-semibold hover:opacity-90 transition">
               {d.servicePage.readyCta}
             </a>
           </section>
