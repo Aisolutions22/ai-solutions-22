@@ -1,4 +1,4 @@
-import { Mail, MessageCircle, Linkedin, Facebook, Youtube } from "lucide-react";
+import { Mail, MessageCircle, Linkedin, Facebook, Instagram, Youtube } from "lucide-react";
 import { LovableBadge } from "./LovableBadge";
 import { useDict, useLocale, localizeHref } from "@/lib/i18n";
 import {
@@ -7,12 +7,13 @@ import {
   WHATSAPP_DISPLAY,
   LINKEDIN_URL,
   FACEBOOK_URL,
+  INSTAGRAM_URL,
   YOUTUBE_URL,
   FOUNDER_PAGE,
 } from "@/lib/contact";
 
 // One footer for every page (decision P33): company name, direct contact,
-// the three company pages and the founder's site. Before this, contact details
+// the company's social pages and the founder's site. Before this, contact details
 // existed only on the home page.
 export function Footer() {
   const d = useDict();
@@ -20,6 +21,7 @@ export function Footer() {
   const social = [
     { href: LINKEDIN_URL, label: "LinkedIn", Icon: Linkedin },
     { href: FACEBOOK_URL, label: "Facebook", Icon: Facebook },
+    { href: INSTAGRAM_URL, label: "Instagram", Icon: Instagram },
     { href: YOUTUBE_URL, label: "YouTube", Icon: Youtube },
   ];
 

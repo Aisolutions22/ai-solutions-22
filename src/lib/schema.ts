@@ -4,6 +4,7 @@ import {
   WHATSAPP_NUMBER,
   LINKEDIN_URL,
   FACEBOOK_URL,
+  INSTAGRAM_URL,
   YOUTUBE_URL,
   FOUNDER_NAME,
   FOUNDER_NAME_AR,
@@ -61,7 +62,7 @@ export const organizationJsonLd = JSON.stringify({
         "Digital Transformation",
       ],
       // The Lovable partner directory page is an independent source about the company (P72).
-      sameAs: [LINKEDIN_URL, FACEBOOK_URL, YOUTUBE_URL, LOVABLE_PROFILE_URL],
+      sameAs: [LINKEDIN_URL, FACEBOOK_URL, INSTAGRAM_URL, YOUTUBE_URL, LOVABLE_PROFILE_URL],
     },
     {
       "@type": "Person",
